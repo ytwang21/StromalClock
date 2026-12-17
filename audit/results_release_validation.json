@@ -1,13 +1,10 @@
 {
   "status": "passed",
-  "checks": 2231,
-  "original_figure_files": 319,
-  "aggregate_tables": 269,
-  "figure_candidates": 2021,
-  "evidence_records": 96418,
-  "paragraph_claim_mappings": 47,
-  "complete_source_file_entries": 1153427,
-  "downstream_presentation_slides": 56,
-  "original_PPT_images": 72,
-  "word_rendering": "Actual current DOCX renders; hashes, text, links, geometry and page review verified"
+  "edition": "2026-12-17",
+  "public_checks": 1236,
+  "local_private_source_checks_reported_separately": 397,
+  "main_figures": 5,
+  "evidence_records": 278,
+  "raw_clinical_predictions_exported": false,
+  "word_rendering": "current hash-bound Word/PDF receipts; visual review completed"
 }

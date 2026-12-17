@@ -1,3 +1,5 @@
+> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/TabulaStromal/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+
 # Mapping the original project
 
 This repository is a curated source export, not a recursive copy of the original HPC workspace. Original analysis outputs are preserved outside the repository. The export manifest records original relative paths and SHA256 hashes, without disclosing home directories.

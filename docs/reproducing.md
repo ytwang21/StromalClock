@@ -1,3 +1,5 @@
+> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/TabulaStromal/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+
 # Reproducing analyses
 
 Run from the repository root with Python 3.11. Use separate virtual environments when historical module dependencies conflict. `requirements/*-historical-lock.txt` record the original runtime; they are separate provenance files, not a claim that every historic package combination is supported on every platform. The active requirements use bounded compatible ranges and are exercised by synthetic tests.

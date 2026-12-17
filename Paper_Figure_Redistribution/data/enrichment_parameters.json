@@ -1,0 +1,14 @@
+{
+  "query": "Unique HGNC-normalized genes in ALL stable Celltype_Gene features (zero source coefficients retained)",
+  "background": "Full measured source-model gene schema, lineage-specific; same source as previous ORA",
+  "min_set": 5,
+  "max_set": 500,
+  "min_display_overlap": 3,
+  "primary_fdr": 0.05,
+  "exploratory_display_fdr": 0.1,
+  "adjustment": "BH within database and lineage, zero-hit terms included; all-database BH also exported",
+  "main_selection": "top 5 per display group by FDR, overlap-gene Jaccard <= 0.6; GO BP/CC/MF combined, original BH families retained",
+  "threshold_rationale": "FDR .10 allowed only as explicitly outlined exploratory markers; no raw-P rescue; no threshold adjustment after inspecting pathway names",
+  "prior_code": "<PROJECT_PARENT>/F3_ds_analysis/F3_analysis/run_F3_analysis.py",
+  "prior_method": "All_<database>_ORA.csv; all nonempty background terms; q<.05"
+}

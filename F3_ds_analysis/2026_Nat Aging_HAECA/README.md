@@ -1,3 +1,5 @@
+> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.
+
 # Adult count-based ECM analysis
 
 Raw X counts are summed by training proxy×state. Noninteger genes are excluded per profile without rounding. Primary younger/older labels use tissue-specific median ages capped at sixty; ULM uses NB Wald z, not clock coefficients.

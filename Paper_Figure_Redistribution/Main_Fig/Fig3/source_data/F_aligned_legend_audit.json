@@ -1,0 +1,46 @@
+{
+  "Fibroblast": {
+    "nodes": 85,
+    "edges": 169,
+    "node_positions_unchanged": true,
+    "legend_left_edges": [
+      0.42,
+      0.42,
+      0.42,
+      0.42
+    ],
+    "gene_TF_fontsize": 10.5,
+    "celltype_fontsize": 6.2,
+    "legend_fontsize": 9,
+    "network_xlim": [
+      -2.91,
+      2.91
+    ],
+    "network_diameter_inches": 5.282955326460481,
+    "legend_stack_height_inches": 4.864000000000001,
+    "network_equal_aspect": true,
+    "source_gene_score_scale": 1.3590590731048575
+  },
+  "Endothelial": {
+    "nodes": 88,
+    "edges": 162,
+    "node_positions_unchanged": true,
+    "legend_left_edges": [
+      0.9199999999999999,
+      0.9199999999999999,
+      0.9199999999999999,
+      0.9199999999999999
+    ],
+    "gene_TF_fontsize": 10.5,
+    "celltype_fontsize": 6.2,
+    "legend_fontsize": 9,
+    "network_xlim": [
+      -2.91,
+      2.91
+    ],
+    "network_diameter_inches": 5.282955326460481,
+    "legend_stack_height_inches": 4.864000000000001,
+    "network_equal_aspect": true,
+    "source_gene_score_scale": 1.163593641583699
+  }
+}

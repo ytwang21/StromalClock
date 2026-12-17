@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-16",
+  "scope": "current five-figure edition; historical analyses not included unless explicitly read",
+  "exclusions": [
+    "VenEC_CLU_eye_audit",
+    "F3_features/Age10_20_audit_20261117"
+  ],
+  "files": 378,
+  "full_sources_read": 89,
+  "evidence_records": 278,
+  "checks": 397,
+  "failed_checks": []
+}

@@ -1,0 +1,9 @@
+panel,path,width_inches,height_inches,font_weight,png_dpi
+Fig5A,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/panels/Fig5A_response_candidate_counts,8.0,9.4,normal,600
+Fig5B,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/panels/Fig5B_drug_response_specificity,16.0,17.0,normal,600
+Fig5C,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/panels/Fig5C_shared_global_effects,8.0,7.4,normal,600
+Fig5D,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/panels/Fig5D_candidate_robustness,16.0,7.5,normal,600
+Fig5E,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/panels/Fig5E_talazoparib_measured_response,8.0,7.5,normal,600
+Fig5F,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/panels/Fig5F_dasatinib_measured_response,7.933333333333333,7.5,normal,600
+Fig5G,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/panels/Fig5G_navitoclax_measured_response,7.933333333333333,7.5,normal,600
+Fig5H,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/panels/Fig5H_poziotinib_measured_response,7.933333333333333,7.5,normal,600

@@ -1,0 +1,10 @@
+{
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/all_drug_signature_tests.csv": "430f6a52eb0a29d1e5d8f0b69ffe62a08aae3972684aa810291e87e6a139f8aa",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/analysis_summary.csv": "7d1c697b9a7d5c926e8757803778bac4a91f9f7ece848836c2fe4269eaaa55c6",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/Stromal_drug_response_integrated_values.csv": "c4e36af450d4a86b478e2d5f991faab6bf327f9ec5601af8ec10fefbea459885",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/Stromal_drug_response_integrated_columns.csv": "62fae23e6ead5ab5ec6915016d5e5da1d40916b5221e62535e0e2117a0ffe06c",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/Stromal_drug_response_integrated_rows.csv": "e10be23b168aee0c29a2d2eaba1e90af358afe4d76b952cb5e95b161279883d2",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/intermediate/ssGSEA_normalized_scores.csv": "1cbb9ec0045be6be8268a0009c8f1ace7a1c2b78c68c18fbc1fdd6b15ed87a2b",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/intermediate/primary_max_AUC.csv.gz": "4045f07447d5a0bf937f49291e80a821e206434a4373c524de45033782038605",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/intermediate/matched_cell_line_metadata.csv": "bdb62e421efdae68377e4a37ae813b19b0de8b175add9f445371cda26cbb5a09"
+}

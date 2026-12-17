@@ -1,20 +1,17 @@
-# Updated TabulaStromal workflow
+# StromalClock workflow and TabulaStromal context
 
-![Updated original TabulaStromal workflow](assets/TabulaStromal_Workflow_V6.png)
+![Current Figure 2A](../Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2A_workflow.png)
 
-The 25 November 2026 refresh publishes the supplied `F2_ModelPerformance/overview/TabulaStromal_Workflow_V6.png` at its original **6144 × 4096** resolution. The [homepage asset](assets/TabulaStromal_Workflow_V6.png) and [F2 gallery asset](../F2_ModelPerformance/figures/TabulaStromal_Workflow_V6.png) contain identical, unmodified source bytes. Dimensions and SHA256 values are recorded in the [refresh receipt](../audit/workflow_refresh.json).
+The current master is [Figure 2A](../Paper_Figure_Redistribution/Main_Fig/Fig2/README.md), updated 17 December 2026. StromalClock identifies the chronological-age modeling workflow and TabulaStromal the associated database/webserver extension. The historical URL docs/assets/TabulaStromal_Workflow_V6.png now contains exact current Figure 2A PNG bytes.
 
-The workflow connects stromal atlas collection, cell annotation, Celltype_Gene pseudo-bulk construction, model comparison, external adaptation and downstream analysis. Its updated lower performance plots use the current compact ElasticNet results. The two lineages have separate models, retaining 750 fibroblast and 350 endothelial Celltype_Gene features.
+| Display or result | Protocol | Interpretation |
+|---|---|---|
+| Workflow performance examples / Figure 2B,C | Saved K=20,000, fold-4 snapshot; ElasticNet validation used for tuning; earlier adapted ALL100 external snapshot | Not a five-fold mean or final compact-model test |
+| Figure 2D,E | Compact source models, 724/375 features, 650/442 development samples | In-sample fits |
+| Figure 2F ElasticNet | Fixed 28/23 external adaptation records; predict all 93/77; historical ALL100 selection | Exploratory adapted estimates, not independent validation |
+| Figure 2F other thirteen models | Original K=20,000/fold-4 weights and frozen preprocessing; no external adaptation | A different protocol from adapted ElasticNet |
+| REUSED70 | Remaining 65/54 records outside adaptation fitting, reused in pipeline selection | Not an untouched holdout |
 
-| Workflow plot | Lineage | Samples | R² | MAE, years | MAD (MedAE), years | Evaluation scope |
-|---|---|---:|---:|---:|---:|---|
-| Lower model-training/evaluation plots | Fibroblast | 640 | 0.950 | 4.98 | 3.66 | Development-set in-sample fit |
-| Lower model-training/evaluation plots | Endothelial | 437 | 0.950 | 5.03 | 3.50 | Development-set in-sample fit |
-| Lower external-results plots | Fibroblast | 93 | 0.377 | 8.71 | 4.69 | Adapted ALL100; outcomes used in model selection |
-| Lower external-results plots | Endothelial | 77 | 0.391 | 9.28 | 6.42 | Adapted ALL100; outcomes used in model selection |
+Donor and cluster glyphs are illustrative. Input features are sample-by-state mean gene expression; explicit proportions are not predictors, although state observability can affect the representation. The target is chronological age. Downstream cartoons depict categories and do not establish measured pathway activation, genetic causality or treatment efficacy. MAD in current training/external compact outputs denotes MedAE; the older November MAD heatmap has a different age-label definition and is not a current main panel.
 
-Exact values come from [development-fit metrics](../F2_ModelPerformance/tables/Fig2_scatter_metrics.csv) and [ALL100 external metrics](../F2_ModelPerformance/tables/Fig2_workflow_external_metrics.csv). The development values describe fitting the same samples, and the ALL100 outcomes informed model selection; neither establishes independent generalization. In these updated plots, **MAD denotes median absolute prediction error**, also called MedAE.
-
-The upper external example reporting r = 0.602, P = 1.2 × 10⁻¹⁰, MAE = 7.21 and RMSE = 9.43 remains illustrative artwork. It is not the current compact-model evaluation. The healthy-only caption, donor icons, generic subtype trends and GWAS drawing likewise do not establish healthy-only sampling, verified unique donor counts, measured age trajectories or completed GWAS. Actual downstream enrichment, LISA2 and RNA-network evidence is documented in [F3](../F3_ds_analysis/) and [Results Part 3](results/Results_Part3_StableFeatures_Mechanisms.md); the illustrative TF network does not establish its drawn interactions.
-
-The [homepage Model Performance panels B–D](../README.md#model-performance) are the separate source-fold-4 benchmark with model-specific feature-count selection. Their panel D MAD measures **mean absolute age-label deviation**, unlike the MedAE in the updated workflow. The [complete Figure 2](../F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.png), [Results Part 2](results/Results_Part2_ClockPerformance_CellAge.md) and [figure legend](results/Figure_Legends.md) retain their protocol-specific interpretations.
+[Current metrics](../results/current_clock_summary.csv) · [Detailed Results](results/Results_Part2_ClockPerformance_CellAge.md) · [All five figures](../Paper_Figure_Redistribution/Main_Fig/README.md)

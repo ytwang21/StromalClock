@@ -1,0 +1,3 @@
+lineage,prediction_scope,n_features,source_model_path,n,R2,MAE,MAD,MedAE,PCC,RMSE,Age_MAD
+Fibroblast,development_in_sample,724,<PROJECT_PARENT>/AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Fibro_Accelerated_20261102/results/Fibro/stable_clock_optimization/final_EN_source_bundle.joblib,650,0.9532601527784705,4.896234571688309,3.678694331381665,3.678694331381665,0.9773647370100882,6.823588499805938,28.445425912426032
+Endothelial,development_in_sample,375,<PROJECT_PARENT>/AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Endo/stable_clock_optimization/final_EN_source_bundle.joblib,442,0.9045881209635441,6.707319795160558,4.59632232406495,4.59632232406495,0.952101350168226,9.691193819921102,28.282266128867143

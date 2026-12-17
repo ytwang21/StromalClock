@@ -1,0 +1,16 @@
+panel,path,width_inches,height_inches
+Fig1A,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1A_Atlas_workflow,20.0,5.600000169542101
+Fig1B,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1B_Fibroblast_Celltype_general,25.670888264973957,17.147235446506077
+Fig1C,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1C_Endothelial_Celltype_general,25.673492431640625,17.147235446506077
+Fig1D,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1D_Fibroblast_Tissue_from_Celltype,25.688683403862846,14.925013224283854
+Fig1E,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1E_Endothelial_Tissue_from_Celltype,25.778310139973957,14.925013224283854
+Fig1F,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1F_tissue_summary,23.46343315972222,20.290283203125
+Fig1G,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1G_age_summary,22.3134765625,20.290283203125
+Fig1H,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1H_Fibroblast_markers,23.512635972764755,14.156916300455729
+Fig1I,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1I_Endothelial_markers,23.64479743109809,14.156916300455729
+Fig1J,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1J_Fibroblast_30-90,10.5,51.05000135633681
+Fig1J,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1J_Fibroblast_age_proportion,7.0,3.266999986436632
+Fig1J,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1J_Fibroblast_full,10.5,51.05000135633681
+Fig1K,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1K_Endothelial_30-90,10.5,42.349999321831596
+Fig1K,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1K_Endothelial_age_proportion,7.0,3.266999986436632
+Fig1K,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1K_Endothelial_full,10.5,42.349999321831596

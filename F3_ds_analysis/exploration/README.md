@@ -1,3 +1,5 @@
+> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.
+
 # Six exploratory downstream extensions
 
 Source snapshot: 25 November 2026. Candidate features and the fixed source model are unchanged; all analyses are postselection and observational except the public bulk fibroblast gene-set projection. Exact aggregate families and plots are linked below.

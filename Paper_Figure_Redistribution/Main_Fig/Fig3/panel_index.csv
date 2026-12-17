@@ -1,0 +1,13 @@
+panel,path,width_inches,height_inches
+Fig3A,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/A_Fibroblast_stable_features,7.0,9.0
+Fig3B,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/B_Endothelial_stable_features,7.0,9.0
+Fig3C,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/C_Fibroblast_AgingSets_intersections,12.0,4.5
+Fig3D,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/D_Endothelial_AgingSets_intersections,12.0,4.5
+Fig3E,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/E_Fibroblast_functional_enrichment,6.46999994913737,9.200000339084202
+Fig3F,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/F_Endothelial_functional_enrichment,6.46999994913737,9.200000339084202
+Fig3G,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/G_Fibroblast_TF_candidates,6.46999994913737,9.200000339084202
+Fig3H,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/H_Endothelial_TF_candidates,6.46999994913737,9.200000339084202
+Fig3I,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/I_Fibroblast_TF_target_GRN,13.06000010172526,10.5
+Fig3J,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/J_Endothelial_TF_target_GRN,13.06000010172526,10.5
+Fig3Supp,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/Supp_Endothelial_six_library_ORA,14.0,14.0
+Fig3Supp,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/panels/Supp_Fibroblast_six_library_ORA,14.0,14.0

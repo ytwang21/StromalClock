@@ -1,0 +1,23 @@
+{
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz": "c43b09518d111fb3d5192839f8821593e6dcefdb369aa3cd8632d07c39874cd9",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz": "0f75fda532e62a9a928000f5d4d90c2e1255ad6eeff4df5cd174428bea7f95ae",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gene_set_summary.csv": "db7a41c3abb93d3c2d04fdf841051da8f423e18b4d5fcbd9f0564d6c39392e8a",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/gene_sets/reference_raw_symbols/Fibroblast__qFibro.txt": "a8a8f69e1c7198275feaa23b756b6afb2041c23f4df35ab304b2619dca3eb3f0",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/gene_sets/reference_raw_symbols/Fibroblast__eFibro.txt": "a698833cd926a8eac0c4f084056d3aca221f63733bcd9e56e03b0f83f5b7f3d7",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/gene_sets/reference_raw_symbols/Fibroblast__iFibro.txt": "6e85741a6de94270b09e0a985f1e89d058ad396ca60ff87bb81dc3677a421e61",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/gene_sets/reference_raw_symbols/Fibroblast__Myfibro.txt": "df8f338bd3718f982a2fc6957813a07760158033f1678c586436b35f3d2fec16",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/data/magma/SC_G_294.genes.out.gz": "0383c25d79fa6f55dec7ef04524559d32f6757a3aa763cb73d60300904cf8ff6",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/gene_sets/reference_raw_symbols/Fibroblast__Myfibro_FMN1_eye.txt": "cc35c610fb2bdac15ea3cb3e95baeef2872864add1d19df4d844924d83196095",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/data/magma/SC_G_704.genes.out.gz": "66b0acc9fd0685dc111736bc240a993e54b683e64199af247aa35ca55a72e2bd",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/gene_sets/reference_raw_symbols/Endothelial__VenEC.txt": "f77d427ed8f42573916a38801a18fe3b0807b116675b6db51c2b97df8edc91a4",
+  "<PROJECT_ROOT>/F5_durg_gwas/GWAS/data/magma/SC_G_662.genes.out.gz": "16cb2b2f411ec74ef22f6614fd9ea0d2892472fffeb5beb0b091dd8e03d86f53",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/tables/gene_set_drug_overlap_summary.csv": "3c33ef902c7b04620f59cd577bc5075f1e4709a8f0640a895806b5a5ee48fdfe",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/tables/all_drug_gene_intersections.csv": "502bfeb10a69456aa877534404a321d552991d511878a5500ea88356d5c7f8de",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/analysis_summary.csv": "7d1c697b9a7d5c926e8757803778bac4a91f9f7ece848836c2fe4269eaaa55c6",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/all_drug_signature_tests.csv": "430f6a52eb0a29d1e5d8f0b69ffe62a08aae3972684aa810291e87e6a139f8aa",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/Stromal_drug_response_integrated_values.csv": "c4e36af450d4a86b478e2d5f991faab6bf327f9ec5601af8ec10fefbea459885",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/Stromal_drug_response_integrated_columns.csv": "62fae23e6ead5ab5ec6915016d5e5da1d40916b5221e62535e0e2117a0ffe06c",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/intermediate/ssGSEA_normalized_scores.csv": "1cbb9ec0045be6be8268a0009c8f1ace7a1c2b78c68c18fbc1fdd6b15ed87a2b",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/intermediate/primary_max_AUC.csv.gz": "4045f07447d5a0bf937f49291e80a821e206434a4373c524de45033782038605",
+  "<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/intermediate/matched_cell_line_metadata.csv": "bdb62e421efdae68377e4a37ae813b19b0de8b175add9f445371cda26cbb5a09"
+}

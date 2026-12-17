@@ -3,6 +3,7 @@
 import argparse
 import ast
 import csv
+import gzip
 import hashlib
 import json
 import math
@@ -59,8 +60,8 @@ def main(argv=None):
             errors.append(f'Excluded research/credential format: {rel}')
         if path.stat().st_size > 2_000_000:
             approved=released.get(rel)
-            limit=64_000_000 if path.suffix=='.pptx' else 32_000_000 if path.suffix in {'.png','.pdf'} else 48_000_000 if path.name=='evidence_registry.csv' else 24_000_000
-            if not (approved and path.suffix in {'.png','.pdf','.csv','.pptx'} and
+            limit=64_000_000 if path.suffix=='.pptx' else 32_000_000 if path.suffix in {'.png','.pdf'} else 48_000_000 if path.name=='evidence_registry.csv' or path.name.endswith('.csv.gz') else 24_000_000
+            if not (approved and (path.suffix in {'.png','.pdf','.csv','.pptx','.docx'} or path.name.endswith('.csv.gz')) and
                     path.stat().st_size <= limit and int(approved['bytes'])==path.stat().st_size and
                     hashlib.sha256(path.read_bytes()).hexdigest()==approved['sha256']):
                 errors.append(f'Large file requires a matching reviewed scientific-asset record: {rel}')
@@ -88,7 +89,7 @@ def main(argv=None):
                 errors.append(f'Invalid editable Word file {rel}: {exc}')
             continue
         try:
-            text = raw.decode('utf-8')
+            text = (gzip.decompress(raw) if path.name.endswith('.csv.gz') else raw).decode('utf-8')
         except UnicodeDecodeError:
             errors.append(f'Unexpected non-text artifact: {rel}')
             continue

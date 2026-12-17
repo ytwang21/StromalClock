@@ -1,0 +1,25 @@
+Celltype,Celltype_general,n_features,n_source_nonzero,Lineage,Subtype_color,color
+VenEC_DKK3_eye,VenEC,64,61,Endothelial,#7497C5,#7497C5
+EndoMT_CFD_pan,EndoMT,49,45,Endothelial,#D19A62,#D19A62
+CapEC_ESAM_pan,CapEC,34,29,Endothelial,#65AC9E,#65AC9E
+ArtEC_ABCB1_brain,ArtEC,32,29,Endothelial,#AD7FA8,#AD7FA8
+ArtEC_LDB2_pan,ArtEC,32,26,Endothelial,#AD7FA8,#AD7FA8
+EndoMT_QPRT_pan,EndoMT,25,19,Endothelial,#D19A62,#D19A62
+EndoMT_PTN_pan,EndoMT,23,22,Endothelial,#D19A62,#D19A62
+VenEC_GATA2_pan,VenEC,18,17,Endothelial,#7497C5,#7497C5
+ArtEC_EDIL3_pan,ArtEC,14,13,Endothelial,#AD7FA8,#AD7FA8
+ArtEC_CXCL12_pan,ArtEC,11,9,Endothelial,#AD7FA8,#AD7FA8
+EndoMT_HSPG2_vessel,EndoMT,11,11,Endothelial,#D19A62,#D19A62
+EndoMT_RRM2_pan,EndoMT,11,11,Endothelial,#D19A62,#D19A62
+VenEC_SPARCL1_pan,VenEC,10,9,Endothelial,#7497C5,#7497C5
+EndoMT_CENPF_pan,EndoMT,9,9,Endothelial,#D19A62,#D19A62
+EndoMT_C1R_pan,EndoMT,7,6,Endothelial,#D19A62,#D19A62
+EndoMT_RAMP2_pan,EndoMT,5,5,Endothelial,#D19A62,#D19A62
+LEC_PDPN_pan,LEC,4,4,Endothelial,#A5B86F,#A5B86F
+VenEC_AQP1_pan,VenEC,4,3,Endothelial,#7497C5,#7497C5
+VenEC_GDF15_pancreas,VenEC,4,2,Endothelial,#7497C5,#7497C5
+CapEC_PTPRM_uterus,CapEC,3,3,Endothelial,#65AC9E,#65AC9E
+VenEC_IFI27_pan,VenEC,2,2,Endothelial,#7497C5,#7497C5
+CapEC_CD93_pan,CapEC,1,1,Endothelial,#65AC9E,#65AC9E
+EndoMT_CLU_eye,EndoMT,1,1,Endothelial,#D19A62,#D19A62
+EndoMT_S100A4_bone marrow,EndoMT,1,1,Endothelial,#D19A62,#D19A62

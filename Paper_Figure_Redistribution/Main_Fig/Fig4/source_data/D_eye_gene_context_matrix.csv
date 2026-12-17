@@ -1,0 +1,9 @@
+Row,APOE,CAV2,CCSER2,CDC123,CDKAL1,COBLL1,DOCK6,FBXO32,FLNB,IGF2BP2,KALRN,LOXL1,PAM,PDE7B,PID1,PLCE1,RORA,SRSF3,TOX,TRIOBP,UBE3C
+Refractive error,1,1,1,0,1,0,0,0,0,0,0,1,1,0,0,0,1,0,1,0,0
+Lagophthalmos (PheCode 374.2),0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0
+Diabetic retinopathy (PheCode 250.7),1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1
+Glaucoma,0,1,0,0,0,0,1,1,1,0,1,1,0,1,0,1,1,1,0,1,0
+Fibroblast__qFibro,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Fibroblast__eFibro,1,0,0,0,1,1,0,0,1,0,0,1,1,0,1,0,1,0,0,1,0
+Fibroblast__iFibro,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Fibroblast__Myfibro,0,0,1,1,0,0,1,1,0,1,1,0,0,1,1,1,1,1,0,0,0

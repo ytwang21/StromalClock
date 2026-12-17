@@ -1,45 +1,51 @@
 # References
 
-1. López-Otín C, Blasco MA, Partridge L, Serrano M, Kroemer G. Hallmarks of aging: An expanding universe. Cell. 2023;186(2):243-278. https://doi.org/10.1016/j.cell.2022.11.001
+[1] López-Otín C, Blasco MA, Partridge L, Serrano M, Kroemer G. Hallmarks of aging: An expanding universe. Cell. 2023;186(2):243-278. https://doi.org/10.1016/j.cell.2022.11.001
 
-2. Plikus MV, Wang X, Sinha S, Forte E, Thompson SM, Herzog EL, et al. Fibroblasts: Origins, definitions, and functions in health and disease. Cell. 2021;184(15):3852-3872. https://doi.org/10.1016/j.cell.2021.06.024
+[2] Plikus MV, Wang X, Sinha S, et al. Fibroblasts: Origins, definitions, and functions in health and disease. Cell. 2021;184(15):3852-3872. https://doi.org/10.1016/j.cell.2021.06.024
 
-3. Ungvari Z, Tarantini S, Donato AJ, Galvan V, Csiszar A. Mechanisms of Vascular Aging. Circ Res. 2018;123(7):849-867. https://doi.org/10.1161/CIRCRESAHA.118.311378
+[3] Ungvari Z, Tarantini S, Donato AJ, Galvan V, Csiszar A. Mechanisms of Vascular Aging. Circulation Research. 2018;123(7):849-867. https://doi.org/10.1161/CIRCRESAHA.118.311378
 
-4. The Tabula Sapiens Consortium. The Tabula Sapiens: A multiple-organ, single-cell transcriptomic atlas of humans. Science. 2022;376(6594):eabl4896. https://doi.org/10.1126/science.abl4896
+[4] Buechler MB, Pradhan RN, Krishnamurty AT, et al. Cross-tissue organization of the fibroblast lineage. Nature. 2021;593(7860):575-579. https://doi.org/10.1038/s41586-021-03549-5
 
-5. Horvath S. DNA methylation age of human tissues and cell types. Genome Biol. 2013;14(10):R115. https://doi.org/10.1186/gb-2013-14-10-r115
+[5] The Tabula Sapiens Consortium. The Tabula Sapiens: A multiple-organ, single-cell transcriptomic atlas of humans. Science. 2022;376(6594):eabl4896. https://doi.org/10.1126/science.abl4896
 
-6. Johnson AA, Shokhirev MN. Contextualizing aging clocks and properly describing biological age. Aging Cell. 2024;23(12):e14377. https://doi.org/10.1111/acel.14377
+[6] Horvath S. DNA methylation age of human tissues and cell types. Genome Biology. 2013;14(10):R115. https://doi.org/10.1186/gb-2013-14-10-r115
 
-7. Wang J, Zhou X, Yu P, Yao J, Guo P, Xu Q, et al. A transcriptome-based human universal senescence index (hUSI) robustly predicts cellular senescence under various conditions. Nat Aging. 2025;5(6):1159-1175. https://doi.org/10.1038/s43587-025-00886-2
+[7] Johnson AA, Shokhirev MN. Contextualizing aging clocks and properly describing biological age. Aging Cell. 2024;23(12):e14377. https://doi.org/10.1111/acel.14377
 
-8. Tao W, Yu Z, Han JJ. Single-cell senescence identification reveals senescence heterogeneity, trajectory, and modulators. Cell Metab. 2024;36(5):1126-1143.e5. https://doi.org/10.1016/j.cmet.2024.03.009
+[8] Xu Y, Luo Z, He K, et al. IDEAL-Age: an interpretable deep learning framework for single-cell resolution profiling of immunological aging. Genome Biology. 2026;27(1):236. https://doi.org/10.1186/s13059-026-04188-7
 
-9. Xu Y, Luo Z, He K, Zhang F, Zhang Y, Wang J, et al. IDEAL-Age: an interpretable deep learning framework for single-cell resolution profiling of immunological aging. Genome Biol. 2026;27(1):236. https://doi.org/10.1186/s13059-026-04188-7
+[9] Plesa AM, Jung S, Wang HH, et al. Transcriptomic reprogramming screen identifies SRSF1 as a regulator of aging. Nature Aging. 2026;2026;6:2057-2073.. https://doi.org/10.1038/s43587-026-01234-8
 
-10. Buechler MB, Pradhan RN, Krishnamurty AT, Cox C, Calviello AK, Wang AW, et al. Cross-tissue organization of the fibroblast lineage. Nature. 2021;593(7860):575-579. https://doi.org/10.1038/s41586-021-03549-5
+[10] Polański K, Young MD, Miao Z, Meyer KB, Teichmann SA, Park JE. BBKNN: fast batch alignment of single cell transcriptomes. Bioinformatics. 2020;36(3):964–965. https://doi.org/10.1093/bioinformatics/btz625
 
-11. Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, et al. Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research. 2011;12(85):2825–2830. https://jmlr.org/papers/v12/pedregosa11a.html
+[11] Saul D, Kosinsky RL, Atkinson EJ, et al. A new gene set identifies senescent cells and predicts senescence-associated pathways across tissues. Nature Communications. 2022;13:4827. https://doi.org/10.1038/s41467-022-32552-1
 
-12. Chen T, Guestrin C. XGBoost: A Scalable Tree Boosting System. Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. 2016:785-794. https://doi.org/10.1145/2939672.2939785
+[12] Avelar RA, Ortega JG, Tacutu R, et al. A multidimensional systems biology analysis of cellular senescence in aging and disease. Genome Biology. 2020;21:91. https://doi.org/10.1186/s13059-020-01990-9
 
-13. Zou H, Hastie T. Regularization and Variable Selection Via the Elastic Net. Journal of the Royal Statistical Society Series B: Statistical Methodology. 2005;67(2):301-320. https://doi.org/10.1111/j.1467-9868.2005.00503.x
+[13] Hernandez-Segura A, de Jong TV, Melov S, Guryev V, Campisi J, Demaria M. Unmasking Transcriptional Heterogeneity in Senescent Cells. Current Biology. 2017;27(17):2652–2660.e4. https://doi.org/10.1016/j.cub.2017.07.033
 
-14. Benjamini Y, Hochberg Y. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. Journal of the Royal Statistical Society Series B: Statistical Methodology. 1995;57(1):289-300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+[14] Chatsirisupachai K, Palmer D, Ferreira S, de Magalhães JP. A human tissue-specific transcriptomic analysis reveals a complex relationship between aging, cancer, and cellular senescence. Aging Cell. 2019;18(6):e13041. https://doi.org/10.1111/acel.13041
 
-15. Dobner S, Kleissl L, Tóth F, Paxton RL, Yordanova I, Brazdilova K, et al. Uncovering the transcriptional hallmarks of endothelial cell aging via integrated single-cell analysis. Nat Aging. 2026;6(11):2530-2547. https://doi.org/10.1038/s43587-026-01247-3
+[15] Aging Atlas Consortium. Aging Atlas: a multi-omics database for aging biology. Nucleic Acids Research. 2021;49(D1):D825–D830. https://doi.org/10.1093/nar/gkaa894
 
-16. Qin Q, Fan J, Zheng R, Wan C, Mei S, Wu Q, et al. Lisa: inferring transcriptional regulators through integrative modeling of public chromatin accessibility and ChIP-seq data. Genome Biol. 2020;21(1):32. https://doi.org/10.1186/s13059-020-1934-6
+[16] Saul D, Kosinsky RL. Single-Cell Transcriptomics Reveals the Expression of Aging- and Senescence-Associated Genes in Distinct Cancer Cell Populations. Cells. 2021;10(11):3126. https://doi.org/10.3390/cells10113126
 
-17. Müller-Dott S, Tsirvouli E, Vazquez M, Ramirez Flores RO, Badia-I-Mompel P, Fallegger R, et al. Expanding the coverage of regulons from high-confidence prior knowledge for accurate estimation of transcription factor activities. Nucleic Acids Res. 2023;51(20):10934-10949. https://doi.org/10.1093/nar/gkad841
+[17] Tacutu R, Thornton D, Johnson E, et al. Human Ageing Genomic Resources: new and updated databases. Nucleic Acids Research. 2018;46(D1):D1083–D1090. https://doi.org/10.1093/nar/gkx1042
 
-18. Muzellec B, Teleńczuk M, Cabeli V, Andreux M. PyDESeq2: a python package for bulk RNA-seq differential expression analysis. Bioinformatics. 2023;39(9):btad547. https://doi.org/10.1093/bioinformatics/btad547
+[18] Müller-Dott S, Tsirvouli E, Vazquez M, et al. Expanding the coverage of regulons from high-confidence prior knowledge for accurate estimation of transcription factor activities. Nucleic Acids Research. 2023;51(20):10934-10949. https://doi.org/10.1093/nar/gkad841
 
-19. Love MI, Huber W, Anders S. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biol. 2014;15(12):550. https://doi.org/10.1186/s13059-014-0550-8
+[19] Cerezo M, Sollis E, Ji Y, et al. The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity. Nucleic Acids Research. 2025;53(D1):D998–D1005. https://doi.org/10.1093/nar/gkae1070
 
-20. Badia-I-Mompel P, Vélez Santiago J, Braunger J, Geiss C, Dimitrov D, Müller-Dott S, et al. decoupleR: ensemble of computational methods to infer biological activities from omics data. Bioinform Adv. 2022;2(1):vbac016. https://doi.org/10.1093/bioadv/vbac016
+[20] Ghandi M, Huang FW, Jané-Valbuena J, et al. Next-generation characterization of the Cancer Cell Line Encyclopedia. Nature. 2019;569:503–508. https://doi.org/10.1038/s41586-019-1186-3
 
-21. Luecken MD, Büttner M, Chaichoompu K, Danese A, Interlandi M, Mueller MF, et al. Benchmarking atlas-level data integration in single-cell genomics. Nat Methods. 2022;19(1):41-50. https://doi.org/10.1038/s41592-021-01336-8
+[21] Corsello SM, Nagari RT, Spangler RD, et al. Discovering the anticancer potential of non-oncology drugs by systematic viability profiling. Nature Cancer. 2020;1:235–248. https://doi.org/10.1038/s43018-019-0018-6
 
-22. Plesa AM, Jung S, Wang HH, et al. Transcriptomic reprogramming screen identifies SRSF1 as a regulator of aging. Nat Aging. 2026;6:2057-2073. https://doi.org/10.1038/s43587-026-01234-8
+[22] Barbie DA, Tamayo P, Boehm JS, et al. Systematic RNA interference reveals that oncogenic KRAS-driven cancers require TBK1. Nature. 2009;462:108–112. https://doi.org/10.1038/nature08460
+
+[23] Benjamini Y, Hochberg Y. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. Journal of the Royal Statistical Society Series B: Statistical Methodology. 1995;57(1):289-300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+
+[24] Zou H, Hastie T. Regularization and Variable Selection Via the Elastic Net. Journal of the Royal Statistical Society Series B: Statistical Methodology. 2005;67(2):301-320. https://doi.org/10.1111/j.1467-9868.2005.00503.x
+
+[25] Chen T, Guestrin C. XGBoost: A Scalable Tree Boosting System. Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. 2016;785-794. https://doi.org/10.1145/2939672.2939785

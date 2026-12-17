@@ -1,3 +1,5 @@
+> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/TabulaStromal/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+
 # Project scripts
 
 The primary analysis entry points remain `run_workflow.py` and `predict_age.py`; see the project homepage and data contract. The original-EN continuation requires a validated archive.

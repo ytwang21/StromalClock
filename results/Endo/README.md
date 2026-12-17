@@ -1,3 +1,5 @@
+> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.
+
 # Endo aggregate results
 
 Compact aggregate tables from the original source release. [Complete result gallery](../../TabulaStromal_Rebenchmark_2026/) · [Results Part 3](../../docs/results/Results_Part3_StableFeatures_Mechanisms.md).

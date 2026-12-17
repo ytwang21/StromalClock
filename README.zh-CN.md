@@ -1,25 +1,21 @@
 # TabulaStromal
 
-本次更新为 **2026-11-25** 经审计结果快照，包含 [F1 图谱](F1_StromalAtlas/)、[F2 模型表现](F2_ModelPerformance/)、[F3 下游机制关联](F3_ds_analysis/)、[Rebenchmark](TabulaStromal_Rebenchmark_2026/) 与 [CellAge](CellAge_Exploration/) 五个模块。
+本仓库已更新为 **2026-12-17 的五张主图版本**。StromalClock 指年龄预测流程；TabulaStromal 指本项目及相关数据库/网页扩展。
 
-[英文首页及模型图](README.md) · [56 页下游 PPT](F3_ds_analysis/TabulaStromal_F3_Downstream_Results_20261119.pptx) · [三段英文 Results 与 Word/PDF](docs/results/) · [审计清单](audit/README.md)
+## 当前图件
 
-## 更新后的 Model Overview
+| 主图 | 内容 | 页面 |
+|---|---|---|
+| Figure 1 | 人类基质细胞图谱及探索性年龄组成趋势 | [图件与源表](Paper_Figure_Redistribution/Main_Fig/Fig1/README.md) |
+| Figure 2 | 时钟概览、14 类模型和最终紧凑时钟表现 | [图件与源表](Paper_Figure_Redistribution/Main_Fig/Fig2/README.md) |
+| Figure 3 | 稳定特征、7 套衰老名单、功能及调控先验 | [图件与源表](Paper_Figure_Redistribution/Main_Fig/Fig3/README.md) |
+| Figure 4 | 遗传性状背景及依赖于基因注释的关联 | [图件与源表](Paper_Figure_Redistribution/Main_Fig/Fig4/README.md) |
+| Figure 5 | 外部癌细胞系的实测药物反应关联 | [图件与源表](Paper_Figure_Redistribution/Main_Fig/Fig5/README.md) |
 
-![更新后的 TabulaStromal workflow](docs/assets/TabulaStromal_Workflow_V6.png)
+最终 Fibroblast/Endothelial 时钟分别保留 724/375 个 Celltype_Gene 特征、662/360 个去重基因和 28/24 个状态。训练拟合 n=650/442，R²=0.953/0.905，MAE=4.90/6.71 年。适配后 ALL100 外部结果 n=93/77，R²=0.249/0.318，MAE=9.92/11.13 年；这些样本参与适配或历史模型选择，不能称为独立外部验证。Figure 2F 中其他 13 个模型未适配，排名不构成公平协议下的算法优越性证明。
 
-原图分辨率为 6144 × 4096。训练评估区下方为当前模型的开发集内拟合；外部评估区下方为参与模型选择的 adapted ALL100 结果。这些图中的 MAD 是预测误差中位数（MedAE）。上方 r=0.602 示例以及 healthy-only、donor 和 GWAS 等示意标签的解释见 [workflow 说明及来源](docs/workflow.md)。
+图谱细胞数为 5,916,760/2,239,277；样本标签和 GSE/GSM 代理单位不等同核实过的独立供者。图中 atlas 组成趋势的调整后检验均未显著。稳定基因的名单交集不是衰老驱动因子的证明。iFibro 的 1,629 个显著 Catalog 标签中，1,622 个包含 FADS2；没有显式衰老性状通过全可检验家族 q<0.05。药物结果为 12 套无方向签名与癌细胞系实测 AUC 的关联，共 18,012 项检验、56 个稳健 profile–signature 配对，不能解读为正常基质细胞抗衰老疗效。
 
-## Model Performance
+[三个英文 Results 及 Word/PDF](docs/results/README.md) · [证据登记](evidence/evidence_registry.csv) · [图件索引](audit/figure_manifest.csv) · [审计说明](audit/README.md)
 
-![当前 Figure 2](F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.png)
-
-当前 compact EN 保留 750/350 个 Celltype_Gene 特征、678/337 个基因、各 27 个状态。开发集 R²≈0.950 是训练内拟合；ALL100 外部 R²=0.377/0.391 的模型选择使用了外部结局，不能视为独立验证；REUSED70 也参与过选择。Figure 2 B–D 是旧 fold-4 benchmark，E/F 是当前开发集拟合。MAD 的两种实际定义已分别说明。
-
-F3 包含稳定入选特征、功能富集、LISA2、RNA prior network、成人 raw-count ECM 和当前选定状态的 CellAge 结果。图和汇总表均已加入网页。共有基因、富集和调控关联不能直接写成共同因果衰老机制；相对 hUSI 状态差异不是随年龄增加或 age acceleration。
-
-明确排除 `VenEC_CLU_eye_audit` 与 `F3_features/Age10_20_audit_20261117` 审计子树及全部后代。合法结果中的 Celltype 名称不等于被排除的审计目录。
-
-完整元数据发现 1,153,427 条（含环境/历史文件），实际读取并复核哈希的核心文件 530 个。公开 319 个原始图像/PDF、269 个汇总/证据表和经路径泛化的原始 PPTX。完整 cache 路径清单只留在本地 ignored outputs；不上传表达矩阵、模型或单样本预测/评分行。
-
-运行方法、依赖、可复现性边界和授权信息见[英文首页](README.md)、[数据规范](docs/data.md)、[复现说明](docs/reproducing.md)及 [NOTICE](NOTICE)。本仓库结果草稿不表示论文已经发表。
+原始 PNG/PDF 字节保留；名单、统计结果和多重校正家族未因发布而改变。公开范围不含临床样本逐例预测、表达矩阵、模型权重或完整未投稿论文。11 月版本及旧 PPT 保留为历史快照。两个既定 F3 audit 子树继续排除。

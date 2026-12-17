@@ -1,22 +1,11 @@
-# Current result audit and public release
+# Current public evidence and provenance
 
-The completed five-root metadata discovery contains **1,153,427 entries**, including dependencies, historical runs and caches. This is metadata discovery, not a claim to read every file. The full path-level inventory remains local in ignored `outputs/source_audit/full_file_inventory.csv.gz`; the public summary accounts for every entry.
+The current release is the 17 December 2026 five-figure edition. [current_release.json](current_release.json) defines its scope; [figure_manifest.csv](figure_manifest.csv) identifies all ten master PNG/PDF files. The [evidence register](../evidence/evidence_registry.csv) contains 278 records with original row selectors, public evidence locations and interpretation limits.
 
-The content-read inventory records **530 files** with source hashes and modification times. This update rechecked the complete current content-read set and refreshed the five-root metadata inventory. Both overview PNG copies are matched to the original source; [workflow provenance](workflow_refresh.json) is retained. The public payload contains 319 original image/PDF assets, 269 aggregate/evidence tables and the portable-text version of the 56-slide PPTX. No cell/sample-level observations, predictions, model bundles or matrices are published.
+The [local scientific receipt](local_scientific_audit.json) records 397 numerical/statistical checks performed on the original inputs. Clinical sample-pair predictions remain private; corresponding aggregate metrics and the source hashes/receipt are public. A local receipt is not misrepresented as a new public rerun. [source_recheck.csv](source_recheck.csv) rechecks the 89 recorded sources; only Figure 2's README and caption naming text changed after that audit, with registered scientific tables unchanged.
 
-| Record | Meaning |
-|---|---|
-| [scan_summary.json](scan_summary.json), [source_tree_summary.csv](source_tree_summary.csv) | Five-root complete metadata counts and categories |
-| [file_inventory.csv](file_inventory.csv) | Actually read core content, hashes and source-read scope |
-| [figure_inventory.csv](figure_inventory.csv) | Result figure candidates after dependency/private-path filtering; published status is separate |
-| [released_assets.csv](released_assets.csv) | Reviewed source/export hashes, transformations and protocol scope |
-| [workflow_refresh.json](workflow_refresh.json) | Original workflow dimensions and hashes, rechecked during the current five-root metadata refresh |
-| [figure_manifest.csv](figure_manifest.csv) | Current manuscript Figure 1–7 / Extended Data / supplementary panel assignments |
-| [claim_to_evidence_report.csv](claim_to_evidence_report.csv) | 47 current Results paragraph/table mappings |
-| [Evidence registry](../evidence/evidence_registry.csv) | 96,418 source-verified aggregate evidence entries; current and historical branches retained separately |
-| [numeric_and_statistical_checks.csv](numeric_and_statistical_checks.csv) | 4,066 distinct saved-output checks, zero failures |
-| [manuscript_numeric_consistency.csv](manuscript_numeric_consistency.csv) | 167 current main-text rounded-value checks |
-| [references_verified.csv](references_verified.csv) | Twenty-two verified bibliography records |
-| [docx_validation_report.md](docx_validation_report.md), [docx_rendering_report.md](docx_rendering_report.md) | Current Results Word content, actual PDF rendering and hash receipts |
+Complete aggregate correction families are exported for functional ORA, TF prior-target ORA, GWAS Catalog, complete scored-GWAS tests, and drug-response correlations. `scripts/validate_results_release.py` recalculates eligible BH families and selected aggregate statistics from these public files. Source PNG/PDF hashes must match unchanged original bytes. Public release checks and Word rendering receipts bind to the exact delivered artifacts.
 
-Both excluded F3 audit subtrees and all descendants are absent from published paths. Original scientific images are unchanged. Presentation XML paths are generalized, with all embedded image bytes retained. PPT summaries are not replacements for statistical source tables. Counts do not equate sample proxies with independently verified donors.
+file_inventory.csv and figure_inventory.csv describe the source five-figure edition and directly audited inputs, including metadata for inputs that are not redistributed. released_assets.csv describes actual public files and distinguishes historical files from current exports. Historical 25 November counts are retained in [historical_release_20261125.json](historical_release_20261125.json) and are not current-release counts. The older million-entry discovery is not claimed as a fresh read of every file.
+
+The exclusions VenEC_CLU_eye_audit and F3_features/Age10_20_audit_20261117 remain in force. Clinical sample identifiers/predictions, raw expression matrices, model weights and credentials are not published by this update. Cancer ModelID point rows in Figure 5 are public CCLE/PRISM cell-line observations, not human-cohort participant records. Full unsubmitted manuscript chapters are not part of this export.

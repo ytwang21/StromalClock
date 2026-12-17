@@ -1,3 +1,5 @@
+> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/TabulaStromal/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+
 # Current results and interpretation
 
 The 25 November release supersedes the old Results narrative. Read [Part 1](results/Results_Part1_StromalAtlas.md), [Part 2](results/Results_Part2_ClockPerformance_CellAge.md), [Part 3](results/Results_Part3_StableFeatures_Mechanisms.md), [panel legends](results/Figure_Legends.md), and [verified references](results/References.md).

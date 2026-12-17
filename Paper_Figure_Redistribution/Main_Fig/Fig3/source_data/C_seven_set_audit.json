@@ -1,0 +1,32 @@
+{
+  "Fibroblast": {
+    "totals": {
+      "SenMayo": 10,
+      "CellAge": 45,
+      "SigRS": 62,
+      "SenUp": 45,
+      "AgingAtlas": 28,
+      "ASIG": 66,
+      "GenAge": 20
+    },
+    "total_genes": 662,
+    "annotated": 174,
+    "source": "<PROJECT_PARENT>/AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Fibro_Accelerated_20261102/results/Fibro/enrichment/provided_gene_sets_cleaned.json",
+    "source_sha256": "50eab71be5a34b75a7f9201b708bf64ad2bfce37290cfa40e658211325e88556"
+  },
+  "Endothelial": {
+    "totals": {
+      "SenMayo": 6,
+      "CellAge": 25,
+      "SigRS": 24,
+      "SenUp": 18,
+      "AgingAtlas": 12,
+      "ASIG": 23,
+      "GenAge": 6
+    },
+    "total_genes": 360,
+    "annotated": 77,
+    "source": "<PROJECT_PARENT>/AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Endo/enrichment/provided_gene_sets_cleaned.json",
+    "source_sha256": "50eab71be5a34b75a7f9201b708bf64ad2bfce37290cfa40e658211325e88556"
+  }
+}

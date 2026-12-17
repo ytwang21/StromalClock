@@ -1,27 +1,34 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-12-17",
+  "edition": "current five-figure paper redistribution",
+  "figure_count": 5,
   "modules": [
     "F1_StromalAtlas",
     "F2_ModelPerformance",
     "F3_ds_analysis",
+    "F5_durg_gwas/GWAS",
+    "F5_durg_gwas/Drug",
     "TabulaStromal_Rebenchmark_2026",
     "CellAge_Exploration"
   ],
+  "evidence_records": 278,
+  "source_reads_reverified": 89,
+  "local_statistical_checks": 397,
   "exclusions": [
-    "F3_ds_analysis/**/VenEC_CLU_eye_audit/**",
-    "F3_ds_analysis/F3_features/Age10_20_audit_20261117/**"
+    "VenEC_CLU_eye_audit",
+    "F3_features/Age10_20_audit_20261117"
   ],
-  "source_files": 1153427,
-  "source_reads_reverified": 530,
-  "evidence_records": 96418,
-  "claim_mappings": 47,
-  "figure_candidates": 2021,
-  "original_figure_files": 319,
-  "aggregate_tables": 269,
-  "presentations": 1,
-  "downstream_slides": 56,
-  "downstream_image_placements": 74,
-  "downstream_unique_original_images": 72,
-  "raw_data_or_individual_predictions_published": false,
-  "complete_inventory_public": false
+  "raw_clinical_predictions_exported": false,
+  "full_unsubmitted_manuscript_exported": false,
+  "source_figure_bytes_preserved": true,
+  "current_feature_counts": [
+    724,
+    375
+  ],
+  "unique_gene_counts": [
+    662,
+    360
+  ],
+  "model_families": 14,
+  "previous_release_commit": "c09c390479d2340a3438c4ccf2f1c9f5c591a900"
 }

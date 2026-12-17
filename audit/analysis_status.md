@@ -1,5 +1,7 @@
-# Release status — 25 November 2026
+# Release status — 17 December 2026
 
-Five result roots and the 56-slide F3 presentation were read through the completed manuscript audit; core content SHA256 values were rechecked before public export. Current Results 1–3, source-specific legends, references, figures, aggregate tables and evidence were updated. Excluded F3 trees do not contribute published paths or claims. Word/PDF validity is bound to exact hashes in the rendering report.
+The current release follows Main Figures 1–5 and their registered scientific tables. The homepage, figure gallery, three public English Results sections, editable Word/PDF copies and evidence register are updated. Figure 2 naming distinguishes StromalClock from the associated TabulaStromal extension.
 
-Remaining limitations are scientific/reporting boundaries: unresolved donor identity, outcome-informed external selection, unavailable models due to coverage, overlapping signatures and lack of causal/longitudinal outcome validation. These do not imply unperformed experiments were completed.
+The original clinical prediction pairs stay private. The 397-check local receipt is distinct from reproducible public aggregate checks. Current master figures retain original source bytes; only document display renders are resized. See [current scope](current_release.json), [scientific checks](results_release_validation.json), [Word/PDF checks](docx_rendering_report.md), and [interpretation boundaries](inconsistency_report.md).
+
+Historical November analyses and the 56-slide presentation remain available under their original paths. Their result values do not override the current five-figure edition.

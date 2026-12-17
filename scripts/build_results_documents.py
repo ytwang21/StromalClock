@@ -62,15 +62,22 @@ def plain(text):
 
 
 def configured():
-    doc = Document()
+    # The server's partial python-docx installation lacks its default template.
+    # Reuse the valid tracked Word package while clearing old content and links.
+    doc = Document(DIR / 'Results_Part1_StromalAtlas.docx')
+    for child in list(doc._element.body):
+        if child.tag != qn('w:sectPr'):doc._element.body.remove(child)
+    for rid,rel in list(doc.part.rels.items()):
+        if rel.reltype in {RT.HYPERLINK,RT.IMAGE}:doc.part.drop_rel(rid)
     sec = doc.sections[0]
-    sec.top_margin = sec.bottom_margin = Inches(.85)
-    sec.left_margin = sec.right_margin = Inches(.9)
+    sec.page_width=Inches(8.2677);sec.page_height=Inches(11.6929)
+    sec.top_margin = sec.bottom_margin = Inches(.7)
+    sec.left_margin = sec.right_margin = Inches(.75)
     normal = doc.styles['Normal']
     normal.font.name = 'Times New Roman'
     normal.font.size = Pt(11)
-    normal.paragraph_format.line_spacing = 1.3
-    normal.paragraph_format.space_after = Pt(7)
+    normal.paragraph_format.line_spacing = 1.10
+    normal.paragraph_format.space_after = Pt(6)
     normal.paragraph_format.widow_control = True
     for level, size in [(1,17), (2,13), (3,11)]:
         style=doc.styles[f'Heading {level}']
@@ -84,8 +91,9 @@ def configured():
         for attribute in ['ascii','hAnsi','eastAsia','cs']:
             fonts.set(qn('w:'+attribute),'Times New Roman')
     doc.core_properties.title='TabulaStromal — evidence-linked Results'
-    doc.core_properties.author='TabulaStromal project'
-    footer=sec.footer.paragraphs[0];footer.alignment=WD_ALIGN_PARAGRAPH.RIGHT
+    doc.core_properties.author=''
+    doc.core_properties.last_modified_by=''
+    footer=sec.footer.paragraphs[0];footer.clear();footer.alignment=WD_ALIGN_PARAGRAPH.RIGHT
     footer.add_run('TabulaStromal  |  ')
     field=OxmlElement('w:fldSimple');field.set(qn('w:instr'),'PAGE')
     footer._p.append(field)
@@ -96,10 +104,31 @@ def append_markdown(doc, text, source):
     expected, tables = [], []
     lines = text.splitlines()
     i = 0
+    after_figure=False
+    caption_parts=re.split(r'^## Figure (\d)\. ',(DIR/'Figure_Legends.md').read_text(),flags=re.M)
+    captions={int(caption_parts[j]):caption_parts[j+1].strip().replace('\n',' ') for j in range(1,len(caption_parts),2)}
     while i < len(lines):
         line = lines[i].strip()
         if not line:
             i += 1; continue
+        image=re.fullmatch(r'!\[([^]]*)\]\(([^)]+)\)',line)
+        if image:
+            target=(source.parent/image.group(2)).resolve()
+            import io, fitz
+            # Embed a bounded display render; original PNG/PDF masters stay unchanged.
+            with fitz.open(target.with_suffix(".pdf")) as figure_pdf:
+                page=figure_pdf[0];ratio=page.rect.width/page.rect.height
+                pix=page.get_pixmap(matrix=fitz.Matrix(1800/page.rect.width,1800/page.rect.width),alpha=False)
+                picture=io.BytesIO(pix.tobytes("png"))
+            h=min(6.65,6.7/ratio)
+            p=doc.add_paragraph();p.paragraph_format.page_break_before=True
+            p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+            p.add_run().add_picture(picture,width=Inches(h*ratio),height=Inches(h))
+            n=int(re.search(r'Figure (\d)',image.group(1)).group(1))
+            cap=f'Figure {n}. '+captions[n]
+            p=doc.add_paragraph(cap);p.paragraph_format.line_spacing=1.;p.paragraph_format.space_after=Pt(4)
+            for run in p.runs:run.font.size=Pt(9)
+            expected.append(cap);after_figure=True;i+=1;continue
         if line.startswith('|'):
             rows = []
             while i < len(lines) and lines[i].strip().startswith('|'):
@@ -130,6 +159,7 @@ def append_markdown(doc, text, source):
             tables.append(rows)
             continue
         if line.startswith('#'):
+            if after_figure:doc.add_page_break();after_figure=False
             level = len(line)-len(line.lstrip('#'))
             value = plain(line[level:].strip())
             heading=doc.add_heading(level=min(level,3))
@@ -141,7 +171,10 @@ def append_markdown(doc, text, source):
         while i<len(lines) and lines[i].strip() and not lines[i].startswith(('#','|')):
             paragraph.append(lines[i].strip());i += 1
         value=plain(' '.join(paragraph))
-        rich_text(doc.add_paragraph(),' '.join(paragraph),source)
+        para=doc.add_paragraph();rich_text(para,' '.join(paragraph),source)
+        if after_figure:
+            para.paragraph_format.line_spacing=1.;para.paragraph_format.space_after=Pt(3)
+            for run in para.runs:run.font.size=Pt(9)
         expected.append(value)
     return expected,tables
 

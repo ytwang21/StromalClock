@@ -1,3 +1,5 @@
+> **Historical results.** This page retains its earlier analysis definitions. Current claims and panel numbering follow the [five-figure edition](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig).
+
 # CellAge — Score provenance and current-model state analysis
 
 The historical 20261030 snapshot contains hUSI scores for 1,665,482/536,017 fibroblast/endothelial-lineage cells and recSID recommendations for 1,372,858/352,228 cells. Its K8000 partial clock branch is not the current compact clock. hUSI is a senescence-associated transcriptomic score, not age in years; recSID dimensions are identity recommendations, not verified senescence intensities.

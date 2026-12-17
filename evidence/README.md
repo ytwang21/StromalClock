@@ -1,3 +1,3 @@
-# Source-linked aggregate evidence
+# Current evidence register
 
-The registry preserves verified values and stable evidence IDs from the completed 25 November audit, including explicitly separate current and historical branches. It contains aggregate results, not individual prediction or score rows. Personal server prefixes are generalized. Current paragraph/table mappings are in [the claim report](../audit/claim_to_evidence_report.csv); source/output hashes are in [released assets](../audit/released_assets.csv). The registry can be downloaded when GitHub's CSV preview limit is exceeded.
+[evidence_registry.csv](evidence_registry.csv) contains 278 current five-figure records. Each record distinguishes its original source, public support, selector and inferential scope. Aggregate metrics are supplied for clinical prediction results; individual predictions remain outside the repository. `support_type` explicitly identifies receipt-based private-pair recomputation. Direct public source tables are linked where available. Neither an annotation overlap nor an external cancer-cell correlation is labeled causal or therapeutic validation.

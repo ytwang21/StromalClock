@@ -1,0 +1,24 @@
+{
+  "Endothelial": {
+    "nodes": 88,
+    "edges": 162,
+    "node_positions_unchanged": true,
+    "legend_left_edges": [
+      0.82,
+      0.82,
+      0.82,
+      0.82
+    ],
+    "gene_TF_fontsize": 14,
+    "celltype_fontsize": 10,
+    "legend_fontsize": 12,
+    "network_xlim": [
+      -2.91,
+      2.91
+    ],
+    "network_diameter_inches": 9.856485223367699,
+    "legend_stack_height_inches": 8.61,
+    "network_equal_aspect": true,
+    "source_gene_score_scale": 1.163593641583699
+  }
+}

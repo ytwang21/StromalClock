@@ -1,0 +1,3 @@
+lineage,n_features,n_unique_genes,n_states,source_nonzero,development_n,development_R2,development_MAE,external_n,external_R2,external_MAE,external_MedAE,n_adapt,reused70_n,reused70_R2,reused70_MAE,external_scope
+Fibroblast,724,662,28,645,650,0.9532601527784704,4.896234571688309,93,0.2487865606445897,9.923924976711357,6.245969546024874,28,65,0.036931061631033324,13.264842836064718,ALL100; includes adaptation and selection reuse; not independent
+Endothelial,375,360,24,338,442,0.904588120963544,6.707319795160558,77,0.3179388256911505,11.125728733300985,10.5636380756184,23,54,-0.019041202403690782,13.098437494703898,ALL100; includes adaptation and selection reuse; not independent

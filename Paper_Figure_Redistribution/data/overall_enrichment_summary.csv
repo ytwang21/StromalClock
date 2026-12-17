@@ -1,0 +1,13 @@
+lineage,Database,n_query,n_background,n_tests,n_FDR05,n_FDR10
+Fibroblast,GO_BP,662,11699,4289,0,0
+Fibroblast,GO_CC,662,11699,390,1,1
+Fibroblast,GO_MF,662,11699,877,0,1
+Fibroblast,KEGG,662,11699,312,0,2
+Fibroblast,Reactome,662,11699,1779,0,0
+Fibroblast,MSigDB Hallmark,662,11699,50,3,11
+Endothelial,GO_BP,360,11520,4233,2,2
+Endothelial,GO_CC,360,11520,390,0,1
+Endothelial,GO_MF,360,11520,871,0,0
+Endothelial,KEGG,360,11520,312,1,1
+Endothelial,Reactome,360,11520,1773,3,3
+Endothelial,MSigDB Hallmark,360,11520,50,0,1

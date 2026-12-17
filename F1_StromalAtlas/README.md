@@ -1,19 +1,13 @@
-# F1 — Human stromal atlas
+# F1_StromalAtlas
 
-![Stromal atlas](figures/Fig1_StromalAtlas_main.png)
+## Current Figure 1: Human stromal atlas and exploratory age composition
 
-The full reference contains **5,916,760 fibroblast** and **2,239,277 endothelial-lineage cells**, with **4,818/3,553 sample labels** and **848/748 study labels**. These are not verified unique donor counts. The source atlas includes heterogeneous disease annotations.
+![Current Figure 1](../Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1_StromalAtlas_main.png)
 
-The UMAPs display 160,000 stratified representative cells per lineage; counts and expression summaries use the full source. Detailed annotation resolves 32/38 states. The `pan`/organ-like Celltype suffixes are naming categories, not original anatomical tissue metadata. Marker/signature agreement is retrospective rather than blinded identity validation.
+[Vector PDF](../Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1_StromalAtlas_main.pdf) · [Current panels and source data](../Paper_Figure_Redistribution/Main_Fig/Fig1/README.md) · [Current evidence](../evidence/evidence_registry.csv)
 
-[Results Part 1](../docs/results/Results_Part1_StromalAtlas.md) · [Full PDF](figures/Fig1_StromalAtlas_main.pdf) · [Figure gallery](figures/) · [Aggregate source tables](tables/) · [Evidence](evidence/evidence_registry.csv) · [File inventory](audit/file_inventory.csv)
+The current edition is dated 2026-12-17. The current Figure 1 supersedes older panel numbering. Current Figure 3 uses CollecTRI prior-target ORA, not LISA2; genetic context and drug-response associations are now Figures 4 and 5. Read [the three updated English Results sections](../docs/results/README.md).
 
-## Annotation curation and integration diagnostics
+## Historical assets
 
-Marker-name revision preserves 32/38 annotation units; frozen model features retain their earlier labels. Stored full-reference BBKNN graphs used tissue as the batch key. Conditional same-study enrichment remains 23.82-fold/16.26-fold above random mixing within tissue-by-broad-state strata. Matched reconstructed scIB is not full-graph scIB or scVI. External label transfer updates 79,285/47,847 cells and retains low-support assignments; it does not change saved clock-cohort validation.
-
-![Fibroblast integration diagnostics](figures/BatchRemoval_Fibroblast_Diagnostics.png)
-
-![Endothelial integration diagnostics](figures/BatchRemoval_Endothelial_Diagnostics.png)
-
-[Aggregate tables](tables/) · [Updated Results Part 1](../docs/results/Results_Part1_StromalAtlas.md)
+Other files retained in this module, including older tables, extended figures and presentations, preserve the 25 November snapshot. They have their own definitions and do not describe the current compact 724/375-feature clocks. Refer to their source/date before comparing values. Raw expression inputs and fitted weights are not bundled.

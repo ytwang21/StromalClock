@@ -1,0 +1,13 @@
+Query,Lineage,Celltype,N_tested,N_negative_FDR,N_robust,Top_drug,Top_r,Top_query_FDR
+Fibroblast__Global,Fibroblast,Global,1501,21,4,7-hydroxystaurosporine,-0.2126631807511309,0.0014133260632754
+Fibroblast__eFibro_COL6A3_pan,Fibroblast,eFibro_COL6A3_pan,1501,6,0,anagrelide,-0.146997241512524,0.0156591581503981
+Fibroblast__Myfibro_TAGLN_pan,Fibroblast,Myfibro_TAGLN_pan,1501,170,28,bis(maltolato)oxovanadium(IV),-0.3245967954552514,2.671684506807573e-09
+Fibroblast__Myfibro_CALD1_pan,Fibroblast,Myfibro_CALD1_pan,1501,10,3,isometheptene-mucate,-0.2452213057149099,0.0051849252915518
+Fibroblast__qFibro_CLU_pan,Fibroblast,qFibro_CLU_pan,1501,8,2,dabrafenib,-0.1907411360156247,0.0047614088554584
+Fibroblast__Myfibro_FMN1_eye,Fibroblast,Myfibro_FMN1_eye,1501,3,0,FLI-06,-0.1459290308795156,0.0632323977463269
+Endothelial__Global,Endothelial,Global,1501,11,5,dasatinib,-0.3248856779404693,9.157641635217963e-10
+Endothelial__VenEC_DKK3_eye,Endothelial,VenEC_DKK3_eye,1501,24,1,poziotinib,-0.1956929392868151,0.0009621692539884
+Endothelial__EndoMT_CFD_pan,Endothelial,EndoMT_CFD_pan,1501,13,4,bis(maltolato)oxovanadium(IV),-0.2086198368515778,0.0045431986405336
+Endothelial__CapEC_ESAM_pan,Endothelial,CapEC_ESAM_pan,1501,12,3,dasatinib,-0.2868601757598252,4.036734334604056e-07
+Endothelial__ArtEC_ABCB1_brain,Endothelial,ArtEC_ABCB1_brain,1501,4,1,navitoclax,-0.1808375465732207,0.0464287127393908
+Endothelial__ArtEC_LDB2_pan,Endothelial,ArtEC_LDB2_pan,1501,11,5,poziotinib,-0.2141346131316212,0.0008690694602023

@@ -1,0 +1,332 @@
+source,target,Edge_Type,Celltype,TF,Gene,weight,TF_P_value,TF_FDR,Evidence,lineage
+TF::BMAL1,Cell::eFibro_COL6A3_pan,TF_Cell,eFibro_COL6A3_pan,BMAL1,,,1.1608469006534616e-05,0.0199655763823196,Celltype ORA,Fibroblast
+TF::BMAL1,Gene::PER2,TF_Gene,eFibro_COL6A3_pan,BMAL1,PER2,1.0,1.1608469006534616e-05,0.0199655763823196,CollecTRI curated signed prior,Fibroblast
+TF::BMAL1,Gene::MAOA,TF_Gene,eFibro_COL6A3_pan,BMAL1,MAOA,1.0,1.1608469006534616e-05,0.0199655763823196,CollecTRI curated signed prior,Fibroblast
+TF::BMAL1,Gene::PER3,TF_Gene,eFibro_COL6A3_pan,BMAL1,PER3,1.0,1.1608469006534616e-05,0.0199655763823196,CollecTRI curated signed prior,Fibroblast
+TF::BMAL1,Gene::BHLHE40,TF_Gene,eFibro_COL6A3_pan,BMAL1,BHLHE40,1.0,1.1608469006534616e-05,0.0199655763823196,CollecTRI curated signed prior,Fibroblast
+TF::CLOCK,Cell::eFibro_COL6A3_pan,TF_Cell,eFibro_COL6A3_pan,CLOCK,,,1.298996511536736e-05,0.0199655763823196,Celltype ORA,Fibroblast
+TF::CLOCK,Gene::PER2,TF_Gene,eFibro_COL6A3_pan,CLOCK,PER2,1.0,1.298996511536736e-05,0.0199655763823196,CollecTRI curated signed prior,Fibroblast
+TF::CLOCK,Gene::FKBP5,TF_Gene,eFibro_COL6A3_pan,CLOCK,FKBP5,1.0,1.298996511536736e-05,0.0199655763823196,CollecTRI curated signed prior,Fibroblast
+TF::CLOCK,Gene::PER3,TF_Gene,eFibro_COL6A3_pan,CLOCK,PER3,1.0,1.298996511536736e-05,0.0199655763823196,CollecTRI curated signed prior,Fibroblast
+TF::CLOCK,Gene::BHLHE40,TF_Gene,eFibro_COL6A3_pan,CLOCK,BHLHE40,1.0,1.298996511536736e-05,0.0199655763823196,CollecTRI curated signed prior,Fibroblast
+TF::KLF11,Cell::eFibro_COL6A3_pan,TF_Cell,eFibro_COL6A3_pan,KLF11,,,0.0001061337948826,0.1087517618230392,Celltype ORA,Fibroblast
+TF::KLF11,Gene::PLA2G4A,TF_Gene,eFibro_COL6A3_pan,KLF11,PLA2G4A,-1.0,0.0001061337948826,0.1087517618230392,CollecTRI curated signed prior,Fibroblast
+TF::KLF11,Gene::MAOA,TF_Gene,eFibro_COL6A3_pan,KLF11,MAOA,1.0,0.0001061337948826,0.1087517618230392,CollecTRI curated signed prior,Fibroblast
+TF::NFKB,Cell::eFibro_COL6A3_pan,TF_Cell,eFibro_COL6A3_pan,NFKB,,,0.0001664840825151,0.1279430174128974,Celltype ORA,Fibroblast
+TF::NFKB,Gene::CD40,TF_Gene,eFibro_COL6A3_pan,NFKB,CD40,1.0,0.0001664840825151,0.1279430174128974,CollecTRI curated signed prior,Fibroblast
+TF::NFKB,Gene::SOD2,TF_Gene,eFibro_COL6A3_pan,NFKB,SOD2,1.0,0.0001664840825151,0.1279430174128974,CollecTRI curated signed prior,Fibroblast
+TF::NFKB,Gene::IL15,TF_Gene,eFibro_COL6A3_pan,NFKB,IL15,1.0,0.0001664840825151,0.1279430174128974,CollecTRI curated signed prior,Fibroblast
+TF::NFKB,Gene::PTGDS,TF_Gene,eFibro_COL6A3_pan,NFKB,PTGDS,1.0,0.0001664840825151,0.1279430174128974,CollecTRI curated signed prior,Fibroblast
+TF::NFKB,Gene::TNFSF13B,TF_Gene,eFibro_COL6A3_pan,NFKB,TNFSF13B,1.0,0.0001664840825151,0.1279430174128974,CollecTRI curated signed prior,Fibroblast
+TF::NFKB,Gene::PLA2G4A,TF_Gene,eFibro_COL6A3_pan,NFKB,PLA2G4A,1.0,0.0001664840825151,0.1279430174128974,CollecTRI curated signed prior,Fibroblast
+TF::NFKB,Gene::PDGFRA,TF_Gene,eFibro_COL6A3_pan,NFKB,PDGFRA,1.0,0.0001664840825151,0.1279430174128974,CollecTRI curated signed prior,Fibroblast
+TF::NFKB,Gene::BHLHE40,TF_Gene,eFibro_COL6A3_pan,NFKB,BHLHE40,1.0,0.0001664840825151,0.1279430174128974,CollecTRI curated signed prior,Fibroblast
+TF::NFKB,Gene::PID1,TF_Gene,eFibro_COL6A3_pan,NFKB,PID1,1.0,0.0001664840825151,0.1279430174128974,CollecTRI curated signed prior,Fibroblast
+TF::NPAS2,Cell::eFibro_COL6A3_pan,TF_Cell,eFibro_COL6A3_pan,NPAS2,,,0.0006803621801646,0.3137987242944105,Celltype ORA,Fibroblast
+TF::NPAS2,Gene::PER2,TF_Gene,eFibro_COL6A3_pan,NPAS2,PER2,1.0,0.0006803621801646,0.3137987242944105,CollecTRI curated signed prior,Fibroblast
+TF::NPAS2,Gene::MAOA,TF_Gene,eFibro_COL6A3_pan,NPAS2,MAOA,1.0,0.0006803621801646,0.3137987242944105,CollecTRI curated signed prior,Fibroblast
+TF::TP53,Cell::Myfibro_TAGLN_pan,TF_Cell,Myfibro_TAGLN_pan,TP53,,,0.0023775692542342,0.4567904929697604,Celltype ORA,Fibroblast
+TF::TP53,Gene::STMN1,TF_Gene,Myfibro_TAGLN_pan,TP53,STMN1,-1.0,0.0023775692542342,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::TP53,Gene::SGIP1,TF_Gene,Myfibro_TAGLN_pan,TP53,SGIP1,1.0,0.0023775692542342,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::TP53,Gene::CHEK1,TF_Gene,Myfibro_TAGLN_pan,TP53,CHEK1,-1.0,0.0023775692542342,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::TP53,Gene::TRAF4,TF_Gene,Myfibro_TAGLN_pan,TP53,TRAF4,1.0,0.0023775692542342,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::TP53,Gene::EZH2,TF_Gene,Myfibro_TAGLN_pan,TP53,EZH2,-1.0,0.0023775692542342,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::TP53,Gene::MAP4K4,TF_Gene,Myfibro_TAGLN_pan,TP53,MAP4K4,1.0,0.0023775692542342,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::TP53,Gene::CKS2,TF_Gene,Myfibro_TAGLN_pan,TP53,CKS2,-1.0,0.0023775692542342,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::TP53,Gene::SERPINH1,TF_Gene,Myfibro_TAGLN_pan,TP53,SERPINH1,1.0,0.0023775692542342,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::TP53,Gene::SRGN,TF_Gene,Myfibro_TAGLN_pan,TP53,SRGN,1.0,0.0023775692542342,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::E2F4,Cell::Myfibro_TAGLN_pan,TF_Cell,Myfibro_TAGLN_pan,E2F4,,,0.0077835717091668,0.7975566477992958,Celltype ORA,Fibroblast
+TF::E2F4,Gene::STMN1,TF_Gene,Myfibro_TAGLN_pan,E2F4,STMN1,1.0,0.0077835717091668,0.7975566477992958,CollecTRI curated signed prior,Fibroblast
+TF::E2F4,Gene::CDCA7,TF_Gene,Myfibro_TAGLN_pan,E2F4,CDCA7,1.0,0.0077835717091668,0.7975566477992958,CollecTRI curated signed prior,Fibroblast
+TF::E2F4,Gene::CKS2,TF_Gene,Myfibro_TAGLN_pan,E2F4,CKS2,1.0,0.0077835717091668,0.7975566477992958,CollecTRI curated signed prior,Fibroblast
+TF::E2F4,Gene::CHEK1,TF_Gene,Myfibro_TAGLN_pan,E2F4,CHEK1,1.0,0.0077835717091668,0.7975566477992958,CollecTRI curated signed prior,Fibroblast
+TF::TP63,Cell::Myfibro_TAGLN_pan,TF_Cell,Myfibro_TAGLN_pan,TP63,,,0.0096604315910703,0.8379684952760118,Celltype ORA,Fibroblast
+TF::TP63,Gene::CKS2,TF_Gene,Myfibro_TAGLN_pan,TP63,CKS2,-1.0,0.0096604315910703,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::TP63,Gene::TRAF4,TF_Gene,Myfibro_TAGLN_pan,TP63,TRAF4,1.0,0.0096604315910703,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::TP63,Gene::SGIP1,TF_Gene,Myfibro_TAGLN_pan,TP63,SGIP1,1.0,0.0096604315910703,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::TP63,Gene::IGFBP2,TF_Gene,Myfibro_TAGLN_pan,TP63,IGFBP2,1.0,0.0096604315910703,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::NR4A2,Cell::Myfibro_TAGLN_pan,TF_Cell,Myfibro_TAGLN_pan,NR4A2,,,0.0123145108861459,0.8584867853468493,Celltype ORA,Fibroblast
+TF::NR4A2,Gene::SRGN,TF_Gene,Myfibro_TAGLN_pan,NR4A2,SRGN,1.0,0.0123145108861459,0.8584867853468493,CollecTRI curated signed prior,Fibroblast
+TF::ERG,Cell::Myfibro_TAGLN_pan,TF_Cell,Myfibro_TAGLN_pan,ERG,,,0.0183836564247081,1.0,Celltype ORA,Fibroblast
+TF::ERG,Gene::EZH2,TF_Gene,Myfibro_TAGLN_pan,ERG,EZH2,1.0,0.0183836564247081,1.0,CollecTRI curated signed prior,Fibroblast
+TF::ERG,Gene::LEF1,TF_Gene,Myfibro_TAGLN_pan,ERG,LEF1,1.0,0.0183836564247081,1.0,CollecTRI curated signed prior,Fibroblast
+TF::TP63,Cell::Myfibro_CALD1_pan,TF_Cell,Myfibro_CALD1_pan,TP63,,,0.005776978840455,0.6830166521368771,Celltype ORA,Fibroblast
+TF::TP63,Gene::INSR,TF_Gene,Myfibro_CALD1_pan,TP63,INSR,1.0,0.005776978840455,0.6830166521368771,CollecTRI curated signed prior,Fibroblast
+TF::TP63,Gene::STXBP1,TF_Gene,Myfibro_CALD1_pan,TP63,STXBP1,1.0,0.005776978840455,0.6830166521368771,CollecTRI curated signed prior,Fibroblast
+TF::TP63,Gene::KLF12,TF_Gene,Myfibro_CALD1_pan,TP63,KLF12,1.0,0.005776978840455,0.6830166521368771,CollecTRI curated signed prior,Fibroblast
+TF::TP63,Gene::FBXO32,TF_Gene,Myfibro_CALD1_pan,TP63,FBXO32,1.0,0.005776978840455,0.6830166521368771,CollecTRI curated signed prior,Fibroblast
+TF::NR3C1,Cell::Myfibro_CALD1_pan,TF_Cell,Myfibro_CALD1_pan,NR3C1,,,0.0067904490649626,0.7731052009516739,Celltype ORA,Fibroblast
+TF::NR3C1,Gene::INSR,TF_Gene,Myfibro_CALD1_pan,NR3C1,INSR,1.0,0.0067904490649626,0.7731052009516739,CollecTRI curated signed prior,Fibroblast
+TF::NR3C1,Gene::FKBP5,TF_Gene,Myfibro_CALD1_pan,NR3C1,FKBP5,1.0,0.0067904490649626,0.7731052009516739,CollecTRI curated signed prior,Fibroblast
+TF::NR3C1,Gene::ABCG2,TF_Gene,Myfibro_CALD1_pan,NR3C1,ABCG2,1.0,0.0067904490649626,0.7731052009516739,CollecTRI curated signed prior,Fibroblast
+TF::NR3C1,Gene::FBXO32,TF_Gene,Myfibro_CALD1_pan,NR3C1,FBXO32,1.0,0.0067904490649626,0.7731052009516739,CollecTRI curated signed prior,Fibroblast
+TF::TFAP2A,Cell::Myfibro_CALD1_pan,TF_Cell,Myfibro_CALD1_pan,TFAP2A,,,0.0107253957854985,0.8379684952760118,Celltype ORA,Fibroblast
+TF::TFAP2A,Gene::KLF12,TF_Gene,Myfibro_CALD1_pan,TFAP2A,KLF12,-1.0,0.0107253957854985,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::TFAP2A,Gene::SLC19A1,TF_Gene,Myfibro_CALD1_pan,TFAP2A,SLC19A1,1.0,0.0107253957854985,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::TFAP2A,Gene::SLC1A3,TF_Gene,Myfibro_CALD1_pan,TFAP2A,SLC1A3,1.0,0.0107253957854985,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::TFAP2A,Gene::INSR,TF_Gene,Myfibro_CALD1_pan,TFAP2A,INSR,1.0,0.0107253957854985,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::NR3C2,Cell::Myfibro_CALD1_pan,TF_Cell,Myfibro_CALD1_pan,NR3C2,,,0.0111765479200769,0.8379684952760118,Celltype ORA,Fibroblast
+TF::NR3C2,Gene::INSR,TF_Gene,Myfibro_CALD1_pan,NR3C2,INSR,1.0,0.0111765479200769,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::NR3C2,Gene::FKBP5,TF_Gene,Myfibro_CALD1_pan,NR3C2,FKBP5,1.0,0.0111765479200769,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::CEBPA,Cell::Myfibro_CALD1_pan,TF_Cell,Myfibro_CALD1_pan,CEBPA,,,0.0201580939454162,1.0,Celltype ORA,Fibroblast
+TF::CEBPA,Gene::INSR,TF_Gene,Myfibro_CALD1_pan,CEBPA,INSR,1.0,0.0201580939454162,1.0,CollecTRI curated signed prior,Fibroblast
+TF::CEBPA,Gene::SOX4,TF_Gene,Myfibro_CALD1_pan,CEBPA,SOX4,-1.0,0.0201580939454162,1.0,CollecTRI curated signed prior,Fibroblast
+TF::CEBPA,Gene::CTNNA1,TF_Gene,Myfibro_CALD1_pan,CEBPA,CTNNA1,-1.0,0.0201580939454162,1.0,CollecTRI curated signed prior,Fibroblast
+TF::BMAL2,Cell::qFibro_CLU_pan,TF_Cell,qFibro_CLU_pan,BMAL2,,,0.0003561023102199,0.2189317003231969,Celltype ORA,Fibroblast
+TF::BMAL2,Gene::BHLHE41,TF_Gene,qFibro_CLU_pan,BMAL2,BHLHE41,1.0,0.0003561023102199,0.2189317003231969,CollecTRI curated signed prior,Fibroblast
+TF::BMAL2,Gene::BHLHE40,TF_Gene,qFibro_CLU_pan,BMAL2,BHLHE40,1.0,0.0003561023102199,0.2189317003231969,CollecTRI curated signed prior,Fibroblast
+TF::EPAS1,Cell::qFibro_CLU_pan,TF_Cell,qFibro_CLU_pan,EPAS1,,,0.0019981310897556,0.4567904929697604,Celltype ORA,Fibroblast
+TF::EPAS1,Gene::ADM,TF_Gene,qFibro_CLU_pan,EPAS1,ADM,1.0,0.0019981310897556,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::EPAS1,Gene::EFNA1,TF_Gene,qFibro_CLU_pan,EPAS1,EFNA1,1.0,0.0019981310897556,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::EPAS1,Gene::BHLHE40,TF_Gene,qFibro_CLU_pan,EPAS1,BHLHE40,1.0,0.0019981310897556,0.4567904929697604,CollecTRI curated signed prior,Fibroblast
+TF::BHLHE41,Cell::qFibro_CLU_pan,TF_Cell,qFibro_CLU_pan,BHLHE41,,,0.0028081003919731,0.4981232727105985,Celltype ORA,Fibroblast
+TF::BHLHE41,Gene::BHLHE41,TF_Gene,qFibro_CLU_pan,BHLHE41,BHLHE41,1.0,0.0028081003919731,0.4981232727105985,CollecTRI curated signed prior,Fibroblast
+TF::BHLHE41,Gene::BHLHE40,TF_Gene,qFibro_CLU_pan,BHLHE41,BHLHE40,-1.0,0.0028081003919731,0.4981232727105985,CollecTRI curated signed prior,Fibroblast
+TF::NR3C1,Cell::qFibro_CLU_pan,TF_Cell,qFibro_CLU_pan,NR3C1,,,0.0039526348481368,0.6060827662935717,Celltype ORA,Fibroblast
+TF::NR3C1,Gene::CRYAB,TF_Gene,qFibro_CLU_pan,NR3C1,CRYAB,1.0,0.0039526348481368,0.6060827662935717,CollecTRI curated signed prior,Fibroblast
+TF::NR3C1,Gene::RASD1,TF_Gene,qFibro_CLU_pan,NR3C1,RASD1,1.0,0.0039526348481368,0.6060827662935717,CollecTRI curated signed prior,Fibroblast
+TF::NR3C1,Gene::MT1F,TF_Gene,qFibro_CLU_pan,NR3C1,MT1F,1.0,0.0039526348481368,0.6060827662935717,CollecTRI curated signed prior,Fibroblast
+TF::NR3C1,Gene::ADM,TF_Gene,qFibro_CLU_pan,NR3C1,ADM,1.0,0.0039526348481368,0.6060827662935717,CollecTRI curated signed prior,Fibroblast
+TF::BHLHE40,Cell::qFibro_CLU_pan,TF_Cell,qFibro_CLU_pan,BHLHE40,,,0.0048482571011922,0.6423783747785897,Celltype ORA,Fibroblast
+TF::BHLHE40,Gene::BHLHE41,TF_Gene,qFibro_CLU_pan,BHLHE40,BHLHE41,-1.0,0.0048482571011922,0.6423783747785897,CollecTRI curated signed prior,Fibroblast
+TF::BHLHE40,Gene::BHLHE40,TF_Gene,qFibro_CLU_pan,BHLHE40,BHLHE40,-1.0,0.0048482571011922,0.6423783747785897,CollecTRI curated signed prior,Fibroblast
+TF::BMAL1,Cell::Myfibro_FMN1_eye,TF_Cell,Myfibro_FMN1_eye,BMAL1,,,0.0106690899581922,0.8379684952760118,Celltype ORA,Fibroblast
+TF::BMAL1,Gene::DBP,TF_Gene,Myfibro_FMN1_eye,BMAL1,DBP,1.0,0.0106690899581922,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::BMAL1,Gene::CRY2,TF_Gene,Myfibro_FMN1_eye,BMAL1,CRY2,1.0,0.0106690899581922,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::CLOCK,Cell::Myfibro_FMN1_eye,TF_Cell,Myfibro_FMN1_eye,CLOCK,,,0.0106690899581922,0.8379684952760118,Celltype ORA,Fibroblast
+TF::CLOCK,Gene::DBP,TF_Gene,Myfibro_FMN1_eye,CLOCK,DBP,1.0,0.0106690899581922,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::CLOCK,Gene::CRY2,TF_Gene,Myfibro_FMN1_eye,CLOCK,CRY2,1.0,0.0106690899581922,0.8379684952760118,CollecTRI curated signed prior,Fibroblast
+TF::GATA3,Cell::Myfibro_FMN1_eye,TF_Cell,Myfibro_FMN1_eye,GATA3,,,0.0424177941292556,1.0,Celltype ORA,Fibroblast
+TF::GATA3,Gene::ATP2B1,TF_Gene,Myfibro_FMN1_eye,GATA3,ATP2B1,1.0,0.0424177941292556,1.0,CollecTRI curated signed prior,Fibroblast
+TF::GATA3,Gene::PDE3A,TF_Gene,Myfibro_FMN1_eye,GATA3,PDE3A,1.0,0.0424177941292556,1.0,CollecTRI curated signed prior,Fibroblast
+TF::NR1I2,Cell::Myfibro_FMN1_eye,TF_Cell,Myfibro_FMN1_eye,NR1I2,,,0.0974409622002372,1.0,Celltype ORA,Fibroblast
+TF::NR1I2,Gene::DBP,TF_Gene,Myfibro_FMN1_eye,NR1I2,DBP,1.0,0.0974409622002372,1.0,CollecTRI curated signed prior,Fibroblast
+TF::NR1I2,Gene::ARAP3,TF_Gene,Myfibro_FMN1_eye,NR1I2,ARAP3,1.0,0.0974409622002372,1.0,CollecTRI curated signed prior,Fibroblast
+TF::STAT3,Cell::Myfibro_FMN1_eye,TF_Cell,Myfibro_FMN1_eye,STAT3,,,0.2356222974215998,1.0,Celltype ORA,Fibroblast
+TF::STAT3,Gene::DEPP1,TF_Gene,Myfibro_FMN1_eye,STAT3,DEPP1,1.0,0.2356222974215998,1.0,CollecTRI curated signed prior,Fibroblast
+TF::STAT3,Gene::CCDC88A,TF_Gene,Myfibro_FMN1_eye,STAT3,CCDC88A,1.0,0.2356222974215998,1.0,CollecTRI curated signed prior,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::ABCG2,Cell_Gene,Myfibro_CALD1_pan,,ABCG2,0.7621584585078883,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::CTNNA1,Cell_Gene,Myfibro_CALD1_pan,,CTNNA1,-0.5065418688021376,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::FBXO32,Cell_Gene,Myfibro_CALD1_pan,,FBXO32,0.512140586789567,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::FKBP5,Cell_Gene,Myfibro_CALD1_pan,,FKBP5,0.2568820850392931,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::INSR,Cell_Gene,Myfibro_CALD1_pan,,INSR,0.076537109588928,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::KLF12,Cell_Gene,Myfibro_CALD1_pan,,KLF12,0.184345681188767,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::MYH9,Cell_Gene,Myfibro_CALD1_pan,,MYH9,-0.6283760793070438,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::PID1,Cell_Gene,Myfibro_CALD1_pan,,PID1,0.0155741073301,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::SLC19A1,Cell_Gene,Myfibro_CALD1_pan,,SLC19A1,0.1784514211354342,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::SLC1A3,Cell_Gene,Myfibro_CALD1_pan,,SLC1A3,0.184274167752341,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::SOX4,Cell_Gene,Myfibro_CALD1_pan,,SOX4,-0.2580774275122718,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::STXBP1,Cell_Gene,Myfibro_CALD1_pan,,STXBP1,-0.2089178249384951,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_CALD1_pan,Gene::VPS39,Cell_Gene,Myfibro_CALD1_pan,,VPS39,-0.6504006865000556,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::ARAP3,Cell_Gene,Myfibro_FMN1_eye,,ARAP3,0.3008152681607424,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::ATP2B1,Cell_Gene,Myfibro_FMN1_eye,,ATP2B1,0.1472719286894357,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::CCDC180,Cell_Gene,Myfibro_FMN1_eye,,CCDC180,0.5187524374774772,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::CCDC88A,Cell_Gene,Myfibro_FMN1_eye,,CCDC88A,0.0921813144245015,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::CRY2,Cell_Gene,Myfibro_FMN1_eye,,CRY2,0.0156650354300341,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::CTSF,Cell_Gene,Myfibro_FMN1_eye,,CTSF,0.6104099366704655,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::DBP,Cell_Gene,Myfibro_FMN1_eye,,DBP,0.2836683960999746,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::DEPP1,Cell_Gene,Myfibro_FMN1_eye,,DEPP1,0.5047503040561453,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::GSTO2,Cell_Gene,Myfibro_FMN1_eye,,GSTO2,0.6170556789612027,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::KCNJ2,Cell_Gene,Myfibro_FMN1_eye,,KCNJ2,0.4544371207948005,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::MATR3,Cell_Gene,Myfibro_FMN1_eye,,MATR3,0.6436514683682847,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_FMN1_eye,Gene::PDE3A,Cell_Gene,Myfibro_FMN1_eye,,PDE3A,0.348979292976516,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::CDCA7,Cell_Gene,Myfibro_TAGLN_pan,,CDCA7,-0.1101938910714185,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::CHEK1,Cell_Gene,Myfibro_TAGLN_pan,,CHEK1,-0.1686169324191366,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::CKS2,Cell_Gene,Myfibro_TAGLN_pan,,CKS2,-0.458931808227153,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::EZH2,Cell_Gene,Myfibro_TAGLN_pan,,EZH2,-0.2244526014419747,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::IGFBP2,Cell_Gene,Myfibro_TAGLN_pan,,IGFBP2,0.2363404071583641,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::LEF1,Cell_Gene,Myfibro_TAGLN_pan,,LEF1,-0.3846844175098787,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::MAP4K4,Cell_Gene,Myfibro_TAGLN_pan,,MAP4K4,-0.1557790805728534,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::SERPINH1,Cell_Gene,Myfibro_TAGLN_pan,,SERPINH1,-0.5794585968965806,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::SGIP1,Cell_Gene,Myfibro_TAGLN_pan,,SGIP1,1.1019331114275517,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::SRGN,Cell_Gene,Myfibro_TAGLN_pan,,SRGN,1.3590590731048575,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::STMN1,Cell_Gene,Myfibro_TAGLN_pan,,STMN1,-0.2708929805570107,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::Myfibro_TAGLN_pan,Gene::TRAF4,Cell_Gene,Myfibro_TAGLN_pan,,TRAF4,-0.1706789989520368,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::BHLHE40,Cell_Gene,eFibro_COL6A3_pan,,BHLHE40,0.1510577509702229,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::CD40,Cell_Gene,eFibro_COL6A3_pan,,CD40,0.3635073387730296,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::FKBP5,Cell_Gene,eFibro_COL6A3_pan,,FKBP5,0.111962128583285,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::IL15,Cell_Gene,eFibro_COL6A3_pan,,IL15,-0.2769880220817814,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::MAOA,Cell_Gene,eFibro_COL6A3_pan,,MAOA,-0.4909997029563834,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::PDGFRA,Cell_Gene,eFibro_COL6A3_pan,,PDGFRA,-0.417953696406995,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::PER2,Cell_Gene,eFibro_COL6A3_pan,,PER2,0.184445746367989,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::PER3,Cell_Gene,eFibro_COL6A3_pan,,PER3,0.1616730475550123,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::PID1,Cell_Gene,eFibro_COL6A3_pan,,PID1,0.2183748162991778,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::PLA2G4A,Cell_Gene,eFibro_COL6A3_pan,,PLA2G4A,0.1458371262225526,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::PTGDS,Cell_Gene,eFibro_COL6A3_pan,,PTGDS,0.4493229786410949,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::SGIP1,Cell_Gene,eFibro_COL6A3_pan,,SGIP1,-0.4870863694619231,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::SOD2,Cell_Gene,eFibro_COL6A3_pan,,SOD2,0.6130287830793312,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::eFibro_COL6A3_pan,Gene::TNFSF13B,Cell_Gene,eFibro_COL6A3_pan,,TNFSF13B,-0.699440394912544,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::ADM,Cell_Gene,qFibro_CLU_pan,,ADM,0.2143598288146904,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::BHLHE40,Cell_Gene,qFibro_CLU_pan,,BHLHE40,0.2428397218845654,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::BHLHE41,Cell_Gene,qFibro_CLU_pan,,BHLHE41,0.0390751089324124,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::CRYAB,Cell_Gene,qFibro_CLU_pan,,CRYAB,0.2884851139081023,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::DAPL1,Cell_Gene,qFibro_CLU_pan,,DAPL1,0.4098306944276014,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::EFNA1,Cell_Gene,qFibro_CLU_pan,,EFNA1,0.520469778908073,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::FRZB,Cell_Gene,qFibro_CLU_pan,,FRZB,0.3960872319165424,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::GATB,Cell_Gene,qFibro_CLU_pan,,GATB,0.4701950631242494,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::GSN,Cell_Gene,qFibro_CLU_pan,,GSN,-0.4301886124337269,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::MT1F,Cell_Gene,qFibro_CLU_pan,,MT1F,0.1752050562580589,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::RASD1,Cell_Gene,qFibro_CLU_pan,,RASD1,0.340452031157193,,,Exact source-nonzero stable feature membership,Fibroblast
+Cell::qFibro_CLU_pan,Gene::RPH3AL,Cell_Gene,qFibro_CLU_pan,,RPH3AL,0.586121205895574,,,Exact source-nonzero stable feature membership,Fibroblast
+TF::BMAL1,Cell::VenEC_DKK3_eye,TF_Cell,VenEC_DKK3_eye,BMAL1,,,7.648366478763632e-05,0.2315925369769627,Celltype ORA,Endothelial
+TF::BMAL1,Gene::CRY2,TF_Gene,VenEC_DKK3_eye,BMAL1,CRY2,1.0,7.648366478763632e-05,0.2315925369769627,CollecTRI curated signed prior,Endothelial
+TF::BMAL1,Gene::BHLHE41,TF_Gene,VenEC_DKK3_eye,BMAL1,BHLHE41,1.0,7.648366478763632e-05,0.2315925369769627,CollecTRI curated signed prior,Endothelial
+TF::BMAL1,Gene::CIART,TF_Gene,VenEC_DKK3_eye,BMAL1,CIART,1.0,7.648366478763632e-05,0.2315925369769627,CollecTRI curated signed prior,Endothelial
+TF::BMAL1,Gene::HLF,TF_Gene,VenEC_DKK3_eye,BMAL1,HLF,1.0,7.648366478763632e-05,0.2315925369769627,CollecTRI curated signed prior,Endothelial
+TF::CLOCK,Cell::VenEC_DKK3_eye,TF_Cell,VenEC_DKK3_eye,CLOCK,,,0.0016227333199048,1.0,Celltype ORA,Endothelial
+TF::CLOCK,Gene::CRY2,TF_Gene,VenEC_DKK3_eye,CLOCK,CRY2,1.0,0.0016227333199048,1.0,CollecTRI curated signed prior,Endothelial
+TF::CLOCK,Gene::BHLHE41,TF_Gene,VenEC_DKK3_eye,CLOCK,BHLHE41,1.0,0.0016227333199048,1.0,CollecTRI curated signed prior,Endothelial
+TF::CLOCK,Gene::CIART,TF_Gene,VenEC_DKK3_eye,CLOCK,CIART,1.0,0.0016227333199048,1.0,CollecTRI curated signed prior,Endothelial
+TF::NKX2-1,Cell::VenEC_DKK3_eye,TF_Cell,VenEC_DKK3_eye,NKX2-1,,,0.0124531204672555,1.0,Celltype ORA,Endothelial
+TF::NKX2-1,Gene::TGFB2,TF_Gene,VenEC_DKK3_eye,NKX2-1,TGFB2,-1.0,0.0124531204672555,1.0,CollecTRI curated signed prior,Endothelial
+TF::NKX2-1,Gene::FLT1,TF_Gene,VenEC_DKK3_eye,NKX2-1,FLT1,1.0,0.0124531204672555,1.0,CollecTRI curated signed prior,Endothelial
+TF::PRDM1,Cell::VenEC_DKK3_eye,TF_Cell,VenEC_DKK3_eye,PRDM1,,,0.0139897265640474,1.0,Celltype ORA,Endothelial
+TF::PRDM1,Gene::DUSP16,TF_Gene,VenEC_DKK3_eye,PRDM1,DUSP16,1.0,0.0139897265640474,1.0,CollecTRI curated signed prior,Endothelial
+TF::PRDM1,Gene::CD4,TF_Gene,VenEC_DKK3_eye,PRDM1,CD4,-1.0,0.0139897265640474,1.0,CollecTRI curated signed prior,Endothelial
+TF::GATA3,Cell::VenEC_DKK3_eye,TF_Cell,VenEC_DKK3_eye,GATA3,,,0.0169265948301166,1.0,Celltype ORA,Endothelial
+TF::GATA3,Gene::CD4,TF_Gene,VenEC_DKK3_eye,GATA3,CD4,1.0,0.0169265948301166,1.0,CollecTRI curated signed prior,Endothelial
+TF::GATA3,Gene::DUSP16,TF_Gene,VenEC_DKK3_eye,GATA3,DUSP16,1.0,0.0169265948301166,1.0,CollecTRI curated signed prior,Endothelial
+TF::GATA3,Gene::BHLHE41,TF_Gene,VenEC_DKK3_eye,GATA3,BHLHE41,1.0,0.0169265948301166,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP3,Cell::EndoMT_CFD_pan,TF_Cell,EndoMT_CFD_pan,SP3,,,0.0004382835543396,0.6635613012702172,Celltype ORA,Endothelial
+TF::SP3,Gene::FKBP1B,TF_Gene,EndoMT_CFD_pan,SP3,FKBP1B,1.0,0.0004382835543396,0.6635613012702172,CollecTRI curated signed prior,Endothelial
+TF::SP3,Gene::CADM1,TF_Gene,EndoMT_CFD_pan,SP3,CADM1,1.0,0.0004382835543396,0.6635613012702172,CollecTRI curated signed prior,Endothelial
+TF::SP3,Gene::TESC,TF_Gene,EndoMT_CFD_pan,SP3,TESC,1.0,0.0004382835543396,0.6635613012702172,CollecTRI curated signed prior,Endothelial
+TF::SP3,Gene::KCNJ2,TF_Gene,EndoMT_CFD_pan,SP3,KCNJ2,1.0,0.0004382835543396,0.6635613012702172,CollecTRI curated signed prior,Endothelial
+TF::SP3,Gene::CCL2,TF_Gene,EndoMT_CFD_pan,SP3,CCL2,1.0,0.0004382835543396,0.6635613012702172,CollecTRI curated signed prior,Endothelial
+TF::SP3,Gene::CXCL1,TF_Gene,EndoMT_CFD_pan,SP3,CXCL1,-1.0,0.0004382835543396,0.6635613012702172,CollecTRI curated signed prior,Endothelial
+TF::SMAD3,Cell::EndoMT_CFD_pan,TF_Cell,EndoMT_CFD_pan,SMAD3,,,0.0058669993834564,1.0,Celltype ORA,Endothelial
+TF::SMAD3,Gene::LAMC1,TF_Gene,EndoMT_CFD_pan,SMAD3,LAMC1,1.0,0.0058669993834564,1.0,CollecTRI curated signed prior,Endothelial
+TF::SMAD3,Gene::CXCL1,TF_Gene,EndoMT_CFD_pan,SMAD3,CXCL1,1.0,0.0058669993834564,1.0,CollecTRI curated signed prior,Endothelial
+TF::SMAD3,Gene::CCL2,TF_Gene,EndoMT_CFD_pan,SMAD3,CCL2,1.0,0.0058669993834564,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Cell::EndoMT_CFD_pan,TF_Cell,EndoMT_CFD_pan,SP1,,,0.0123638033687841,1.0,Celltype ORA,Endothelial
+TF::SP1,Gene::CCL2,TF_Gene,EndoMT_CFD_pan,SP1,CCL2,1.0,0.0123638033687841,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Gene::CXCL1,TF_Gene,EndoMT_CFD_pan,SP1,CXCL1,1.0,0.0123638033687841,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Gene::DHCR7,TF_Gene,EndoMT_CFD_pan,SP1,DHCR7,1.0,0.0123638033687841,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Gene::LAMC1,TF_Gene,EndoMT_CFD_pan,SP1,LAMC1,1.0,0.0123638033687841,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Gene::CYP1B1,TF_Gene,EndoMT_CFD_pan,SP1,CYP1B1,1.0,0.0123638033687841,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Gene::CADM1,TF_Gene,EndoMT_CFD_pan,SP1,CADM1,1.0,0.0123638033687841,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Gene::TESC,TF_Gene,EndoMT_CFD_pan,SP1,TESC,1.0,0.0123638033687841,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Gene::KCNJ2,TF_Gene,EndoMT_CFD_pan,SP1,KCNJ2,1.0,0.0123638033687841,1.0,CollecTRI curated signed prior,Endothelial
+TF::ESR2,Cell::EndoMT_CFD_pan,TF_Cell,EndoMT_CFD_pan,ESR2,,,0.0129751171242167,1.0,Celltype ORA,Endothelial
+TF::ESR2,Gene::CCL2,TF_Gene,EndoMT_CFD_pan,ESR2,CCL2,-1.0,0.0129751171242167,1.0,CollecTRI curated signed prior,Endothelial
+TF::ESR2,Gene::CYP1B1,TF_Gene,EndoMT_CFD_pan,ESR2,CYP1B1,1.0,0.0129751171242167,1.0,CollecTRI curated signed prior,Endothelial
+TF::ESR2,Gene::NINJ1,TF_Gene,EndoMT_CFD_pan,ESR2,NINJ1,1.0,0.0129751171242167,1.0,CollecTRI curated signed prior,Endothelial
+TF::BRCA1,Cell::EndoMT_CFD_pan,TF_Cell,EndoMT_CFD_pan,BRCA1,,,0.0133153787998627,1.0,Celltype ORA,Endothelial
+TF::BRCA1,Gene::CYP1B1,TF_Gene,EndoMT_CFD_pan,BRCA1,CYP1B1,1.0,0.0133153787998627,1.0,CollecTRI curated signed prior,Endothelial
+TF::BRCA1,Gene::CXCL1,TF_Gene,EndoMT_CFD_pan,BRCA1,CXCL1,-1.0,0.0133153787998627,1.0,CollecTRI curated signed prior,Endothelial
+TF::NKX2-5,Cell::CapEC_ESAM_pan,TF_Cell,CapEC_ESAM_pan,NKX2-5,,,0.0030876886813367,1.0,Celltype ORA,Endothelial
+TF::NKX2-5,Gene::CALR,TF_Gene,CapEC_ESAM_pan,NKX2-5,CALR,1.0,0.0030876886813367,1.0,CollecTRI curated signed prior,Endothelial
+TF::NKX2-5,Gene::LYL1,TF_Gene,CapEC_ESAM_pan,NKX2-5,LYL1,1.0,0.0030876886813367,1.0,CollecTRI curated signed prior,Endothelial
+TF::FOS,Cell::CapEC_ESAM_pan,TF_Cell,CapEC_ESAM_pan,FOS,,,0.0116555899449345,1.0,Celltype ORA,Endothelial
+TF::FOS,Gene::CALM1,TF_Gene,CapEC_ESAM_pan,FOS,CALM1,1.0,0.0116555899449345,1.0,CollecTRI curated signed prior,Endothelial
+TF::FOS,Gene::FHIT,TF_Gene,CapEC_ESAM_pan,FOS,FHIT,1.0,0.0116555899449345,1.0,CollecTRI curated signed prior,Endothelial
+TF::FOS,Gene::CYBA,TF_Gene,CapEC_ESAM_pan,FOS,CYBA,1.0,0.0116555899449345,1.0,CollecTRI curated signed prior,Endothelial
+TF::CTNNB1,Cell::CapEC_ESAM_pan,TF_Cell,CapEC_ESAM_pan,CTNNB1,,,0.0128544997605125,1.0,Celltype ORA,Endothelial
+TF::CTNNB1,Gene::FSCN1,TF_Gene,CapEC_ESAM_pan,CTNNB1,FSCN1,1.0,0.0128544997605125,1.0,CollecTRI curated signed prior,Endothelial
+TF::CTNNB1,Gene::ID3,TF_Gene,CapEC_ESAM_pan,CTNNB1,ID3,1.0,0.0128544997605125,1.0,CollecTRI curated signed prior,Endothelial
+TF::CTNNB1,Gene::PLK2,TF_Gene,CapEC_ESAM_pan,CTNNB1,PLK2,1.0,0.0128544997605125,1.0,CollecTRI curated signed prior,Endothelial
+TF::SMAD4,Cell::CapEC_ESAM_pan,TF_Cell,CapEC_ESAM_pan,SMAD4,,,0.0159790653017687,1.0,Celltype ORA,Endothelial
+TF::SMAD4,Gene::ID3,TF_Gene,CapEC_ESAM_pan,SMAD4,ID3,1.0,0.0159790653017687,1.0,CollecTRI curated signed prior,Endothelial
+TF::SMAD4,Gene::FSCN1,TF_Gene,CapEC_ESAM_pan,SMAD4,FSCN1,1.0,0.0159790653017687,1.0,CollecTRI curated signed prior,Endothelial
+TF::GATA3,Cell::CapEC_ESAM_pan,TF_Cell,CapEC_ESAM_pan,GATA3,,,0.0280523475858115,1.0,Celltype ORA,Endothelial
+TF::GATA3,Gene::CALR,TF_Gene,CapEC_ESAM_pan,GATA3,CALR,1.0,0.0280523475858115,1.0,CollecTRI curated signed prior,Endothelial
+TF::GATA3,Gene::LYL1,TF_Gene,CapEC_ESAM_pan,GATA3,LYL1,1.0,0.0280523475858115,1.0,CollecTRI curated signed prior,Endothelial
+TF::IRF3,Cell::ArtEC_ABCB1_brain,TF_Cell,ArtEC_ABCB1_brain,IRF3,,,0.0060865334818816,1.0,Celltype ORA,Endothelial
+TF::IRF3,Gene::PRKCA,TF_Gene,ArtEC_ABCB1_brain,IRF3,PRKCA,1.0,0.0060865334818816,1.0,CollecTRI curated signed prior,Endothelial
+TF::IRF3,Gene::PMAIP1,TF_Gene,ArtEC_ABCB1_brain,IRF3,PMAIP1,1.0,0.0060865334818816,1.0,CollecTRI curated signed prior,Endothelial
+TF::NR0B2,Cell::ArtEC_ABCB1_brain,TF_Cell,ArtEC_ABCB1_brain,NR0B2,,,0.0111813301571007,1.0,Celltype ORA,Endothelial
+TF::NR0B2,Gene::PTPN6,TF_Gene,ArtEC_ABCB1_brain,NR0B2,PTPN6,1.0,0.0111813301571007,1.0,CollecTRI curated signed prior,Endothelial
+TF::NR0B2,Gene::GBA2,TF_Gene,ArtEC_ABCB1_brain,NR0B2,GBA2,1.0,0.0111813301571007,1.0,CollecTRI curated signed prior,Endothelial
+TF::EGR1,Cell::ArtEC_ABCB1_brain,TF_Cell,ArtEC_ABCB1_brain,EGR1,,,0.0174719055461547,1.0,Celltype ORA,Endothelial
+TF::EGR1,Gene::PRKCA,TF_Gene,ArtEC_ABCB1_brain,EGR1,PRKCA,1.0,0.0174719055461547,1.0,CollecTRI curated signed prior,Endothelial
+TF::EGR1,Gene::TMPO,TF_Gene,ArtEC_ABCB1_brain,EGR1,TMPO,1.0,0.0174719055461547,1.0,CollecTRI curated signed prior,Endothelial
+TF::EGR1,Gene::SLC31A1,TF_Gene,ArtEC_ABCB1_brain,EGR1,SLC31A1,1.0,0.0174719055461547,1.0,CollecTRI curated signed prior,Endothelial
+TF::WT1,Cell::ArtEC_ABCB1_brain,TF_Cell,ArtEC_ABCB1_brain,WT1,,,0.0238353169372048,1.0,Celltype ORA,Endothelial
+TF::WT1,Gene::TMPO,TF_Gene,ArtEC_ABCB1_brain,WT1,TMPO,1.0,0.0238353169372048,1.0,CollecTRI curated signed prior,Endothelial
+TF::WT1,Gene::SLC31A1,TF_Gene,ArtEC_ABCB1_brain,WT1,SLC31A1,1.0,0.0238353169372048,1.0,CollecTRI curated signed prior,Endothelial
+TF::TP53,Cell::ArtEC_ABCB1_brain,TF_Cell,ArtEC_ABCB1_brain,TP53,,,0.0301218816174437,1.0,Celltype ORA,Endothelial
+TF::TP53,Gene::PRKCA,TF_Gene,ArtEC_ABCB1_brain,TP53,PRKCA,-1.0,0.0301218816174437,1.0,CollecTRI curated signed prior,Endothelial
+TF::TP53,Gene::PMAIP1,TF_Gene,ArtEC_ABCB1_brain,TP53,PMAIP1,1.0,0.0301218816174437,1.0,CollecTRI curated signed prior,Endothelial
+TF::TP53,Gene::SLC31A1,TF_Gene,ArtEC_ABCB1_brain,TP53,SLC31A1,1.0,0.0301218816174437,1.0,CollecTRI curated signed prior,Endothelial
+TF::TP53,Gene::PTPN6,TF_Gene,ArtEC_ABCB1_brain,TP53,PTPN6,1.0,0.0301218816174437,1.0,CollecTRI curated signed prior,Endothelial
+TF::TP53,Gene::CHMP4C,TF_Gene,ArtEC_ABCB1_brain,TP53,CHMP4C,1.0,0.0301218816174437,1.0,CollecTRI curated signed prior,Endothelial
+TF::HNF4A,Cell::ArtEC_LDB2_pan,TF_Cell,ArtEC_LDB2_pan,HNF4A,,,0.0336016245787049,1.0,Celltype ORA,Endothelial
+TF::HNF4A,Gene::CYP3A5,TF_Gene,ArtEC_LDB2_pan,HNF4A,CYP3A5,1.0,0.0336016245787049,1.0,CollecTRI curated signed prior,Endothelial
+TF::HNF4A,Gene::CEACAM1,TF_Gene,ArtEC_LDB2_pan,HNF4A,CEACAM1,1.0,0.0336016245787049,1.0,CollecTRI curated signed prior,Endothelial
+TF::AR,Cell::ArtEC_LDB2_pan,TF_Cell,ArtEC_LDB2_pan,AR,,,0.0421571542974549,1.0,Celltype ORA,Endothelial
+TF::AR,Gene::CEACAM1,TF_Gene,ArtEC_LDB2_pan,AR,CEACAM1,1.0,0.0421571542974549,1.0,CollecTRI curated signed prior,Endothelial
+TF::AR,Gene::CYP3A5,TF_Gene,ArtEC_LDB2_pan,AR,CYP3A5,1.0,0.0421571542974549,1.0,CollecTRI curated signed prior,Endothelial
+TF::AR,Gene::TRPS1,TF_Gene,ArtEC_LDB2_pan,AR,TRPS1,1.0,0.0421571542974549,1.0,CollecTRI curated signed prior,Endothelial
+TF::NR1I2,Cell::ArtEC_LDB2_pan,TF_Cell,ArtEC_LDB2_pan,NR1I2,,,0.0448250958094072,1.0,Celltype ORA,Endothelial
+TF::NR1I2,Gene::CYP3A5,TF_Gene,ArtEC_LDB2_pan,NR1I2,CYP3A5,1.0,0.0448250958094072,1.0,CollecTRI curated signed prior,Endothelial
+TF::NR1I2,Gene::NCOA6,TF_Gene,ArtEC_LDB2_pan,NR1I2,NCOA6,1.0,0.0448250958094072,1.0,CollecTRI curated signed prior,Endothelial
+TF::ESR1,Cell::ArtEC_LDB2_pan,TF_Cell,ArtEC_LDB2_pan,ESR1,,,0.2227038378552116,1.0,Celltype ORA,Endothelial
+TF::ESR1,Gene::TRPS1,TF_Gene,ArtEC_LDB2_pan,ESR1,TRPS1,1.0,0.2227038378552116,1.0,CollecTRI curated signed prior,Endothelial
+TF::ESR1,Gene::PTPRG,TF_Gene,ArtEC_LDB2_pan,ESR1,PTPRG,1.0,0.2227038378552116,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Cell::ArtEC_LDB2_pan,TF_Cell,ArtEC_LDB2_pan,SP1,,,0.2805962834180381,1.0,Celltype ORA,Endothelial
+TF::SP1,Gene::MGST1,TF_Gene,ArtEC_LDB2_pan,SP1,MGST1,1.0,0.2805962834180381,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Gene::CEACAM1,TF_Gene,ArtEC_LDB2_pan,SP1,CEACAM1,1.0,0.2805962834180381,1.0,CollecTRI curated signed prior,Endothelial
+TF::SP1,Gene::CYP3A5,TF_Gene,ArtEC_LDB2_pan,SP1,CYP3A5,1.0,0.2805962834180381,1.0,CollecTRI curated signed prior,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::ARHGEF10,Cell_Gene,ArtEC_ABCB1_brain,,ARHGEF10,0.5182342062573415,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::CHMP4C,Cell_Gene,ArtEC_ABCB1_brain,,CHMP4C,0.5393097061862986,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::GBA2,Cell_Gene,ArtEC_ABCB1_brain,,GBA2,-0.0050267212961346,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::NOMO3,Cell_Gene,ArtEC_ABCB1_brain,,NOMO3,0.6295166071922202,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::PMAIP1,Cell_Gene,ArtEC_ABCB1_brain,,PMAIP1,0.6877813348971686,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::PRKCA,Cell_Gene,ArtEC_ABCB1_brain,,PRKCA,0.4474766891916645,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::PTPN6,Cell_Gene,ArtEC_ABCB1_brain,,PTPN6,0.796560196994237,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::SLC31A1,Cell_Gene,ArtEC_ABCB1_brain,,SLC31A1,0.0712695465399863,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::ST20,Cell_Gene,ArtEC_ABCB1_brain,,ST20,0.5462293526218995,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::TMPO,Cell_Gene,ArtEC_ABCB1_brain,,TMPO,0.0743327989745614,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::TSKU,Cell_Gene,ArtEC_ABCB1_brain,,TSKU,0.7659607270597129,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_ABCB1_brain,Gene::ZC3H10,Cell_Gene,ArtEC_ABCB1_brain,,ZC3H10,0.5790107069980708,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::AUTS2,Cell_Gene,ArtEC_LDB2_pan,,AUTS2,-0.4949678031485382,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::BICDL1,Cell_Gene,ArtEC_LDB2_pan,,BICDL1,1.0728114692434918,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::CEACAM1,Cell_Gene,ArtEC_LDB2_pan,,CEACAM1,0.4963609808037771,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::CYP3A5,Cell_Gene,ArtEC_LDB2_pan,,CYP3A5,0.3674395016753414,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::LNX1,Cell_Gene,ArtEC_LDB2_pan,,LNX1,0.8022870411060893,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::MEIS2,Cell_Gene,ArtEC_LDB2_pan,,MEIS2,0.7225496379323479,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::MGST1,Cell_Gene,ArtEC_LDB2_pan,,MGST1,0.4725173182504966,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::MTARC1,Cell_Gene,ArtEC_LDB2_pan,,MTARC1,0.4966720923552908,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::NCOA6,Cell_Gene,ArtEC_LDB2_pan,,NCOA6,0.0716218608343844,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::PTPRG,Cell_Gene,ArtEC_LDB2_pan,,PTPRG,0.1872492931448823,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::TRPS1,Cell_Gene,ArtEC_LDB2_pan,,TRPS1,0.0498031917630134,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::ArtEC_LDB2_pan,Gene::TTC26,Cell_Gene,ArtEC_LDB2_pan,,TTC26,0.5394200469501945,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::AKAP12,Cell_Gene,CapEC_ESAM_pan,,AKAP12,-0.6039860892317024,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::CALM1,Cell_Gene,CapEC_ESAM_pan,,CALM1,0.2202229741430484,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::CALR,Cell_Gene,CapEC_ESAM_pan,,CALR,-0.1821895822490118,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::CHST7,Cell_Gene,CapEC_ESAM_pan,,CHST7,-0.610803281225099,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::CYBA,Cell_Gene,CapEC_ESAM_pan,,CYBA,0.226041482921953,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::FHIT,Cell_Gene,CapEC_ESAM_pan,,FHIT,-0.477495442287641,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::FSCN1,Cell_Gene,CapEC_ESAM_pan,,FSCN1,-0.5642199956401794,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::ID3,Cell_Gene,CapEC_ESAM_pan,,ID3,0.102241462682303,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::LYL1,Cell_Gene,CapEC_ESAM_pan,,LYL1,-0.1402701432245005,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::MEIS2,Cell_Gene,CapEC_ESAM_pan,,MEIS2,-0.3415287329942512,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::PLK2,Cell_Gene,CapEC_ESAM_pan,,PLK2,-0.5781139663513418,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::RND3,Cell_Gene,CapEC_ESAM_pan,,RND3,-0.6053132024451585,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::CapEC_ESAM_pan,Gene::TBCCD1,Cell_Gene,CapEC_ESAM_pan,,TBCCD1,-0.4751509103748366,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::CADM1,Cell_Gene,EndoMT_CFD_pan,,CADM1,-0.2290752439120438,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::CCL2,Cell_Gene,EndoMT_CFD_pan,,CCL2,-0.3224473353364085,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::CLEC11A,Cell_Gene,EndoMT_CFD_pan,,CLEC11A,-0.3243918840556075,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::CXCL1,Cell_Gene,EndoMT_CFD_pan,,CXCL1,-0.3079254698834991,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::CYP1B1,Cell_Gene,EndoMT_CFD_pan,,CYP1B1,-0.3505222558779675,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::DHCR7,Cell_Gene,EndoMT_CFD_pan,,DHCR7,-0.0358339014689711,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::FKBP1B,Cell_Gene,EndoMT_CFD_pan,,FKBP1B,-0.0429679392180388,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::KCNJ2,Cell_Gene,EndoMT_CFD_pan,,KCNJ2,0.207474634013026,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::LAMC1,Cell_Gene,EndoMT_CFD_pan,,LAMC1,-0.1304142349050309,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::MTARC1,Cell_Gene,EndoMT_CFD_pan,,MTARC1,-0.2214262772508615,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::NINJ1,Cell_Gene,EndoMT_CFD_pan,,NINJ1,0.2087551676836452,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::TESC,Cell_Gene,EndoMT_CFD_pan,,TESC,-0.3628915527280386,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::EndoMT_CFD_pan,Gene::ZNF827,Cell_Gene,EndoMT_CFD_pan,,ZNF827,-0.3447900360022031,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::BHLHE41,Cell_Gene,VenEC_DKK3_eye,,BHLHE41,0.5697701299275322,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::CD4,Cell_Gene,VenEC_DKK3_eye,,CD4,0.5503545630240916,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::CIART,Cell_Gene,VenEC_DKK3_eye,,CIART,0.3101614507997192,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::CRY2,Cell_Gene,VenEC_DKK3_eye,,CRY2,0.3508303267682734,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::DUSP16,Cell_Gene,VenEC_DKK3_eye,,DUSP16,0.2116606982217113,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::FAM110B,Cell_Gene,VenEC_DKK3_eye,,FAM110B,-1.2197789842836797,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::FLT1,Cell_Gene,VenEC_DKK3_eye,,FLT1,0.0090463301727183,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::HLF,Cell_Gene,VenEC_DKK3_eye,,HLF,0.213471659030139,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::KCNJ2,Cell_Gene,VenEC_DKK3_eye,,KCNJ2,0.6621787938945691,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::KIZ,Cell_Gene,VenEC_DKK3_eye,,KIZ,-1.2871611079465697,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::MTUS1,Cell_Gene,VenEC_DKK3_eye,,MTUS1,-1.0514891916990596,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::TGFB2,Cell_Gene,VenEC_DKK3_eye,,TGFB2,0.5175549833605858,,,Exact source-nonzero stable feature membership,Endothelial
+Cell::VenEC_DKK3_eye,Gene::ZNF736,Cell_Gene,VenEC_DKK3_eye,,ZNF736,-1.069504788411276,,,Exact source-nonzero stable feature membership,Endothelial

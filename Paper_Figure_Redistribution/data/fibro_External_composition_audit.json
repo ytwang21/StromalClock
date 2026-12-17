@@ -1,0 +1,17 @@
+{
+  "lineage": "fibro",
+  "cohort": "External",
+  "source": "<PROJECT_PARENT>/AgePrediction/Valid_data/Fibro_valid_bacthGSE_withNormalAllAge.h5ad",
+  "original_cells": 79285,
+  "numeric_age_cells": 79285,
+  "included_cells": 79285,
+  "included_units": 93,
+  "included_GSE": 14,
+  "original_Age_group_conflict_rows": 0,
+  "exclusions": {
+    "included": 93
+  },
+  "missing_or_out_of_range_cells": 0,
+  "unit": "GSE + GSM specimen; fallback GSE + sample; true donor unavailable",
+  "samples_merged": 0
+}
