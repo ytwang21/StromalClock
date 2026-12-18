@@ -44,8 +44,8 @@ def main(argv=None):
               resume='SHA256-validated existing model/feature/external checkpoints',
               Endo='Existing process and source untouched'),indent=2))
         return 0
-    from tabulastromal import accelerator, pipeline
-    from tabulastromal.storage import process_lock,write_json
+    from stromalclock import accelerator, pipeline
+    from stromalclock.storage import process_lock,write_json
     import fibro_external_consistent
     accelerator.install(cfg)
     fibro_external_consistent.install(options)

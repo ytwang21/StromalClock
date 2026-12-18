@@ -1,0 +1,18 @@
+{
+  "project": "StromalClock",
+  "date": "2026-12-18",
+  "operation": "Project identity and path migration; no new scientific analysis",
+  "renamed_paths": 172,
+  "text_files_updated_unique": 350509,
+  "serialized_models_updated": 9137,
+  "model_numeric_parameters_identical": true,
+  "remaining_model_payload_matches": 0,
+  "notebook_cached_images_edited": 6,
+  "notebook_image_pixels_outside_name_identical": true,
+  "private_word_documents_checked": 11,
+  "public_word_documents_checked": 5,
+  "code_tests_passed": 37,
+  "science_preservation": "Each artifact retains its original scientific version. The public release remains the 2026-12-17 scientific edition. Updated local source figures and older manuscript results were not mixed. Model arrays/scalars were fingerprinted before and after serialization. Large raw numerical payloads were preserved rather than exhaustively byte scanned. Git object history and external temporary recovery backups retain historical provenance.",
+  "scientific_results_edition": "2026-12-17",
+  "private_audit_location": "Local manuscript directory; raw data, private manuscript and model artifacts are not published."
+}

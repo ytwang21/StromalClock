@@ -15,10 +15,10 @@ from sklearn.linear_model import Ridge
 from sklearn.linear_model import ElasticNet, Lasso
 from sklearn.ensemble import GradientBoostingRegressor
 from threadpoolctl import threadpool_limits
-from tabulastromal import models,training,external,stability,pipeline
-from tabulastromal.storage import Cache,write_json,write_csv,write_text,dump,file_hash,atomic_path
-from tabulastromal.data import load_dataset
-from tabulastromal.metrics import evaluate,METRICS
+from stromalclock import models,training,external,stability,pipeline
+from stromalclock.storage import Cache,write_json,write_csv,write_text,dump,file_hash,atomic_path
+from stromalclock.data import load_dataset
+from stromalclock.metrics import evaluate,METRICS
 LOG=logging.getLogger(__name__)
 RUNTIME={}
 _BAG_CACHE={}

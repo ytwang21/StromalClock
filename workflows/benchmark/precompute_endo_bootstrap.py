@@ -21,8 +21,8 @@ def main():
     for key in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS']:
         os.environ[key]='1'
     import yaml,numpy as np,pandas as pd
-    from tabulastromal import pipeline,training
-    from tabulastromal.storage import process_lock,write_json,file_hash
+    from stromalclock import pipeline,training
+    from stromalclock.storage import process_lock,write_json,file_hash
     import endo_acceleration as fast
     cfg=yaml.safe_load(Path(args.config).read_text())
     options=yaml.safe_load(Path(args.runtime_config).read_text())

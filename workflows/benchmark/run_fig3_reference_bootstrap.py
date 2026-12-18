@@ -25,7 +25,7 @@ from joblib import Parallel,delayed,parallel_config
 from threadpoolctl import threadpool_limits
 from final_clock_common import (ROOT,ROOTS,Context,dataset,make_bundle,bundle_predict,
     load_final_clock,predict_age,now,file_hash,digest,write_json,write_csv,write_text,dump,fit_checked)
-from tabulastromal.storage import process_lock
+from stromalclock.storage import process_lock
 
 REFERENCE=Path('external_inputs/fig3.ipynb')
 PREFIX='fig3_reference'

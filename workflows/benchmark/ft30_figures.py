@@ -3,8 +3,8 @@ from pathlib import Path
 import json,shutil
 import numpy as np
 import pandas as pd
-from tabulastromal import figures as original
-from tabulastromal.storage import write_csv,write_json,write_text
+from stromalclock import figures as original
+from stromalclock.storage import write_csv,write_json,write_text
 import ft30
 
 LABEL='External (FT30 → all 100%; includes adaptation)'
@@ -139,7 +139,7 @@ def render(ctx):
     expected=len(ft30.selected_folds(ctx))
     if len(ext)!=expected:raise RuntimeError('Cannot render complete benchmark with missing FT30 tasks')
     # Preserve original output references without creating another result directory.
-    for stem in ['benchmark_fivefold_summary','feature_K_comparison','Fig3_TabulaStromal_'+ctx.lineage]:
+    for stem in ['benchmark_fivefold_summary','feature_K_comparison','Fig3_StromalClock_'+ctx.lineage]:
         for suffix in ['png','pdf']:
             p=ctx.root/'figures'/f'{stem}.{suffix}';backup=p.with_name(stem+'.pre_ft30.'+suffix)
             if p.exists() and not backup.exists():shutil.copy2(p,backup)

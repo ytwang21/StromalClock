@@ -26,9 +26,9 @@ def main(argv=None):
     if args.dry_run:
         print(json.dumps(dict(output=cfg['output_root'],models=cfg['models']['names'],K=cfg['features']['K'],folds=cfg['cv']['n_splits'],main_model_combinations=len(cfg['models']['names'])*len(cfg['features']['K'])*cfg['cv']['n_splits'],hardware=a,
             bootstrap_per_lineage=(cfg['cv']['n_splits']+1)*cfg['stability']['n_bootstrap'],adaptive_repeats=cfg['external']['repeats'],fractions=cfg['external']['fractions'],Endo='original process and source files untouched'),indent=2));return 0
-    from tabulastromal import pipeline
-    from tabulastromal.storage import process_lock,write_json
-    from tabulastromal import accelerator
+    from stromalclock import pipeline
+    from stromalclock.storage import process_lock,write_json
+    from stromalclock import accelerator
     accelerator.install(cfg);pipeline.run_stage=accelerator.stage
     root=Path(cfg['output_root']);root.mkdir(parents=True,exist_ok=True)
     with process_lock(root/'driver.lock'):

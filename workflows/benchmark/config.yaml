@@ -125,7 +125,7 @@ jungclock:
   min_genes: 10
   ice_root: outputs/h2o
   backend: official Python API to native Java H2O
-  protocol: JungClock-TabulaStromal-adapted
+  protocol: JungClock-StromalClock-adapted
   reference_commit: 1c42fb6841e13b81efbdef76e0d1c082c75d9405
   reference_dir: external_inputs/plesa_clock
   max_irlsm_features: 4000

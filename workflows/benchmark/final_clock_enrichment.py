@@ -1,7 +1,7 @@
 """Reuse audited ORA; add direction/shared/specific scopes with measured universes."""
 from concurrent.futures import ThreadPoolExecutor
 from scipy.stats import hypergeom
-from tabulastromal.biology import bh
+from stromalclock.biology import bh
 from final_clock_common import *
 
 def ora(query,universe,sets,scope,library,min_size=1,max_size=100000):

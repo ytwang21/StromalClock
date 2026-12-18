@@ -1,7 +1,7 @@
 """Endothelial external execution adapter; same stages, estimators and artifacts.
 
 Only execution order, process scheduling, and progress exports differ. Kept outside
-tabulastromal/ so existing, scientifically identical completed fits keep their
+stromalclock/ so existing, scientifically identical completed fits keep their
 validated signature. This executor's hashes are recorded separately in reports.
 """
 from pathlib import Path
@@ -17,10 +17,10 @@ from functools import lru_cache
 import numpy as np
 import pandas as pd
 import scipy.sparse as sp
-from tabulastromal import external, models, pipeline, training
+from stromalclock import external, models, pipeline, training
 import endo_acceleration as fast
-from tabulastromal.metrics import evaluate, METRICS
-from tabulastromal.storage import write_json, write_csv, file_hash
+from stromalclock.metrics import evaluate, METRICS
+from stromalclock.storage import write_json, write_csv, file_hash
 
 LOG = logging.getLogger(__name__)
 OPTIONS = {}
@@ -247,7 +247,7 @@ def external_consistent(ctx):
                     task_pattern='external/tasks/{dataset}/K{K}/{model}/fold{fold}/{no_adapt|adapt_fX.X_rR}',
                     dataset_order=datasets, excluded=excluded,
                     phase_order=[name for name,_ in phases], runtime_options=opts,
-                    scientific_functions='tabulastromal.external.adaptation_split/adapt_model/predict_adapted/collect_external',
+                    scientific_functions='stromalclock.external.adaptation_split/adapt_model/predict_adapted/collect_external',
                     reuse_policy='Existing current-signature outputs are SHA256 validated; source training models are not refitted.',
                     solver_note='Original sklearn EN/Lasso/BulkRegressor, objective, tolerance and iteration budgets retained; unfinished linear fits use float64 and reproducible random coordinate traversal (seed 42). Existing valid checkpoints retained; floating point/coefficient equality is not claimed.',
                     skip_policy='Canonical skipped.json + complete.json per skipped fraction/repeat, matching Endo')

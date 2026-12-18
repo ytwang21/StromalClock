@@ -288,7 +288,7 @@ def run(cfg, run, lineages, source_run=None):
         cached_action(['integrated_figure',STYLE_VERSION,ext,lineages],[target],lambda:save_figure(fig,target,dpi=cfg['figure_dpi']))
     plt.close(fig)
     save_table(pd.DataFrame(panel_manifest), run/'figures/source_data/panel_manifest.csv')
-    caption = '''# TabulaStromal CellAge Exploration: senescence-associated states and chronological-age clocks
+    caption = '''# StromalClock CellAge Exploration: senescence-associated states and chronological-age clocks
 
 Paired panels show Fibroblast (left) and Endothelial (right). A–B: existing Atlas UMAP, GSE × donor × subtype stratified visualization only (point cap recorded in source); color denotes broad annotation. C–D: mean donor hUSI by original Celltype, equal donor weighting, 95% donor-bootstrap CI. Native hUSI values are dataset-minmax scaled; shared axis limits do not imply cross-lineage calibration. E–F: within-subtype chronological-age associations adjusted for available tissue, sex, GSE, disease, treatment, platform and QC. Donor-cluster 95% CI; warm points BH q<0.05. Sample sizes and full model status are retained in source tables. G–H: six SenCID identity recommendation dimensions, each standardized across subtype donor means. Recommendation values are not senescence probabilities or intensity. I–J: '''
     caption += ('age-adjusted associations with GeneModel delta age using completed held-out K8000 ElasticNet folds only. ' if fifth == 'clock' else 'exploratory continuous comparison of hUSI age slopes and signed earlier-model stable coefficients, substituted because clock association was unavailable or non-identifiable. ')

@@ -1,4 +1,4 @@
-> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.
+> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.
 
 # figures
 
@@ -8,7 +8,7 @@ Current snapshot: **25 November 2026**. Counts refer to sample/proxy units unles
 
 The workflow PNG is the updated 6144 × 4096 source image. Its development and outcome-selected external plots have different evaluation scopes from the B–D benchmark panels. See [workflow interpretation](../../docs/workflow.md) and [source refresh record](../../audit/workflow_refresh.json).
 
-![TabulaStromal_Workflow_V6](TabulaStromal_Workflow_V6.png)
+![StromalClock_Workflow_V6](StromalClock_Workflow_V6.png)
 
 ![Fig2_StromalClock_ModelPerformance](Fig2_StromalClock_ModelPerformance.png)
 
@@ -26,4 +26,4 @@ Subdirectories: [panels](panels/).
 
 - [Fig2_StromalClock_ModelPerformance.pdf](Fig2_StromalClock_ModelPerformance.pdf)
 - [Fig2_StromalClock_ModelPerformance.png](Fig2_StromalClock_ModelPerformance.png)
-- [TabulaStromal_Workflow_V6.png](TabulaStromal_Workflow_V6.png)
+- [StromalClock_Workflow_V6.png](StromalClock_Workflow_V6.png)

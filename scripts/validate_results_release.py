@@ -41,7 +41,7 @@ def main():
  check('No clinical record IDs in evidence',not bool(re.search(r'\bGSM\d+|sample_id=|cellid=',evidence.to_csv(index=False))))
  s=read('results/current_clock_summary.csv');fit=read(F/'Fig2/source_data/ElasticNet_final_fit_metrics.csv');ext=read(F/'Fig2/source_data/external_metrics_long.csv')
  for lin,short,n,ng,nstates,nz in [('Fibroblast','Fibro',724,662,28,645),('Endothelial','Endo',375,360,24,338)]:
-  d=read(f'TabulaStromal_Rebenchmark_2026/tables/{short}/current_performance_first/performance_first_features.csv')
+  d=read(f'StromalClock_Rebenchmark_2026/tables/{short}/current_performance_first/performance_first_features.csv')
   check(lin+' feature identities/counts',[len(d),d.Gene.nunique(),d.Celltype.nunique(),int(d.source_nonzero.sum())],[n,ng,nstates,nz])
   check(lin+' bootstrap denominator',d.bootstrap_n.to_numpy(),np.full(n,1500));check(lin+' bootstrap frequency',d.selection_frequency,d.selection_count/1500)
   a=s[s.lineage.eq(lin)].iloc[0];f=fit[fit.lineage.eq(lin)].iloc[0];e=ext[ext.lineage.eq(lin)&ext.model.eq('ElasticNet')].iloc[0]

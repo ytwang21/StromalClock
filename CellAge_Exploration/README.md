@@ -1,4 +1,4 @@
-> **Historical results.** This page retains its earlier analysis definitions. Current claims and panel numbering follow the [five-figure edition](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig).
+> **Historical results.** This page retains its earlier analysis definitions. Current claims and panel numbering follow the [five-figure edition](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig).
 
 # CellAge — Score provenance and current-model state analysis
 

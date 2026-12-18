@@ -229,7 +229,7 @@ def main():
     if old_manifest.exists():
         for row in pd.read_csv(old_manifest).itertuples():old_files[row.path]=row.sha256
     protected={str(p):sha(p) for folder in HOME.joinpath('Main_Fig').iterdir() if folder.is_dir() and folder!=OUT for p in folder.rglob('*') if p.is_file()}
-    if os.environ.get('TABULASTROMAL_BATCH_PALETTE')=='1':protected={}  # full multi-figure delivery is validated by the batch audit
+    if os.environ.get('STROMALCLOCK_BATCH_PALETTE')=='1':protected={}  # full multi-figure delivery is validated by the batch audit
     placements,findings=build()
     assert not any(v for k,v in CHECKS.items() if k.endswith('_text_bounds')),{k:v for k,v in CHECKS.items() if k.endswith('_text_bounds') and v}
     compose(placements)

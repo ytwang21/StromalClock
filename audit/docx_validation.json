@@ -32,7 +32,7 @@
       "pagination_rendering": "See separate docx_rendering_report.json; re-render after rebuilding."
     },
     {
-      "file": "docs/results/TabulaStromal_Results_Combined.docx",
+      "file": "docs/results/StromalClock_Results_Combined.docx",
       "text_paragraphs": 49,
       "tables": 0,
       "zip_and_xml": "passed",

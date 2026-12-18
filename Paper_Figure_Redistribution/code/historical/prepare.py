@@ -15,7 +15,7 @@ from style import *
 DATA = HOME/'data'
 ATLAS = ROOT/'F1_StromalAtlas/results/fig1_20261103_v2'
 F3 = ROOT/'F3_ds_analysis/F3_analysis'
-BENCH = ROOT/'AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026'
+BENCH = ROOT/'AgePrediction/GeneModel/StromalClock_Rebenchmark_2026'
 SOURCES = []
 
 def dump(obj,path):

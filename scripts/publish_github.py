@@ -25,7 +25,7 @@ def checked(command, env=None):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--repo', default='ytwang21/TabulaStromal')
+    p.add_argument('--repo', default='ytwang21/StromalClock')
     p.add_argument('--visibility', choices=['public', 'private'], default='public')
     p.add_argument('--gh', default=shutil.which('gh'))
     a = p.parse_args()

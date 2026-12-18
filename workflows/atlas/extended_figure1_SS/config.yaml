@@ -4,8 +4,8 @@ inputs:
   fibro: ./data/scalex/fibro/human/Fibro_human_FibDEG_count_notAge_0.2_10X_tissueB_bbknn_onlyFib.h5ad
   endo: ./data/scalex/endo/human/Endo_human_EndoDEG_count_notAge_0.2_10X_tissueB_bbknn_onlyEndo.h5ad
 notebooks:
-  fibro: ./wutongdao_TabulaStromal/LLM_Fib_annotation.ipynb
-  endo: ./wutongdao_TabulaStromal/LLM_Endo_annotation.ipynb
+  fibro: ./wutongdao_StromalClock/LLM_Fib_annotation.ipynb
+  endo: ./wutongdao_StromalClock/LLM_Endo_annotation.ipynb
 fig1_dir: ./StromalAtlas/results/fig1_20261103_v2
 group_column: GSE
 holdout_fraction: 0.30

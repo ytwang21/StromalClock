@@ -48,13 +48,13 @@ def add_index(prs,historical=False):
 
 def main():
     records=[]
-    for path in [ROOT/'F3_ds_analysis/TabulaStromal_F3_Downstream_Results_20261119.pptx',
+    for path in [ROOT/'F3_ds_analysis/StromalClock_F3_Downstream_Results_20261119.pptx',
                  ROOT/'F3_ds_analysis/2026_Nat Aging_HAECA/stromal_ECM_20261118/Stromal_ECM_Figure_Guide_20261119.pptx']:
         backup(path);prs=Presentation(path);before=len(prs.slides);add_index(prs,True);prs.save(path)
         verified=Presentation(path);assert any(getattr(s,'text','')==TITLE for s in verified.slides[0].shapes)
         records.append(dict(path=str(path),slides_before=before,slides_after=len(verified.slides),change='Current panel navigation prepended; original historical results unchanged'))
     prs=Presentation();prs.slide_width=12192000;prs.slide_height=6858000;add_index(prs)
-    prs.save(HOME/'TabulaStromal_current_panel_index.pptx')
+    prs.save(HOME/'StromalClock_current_panel_index.pptx')
     dump(records,HOME/'ppt_index_update.json');print('Two existing PPT indexes synchronized; original decks backed up',flush=True)
 
 if __name__=='__main__':main()

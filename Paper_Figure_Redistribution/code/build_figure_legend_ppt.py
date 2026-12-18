@@ -18,8 +18,8 @@ from pptx.enum.text import MSO_ANCHOR
 Image.MAX_IMAGE_PIXELS = None
 BASE = Path(__file__).resolve().parents[1]
 MAIN = BASE / 'Main_Fig'
-OUT = BASE / 'TabulaStromal_Figure.pptx'
-QA = Path('/tmp/tabulastromal_figure_ppt_review')
+OUT = BASE / 'StromalClock_Figure.pptx'
+QA = Path('/tmp/stromalclock_figure_ppt_review')
 QA.mkdir(exist_ok=True)
 
 FIGURES = [
@@ -34,7 +34,7 @@ FIGURES = [
          '(H, I) Marker expression across fibroblast and endothelial subtypes; dot size denotes the percentage of expressing cells and color denotes gene-wise normalized mean expression. '
          '(J, K) Age-associated proportions of eFibro and ArtEC, respectively, in the Atlas and External cohorts. Proportions use all cells of the corresponding lineage within each sample/specimen as the denominator; units with at least 30 lineage cells are included. Curves show age-bin means, with study-bootstrap 95% confidence intervals where at least two studies contribute. Panel annotations report Spearman correlations and adjusted age slopes (percentage points per decade), with study/tissue adjustment, study-clustered standard errors, and Benjamini–Hochberg correction within lineage, cohort, and annotation level. These displayed subtype comparisons are exploratory.',
          notes='''【本页讲述重点】
-本图展示 TabulaStromal 的构建、细胞异质性与年龄组成分析。公开 GEO 数据经自动爬取、元数据统一、样本/数据集 QC、谱系 marker 阈值过滤、BBKNN 整合后完成注释。Fibroblast 纳入 5,916,760 个细胞、4,818 个样本、848 个研究；Endothelial 纳入 2,239,277 个细胞、3,553 个样本、748 个研究。两个谱系的研究/样本可能重叠，不能简单相加当作独立研究/独立供者总数。UMAP 各抽取 160,000 个代表性细胞展示，计数面板使用全量细胞。
+本图展示 StromalClock 的构建、细胞异质性与年龄组成分析。公开 GEO 数据经自动爬取、元数据统一、样本/数据集 QC、谱系 marker 阈值过滤、BBKNN 整合后完成注释。Fibroblast 纳入 5,916,760 个细胞、4,818 个样本、848 个研究；Endothelial 纳入 2,239,277 个细胞、3,553 个样本、748 个研究。两个谱系的研究/样本可能重叠，不能简单相加当作独立研究/独立供者总数。UMAP 各抽取 160,000 个代表性细胞展示，计数面板使用全量细胞。
 
 【结果与结论】
 亚型、标志基因和注释来源标签共同呈现谱系内部的异质性，为后续细胞类型分辨率的衰老建模提供资源。J/K 主图仅展示 eFibro 与 ArtEC 的 Atlas/External 比较，不包含独立 full 或 30–90 敏感性图中的细 Celltype 曲线。eFibro 的调整后斜率在 Atlas 为 −1.72 个百分点/十年（q=0.393），External 为 −2.31（q=0.639），两者均未达显著。ArtEC 在 Atlas 调整后斜率约 0.039（q=0.936），External 为 +1.29（q=0.028）。因此，目前不能概括为两个队列均验证了稳定一致的年龄组成变化。
@@ -218,9 +218,9 @@ def main():
     prs.slide_width, prs.slide_height = Inches(SLIDE_W), Inches(SLIDE_H)
     # Request that PowerPoint retain the original embedded image data on save.
     prs._element.set('autoCompressPictures', '0')
-    prs.core_properties.title = 'TabulaStromal — Figures and Figure Legends'
+    prs.core_properties.title = 'StromalClock — Figures and Figure Legends'
     prs.core_properties.subject = 'Five main figures, editable English legends, and Chinese speaker notes'
-    prs.core_properties.author = 'TabulaStromal'
+    prs.core_properties.author = 'StromalClock'
     prs.core_properties.keywords = 'stromal atlas; aging; StromalClock; GWAS; drug response'
     layout_records = []
     for f in FIGURES:
@@ -281,7 +281,7 @@ def main():
         note = f['notes'] + '\n\n【当前图文件】\n' + str(source) + '\n' + str(source.with_suffix('.pdf'))
         slide.notes_slide.notes_text_frame.text = old_notes[f['number']-1] if old_notes else note
         textbox(slide, .30, 14.75, 7.6, .18,
-                'TabulaStromal  |  English figure legend · 中文结果与研究方向见演讲者备注', 8, GRAY)
+                'StromalClock  |  English figure legend · 中文结果与研究方向见演讲者备注', 8, GRAY)
         # Set CJK font for the single bilingual footer, preserving English font.
         footer = slide.shapes[-1].text_frame.paragraphs[0]
         from pptx.oxml.xmlchemy import OxmlElement
@@ -294,7 +294,7 @@ def main():
                                    image_rect=[px, py, w, h], legend_rect=[lx, ly, lw, lh],
                                    fontsize=size, estimated_lines=len(lines),
                                    estimated_caption_height=estimated_height))
-    staged = OUT.with_name('.TabulaStromal_Figure.9x15.pptx')
+    staged = OUT.with_name('.StromalClock_Figure.9x15.pptx')
     prs.save(staged)
     check = Presentation(staged)
     if old_notes:

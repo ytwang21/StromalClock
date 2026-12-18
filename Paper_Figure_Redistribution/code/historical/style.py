@@ -1,4 +1,4 @@
-"""Single source of categorical colors for TabulaStromal figures."""
+"""Single source of categorical colors for StromalClock figures."""
 from pathlib import Path
 import json
 import matplotlib as mpl

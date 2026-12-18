@@ -1,3 +1,7 @@
+# StromalClock naming update — 18 December 2026
+
+This release updates names, file paths, document headings and repository links. The scientific edition remains the 17 December snapshot. Original numerical-audit dates and version-bound source hashes are preserved; no new model training or scientific reanalysis is claimed.
+
 # Current public evidence and provenance
 
 The current release is the 17 December 2026 five-figure edition. [current_release.json](current_release.json) defines its scope; [figure_manifest.csv](figure_manifest.csv) identifies all ten master PNG/PDF files. The [evidence register](../evidence/evidence_registry.csv) contains 278 records with original row selectors, public evidence locations and interpretation limits.

@@ -1,8 +1,8 @@
-# StromalClock workflow and TabulaStromal context
+# StromalClock workflow and project resources
 
 ![Current Figure 2A](../Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2A_workflow.png)
 
-The current master is [Figure 2A](../Paper_Figure_Redistribution/Main_Fig/Fig2/README.md), updated 17 December 2026. StromalClock identifies the chronological-age modeling workflow and TabulaStromal the associated database/webserver extension. The historical URL docs/assets/TabulaStromal_Workflow_V6.png now contains exact current Figure 2A PNG bytes.
+The current master is [Figure 2A](../Paper_Figure_Redistribution/Main_Fig/Fig2/README.md), updated 17 December 2026. StromalClock is the unified name of the project, chronological-age modeling workflow and associated database/webserver resources. The historical URL docs/assets/StromalClock_Workflow_V6.png now contains exact current Figure 2A PNG bytes.
 
 | Display or result | Protocol | Interpretation |
 |---|---|---|

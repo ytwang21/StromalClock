@@ -20,7 +20,7 @@ from matplotlib.lines import Line2D
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-SOURCE = ROOT / 'AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Stromal_Combined_Figure/outputs'
+SOURCE = ROOT / 'AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Stromal_Combined_Figure/outputs'
 ORDER = ['XGBoost', 'ExtraTrees', 'ElasticNet', 'MLP', 'Ridge', 'Lasso',
          'RandomForest', 'GradientBoosting', 'Supervised_PCA_Ridge', 'SVR',
          'DeepSets', 'Pseudobulk', 'Ensemble']
@@ -29,7 +29,7 @@ SPLITS = ['Train', 'Valid', 'External']
 COLORS = dict(Train='#A3ADB8', Valid='#D48736', External='#00867B')
 FONT = 'DejaVu Sans'
 LINEAGE_COLORS = {'Fibroblast':'#DB4854', 'Endothelial':'#2474B5'}
-STABLE_ROOT = ROOT/'AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026'
+STABLE_ROOT = ROOT/'AgePrediction/GeneModel/StromalClock_Rebenchmark_2026'
 STABLE_PATHS = {'Fibroblast':STABLE_ROOT/'Fibro_Accelerated_20261102/results/Fibro/stable_clock_optimization',
                 'Endothelial':STABLE_ROOT/'Endo/stable_clock_optimization'}
 plt.rcParams.update({'font.family': FONT, 'font.size': 12, 'pdf.fonttype': 42,
@@ -55,7 +55,7 @@ def prepare(out):
     provenance = []
     def register(p):
         provenance.append(dict(path=str(p.resolve()), sha256=digest(p), bytes=p.stat().st_size))
-    workflow = HERE/'overview/TabulaStromal_Workflow_V6.pdf'
+    workflow = HERE/'overview/StromalClock_Workflow_V6.pdf'
     register(workflow)
     register(SOURCE/'Stromal_individual_aging_clock_Fibroblast_Endothelial_4.pdf')
     register(SOURCE/'completion_4.json')

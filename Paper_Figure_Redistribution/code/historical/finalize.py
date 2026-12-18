@@ -45,7 +45,7 @@ def retire(index):
     # Compatibility workflow asset paths now contain the current soft vector workflow.
     overview=F2/'overview';overview.mkdir(exist_ok=True)
     for ext in ['png','pdf']:
-        p=overview/f'TabulaStromal_Workflow_V6.{ext}';backup(p);shutil.copy2(F2/f'panels/Fig2A_workflow.{ext}',p)
+        p=overview/f'StromalClock_Workflow_V6.{ext}';backup(p);shutil.copy2(F2/f'panels/Fig2A_workflow.{ext}',p)
 
 def marker_source():
     import pickle
@@ -83,7 +83,7 @@ def docs(index):
     audits=[json.loads(p.read_text()) for p in DATA.glob('*_composition_audit.json')]
     audits=pd.DataFrame(audits)[['lineage','cohort','included_cells','included_units','included_GSE']].sort_values(['lineage','cohort'])
     enr=pd.read_csv(DATA/'overall_enrichment_summary.csv')
-    text=f'''# TabulaStromal 主图重排与配色统一 — 2026-12-14
+    text=f'''# StromalClock 主图重排与配色统一 — 2026-12-14
 
 已实际重建 Fig1 A–K、Fig2 A–F、Fig3 A–E，输出独立 PNG/PDF、主图、预览、源数据及代码。参考用户第二张图的六个水色花影色值；第一张图用于理解 general/fine 类型及年龄组成展示。
 
@@ -157,21 +157,21 @@ E 用当前 source 模型、原 Top5 Celltype 和 canonical signed CollecTRI pri
 - `panel_mapping.md/.csv`：新旧 panel 对照；`panel_index.csv`：现行全部独立 panel。
 - `code/style.py`、`prepare.py`、`render.py`、`synchronize.py`、`build_all.py`、`finalize.py`：颜色、统计、绘图、同步及质控。
 - 各原主图入口现已指向统一 renderer。旧分析入口和中间统计仍保留；不重训 clock，不补造统计。
-- 两份 2026-11-19 PPT 已在首页增加当前 panel 导航，原统计页明确作为历史汇报保留；另提供 `TabulaStromal_current_panel_index.pptx`。原 PPT 已备份。
-- 环境版本见 `environment.json` 和 `requirements.txt`。本机 PyMuPDF 1.26.7 从 `/tmp/tabulastromal-document-deps` 加载；换环境重现时应先安装 requirements 中的依赖。
+- 两份 2026-11-19 PPT 已在首页增加当前 panel 导航，原统计页明确作为历史汇报保留；另提供 `StromalClock_current_panel_index.pptx`。原 PPT 已备份。
+- 环境版本见 `environment.json` 和 `requirements.txt`。本机 PyMuPDF 1.26.7 从 `/tmp/stromalclock-document-deps` 加载；换环境重现时应先安装 requirements 中的依赖。
 - `validation_report.json`：输出完整性、比例和、ORA、原始数值、颜色及源只读核验。
 
 从项目根目录执行：
 
 ```bash
-MPLCONFIGDIR=/tmp/tabulastromal-redistribution-mpl OPENBLAS_NUM_THREADS=1 \\
+MPLCONFIGDIR=/tmp/stromalclock-redistribution-mpl OPENBLAS_NUM_THREADS=1 \\
   <external-project>/miniconda3/bin/python Paper_Figure_Redistribution/code/build_all.py
 ```
 
 只重绘已核验结果：
 
 ```bash
-MPLCONFIGDIR=/tmp/tabulastromal-redistribution-mpl OPENBLAS_NUM_THREADS=1 \\
+MPLCONFIGDIR=/tmp/stromalclock-redistribution-mpl OPENBLAS_NUM_THREADS=1 \\
   <external-project>/miniconda3/bin/python Paper_Figure_Redistribution/code/build_all.py --reuse-data
 ```
 
@@ -325,7 +325,7 @@ def metadata_and_bundles(index):
     selected.update(p for p in HOME.glob('*') if p.is_file() and p.suffix in ['.md','.csv','.json','.txt','.pptx'])
     selected.update((HOME/'code').glob('*.py'));selected.update(p for p in DATA.iterdir() if p.is_file())
     selected.add(HOME/'archive_20261214/F3_ds_analysis/F3_figure/build_fig3.py')
-    with zipfile.ZipFile(HOME/'TabulaStromal_Fig1_Fig2_Fig3_redistributed.zip','w',zipfile.ZIP_DEFLATED) as z:
+    with zipfile.ZipFile(HOME/'StromalClock_Fig1_Fig2_Fig3_redistributed.zip','w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(selected):z.write(p,str(p.relative_to(ROOT)))
     inventory=[]
     for dest in [ATLAS,F2,F2/'panels',F3OUT,F3OUT/'panels']:

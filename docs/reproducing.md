@@ -1,4 +1,4 @@
-> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/TabulaStromal/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
 
 # Reproducing analyses
 
@@ -42,8 +42,8 @@ Required archive components include `reports/run_identity.json`, feature matrice
 
 ```bash
 python -m pip install -r requirements/final-clock.txt
-export TABULASTROMAL_FIBRO_ROOT=/path/to/verified/Fibro
-export TABULASTROMAL_ENDO_ROOT=/path/to/verified/Endo
+export STROMALCLOCK_FIBRO_ROOT=/path/to/verified/Fibro
+export STROMALCLOCK_ENDO_ROOT=/path/to/verified/Endo
 python scripts/run_workflow.py final-clock --lineage Fibro --stage audit --resume
 ```
 

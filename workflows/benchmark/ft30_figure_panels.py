@@ -5,7 +5,7 @@ Selection differs only in using the explicit best INTERNAL Valid fold; external
 benchmark errors use MedAE while age-label MAD remains in CSV and supplement.
 Per-GSE plotting is not scheduled by the caller; source results remain untouched.
 """
-from tabulastromal.figures import *
+from stromalclock.figures import *
 
 def figures_from_saved(ctx):
     style();outputs=[];ranking=read(ctx.root/'benchmark/model_comparison.csv');folds=read(ctx.root/'benchmark/cv_fold_metrics.csv');external=read(ctx.root/'external/external_combined_no_adapt.csv')
@@ -106,7 +106,7 @@ def figures_from_saved(ctx):
     for i,(title,draw) in enumerate(panel_specs):
         draw(axes[i]);axes[i].set_title(f'{chr(65+i)}. {title}',fontsize=10,loc='left')
     for ax in axes[len(panel_specs):]:ax.remove()
-    fig.suptitle(f'TabulaStromal {ctx.lineage}: measured analysis panels\nExternal combined no adaptation; all model/K/fold selection uses internal CV',fontsize=14);fig.tight_layout(rect=[0,.015,1,.96]);outputs+=save(ctx,fig,'Fig3_TabulaStromal_'+ctx.lineage)
+    fig.suptitle(f'StromalClock {ctx.lineage}: measured analysis panels\nExternal combined no adaptation; all model/K/fold selection uses internal CV',fontsize=14);fig.tight_layout(rect=[0,.015,1,.96]);outputs+=save(ctx,fig,'Fig3_StromalClock_'+ctx.lineage)
     write_json(ctx.root/'figures/figure_manifest.json',dict(paths=[str(p) for p in outputs],included_panels=[p[0] for p in panel_specs],
                     missing_components=[name for name,df in [('stable_pairs',stable),('pathway_terms',pathways),('aging_overlap',overlap)] if df.empty],
                     note='Missing result panels are omitted and listed explicitly; no result is simulated. MAD is age-label dispersion.'))

@@ -139,7 +139,7 @@ def main():
     documents=sorted(DOCS.glob('*.docx'))
     if len(documents)!=5:raise AssertionError('Expected three Results files, combined Results and legends')
     records=[]
-    with tempfile.TemporaryDirectory(prefix='tabulastromal-word-render-') as temp:
+    with tempfile.TemporaryDirectory(prefix='stromalclock-word-render-') as temp:
         temp=Path(temp);(temp/'pdf').mkdir()
         command=[executable,'-env:UserInstallation='+(temp/'profile').as_uri(),
                  '--headless','--convert-to','pdf:writer_pdf_Export','--outdir',str(temp/'pdf')]

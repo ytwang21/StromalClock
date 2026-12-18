@@ -19,7 +19,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = ['F1_StromalAtlas', 'F2_ModelPerformance', 'F3_ds_analysis',
-           'TabulaStromal_Rebenchmark_2026', 'CellAge_Exploration']
+           'StromalClock_Rebenchmark_2026', 'CellAge_Exploration']
 EXCLUSIONS = ['F3_ds_analysis/**/VenEC_CLU_eye_audit/**',
               'F3_ds_analysis/F3_features/Age10_20_audit_20261117/**']
 NONRESULT = {'vendor', 'runtime', 'site-packages', 'node_modules', 'source_snapshots',
@@ -64,7 +64,7 @@ def main():
     assert audit['references_ok'] and audit['figure_sources_ok']
     roots = {'F1_StromalAtlas':'F1_StromalAtlas', 'F2_ModelPerformance':'F2_ModelPerformance',
              'F3_ds_analysis':'F3_ds_analysis',
-             'TabulaStromal_Rebenchmark_2026':'AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026',
+             'StromalClock_Rebenchmark_2026':'AgePrediction/GeneModel/StromalClock_Rebenchmark_2026',
              'CellAge_Exploration':'AgePrediction/CellAge_Exploration'}
 
     def clean(value):
@@ -130,7 +130,7 @@ def main():
     # Refresh all previously reviewed source assets; older branches remain labeled historical.
     for row in list(assets.values()):
         scope = row['evaluation_scope']
-        if row['module'] in ['TabulaStromal_Rebenchmark_2026','CellAge_Exploration']:
+        if row['module'] in ['StromalClock_Rebenchmark_2026','CellAge_Exploration']:
             scope = 'Historical unreduced EN / older CellAge branch; '+scope
         if 'Stromal_individual_aging_clock_Fibroblast_Endothelial_FINAL_v2' in row['repository_file']:
             scope='Current compact EN source composite; ALL100 exploratory; nested-GSE rows retrospective, not a new independent cohort. Reused filename; old panel_sources.csv is superseded.'
@@ -144,13 +144,13 @@ def main():
             export(p,Path('F2_ModelPerformance/tables')/p.name,'F2_ModelPerformance','Current Fig2 exact source metrics; distinct protocols')
     for name in ['source_manifest.json','validation_report.json']:
         export(f2/'data'/name,Path('F2_ModelPerformance/tables')/name,'F2_ModelPerformance')
-    for name in ['TabulaStromal_Workflow_V6.png']:
+    for name in ['StromalClock_Workflow_V6.png']:
         export(f2/'overview'/name,Path('docs/assets')/name,'F2_ModelPerformance','Original overview schematic')
     for letter,metric in [('B','R2'),('C','MAE'),('D','MAD')]:
         name=f'Fig2{letter}_{metric}_heatmap.png'
         export(f2/'panels'/name,Path('docs/assets')/name,'F2_ModelPerformance','Source-fold-4 heatmap; age-label MAD')
 
-    f3=project/'F3_ds_analysis'; ppt_sources=json.loads((f3/'TabulaStromal_F3_PPT_sources.json').read_text())
+    f3=project/'F3_ds_analysis'; ppt_sources=json.loads((f3/'StromalClock_F3_PPT_sources.json').read_text())
     slides = ppt_sources if isinstance(ppt_sources,list) else ppt_sources.get('slides',ppt_sources.get('slide_sources'))
     assert slides and len(slides)==56
     placed = []
@@ -160,8 +160,8 @@ def main():
             for q in [p,p.with_suffix('.pdf')]:
                 if q.exists(): export(q,q.relative_to(project),'F3_ds_analysis','Current F3; see complete correction family and eligibility in Results/legends')
     assert len(placed)==74 and len(set(placed))==72
-    for name in ['TabulaStromal_F3_Downstream_Results_20261119.pptx','TabulaStromal_F3_PPT_slide_index.csv',
-                 'TabulaStromal_F3_PPT_sources.json','TabulaStromal_F3_PPT_validation.json']:
+    for name in ['StromalClock_F3_Downstream_Results_20261119.pptx','StromalClock_F3_PPT_slide_index.csv',
+                 'StromalClock_F3_PPT_sources.json','StromalClock_F3_PPT_validation.json']:
         export(f3/name,Path('F3_ds_analysis')/name,'F3_ds_analysis','56-slide downstream summary; navigation rather than statistical primary evidence')
 
     feature=f3/'F3_features'; fn=feature/'functional_network_20261118'
@@ -213,14 +213,14 @@ def main():
     for name in ['analysis_config.json','validation_report.json','software_versions.json']:
         export(exploration/name,Path('F3_ds_analysis/exploration')/name,'F3_ds_analysis','Six-task configuration/validation metadata; no raw records')
 
-    bench=project/roots['TabulaStromal_Rebenchmark_2026']
+    bench=project/roots['StromalClock_Rebenchmark_2026']
     for short,folder in [('Fibro','Fibro_Accelerated_20261102/results/Fibro'),('Endo','Endo')]:
         for name in ['performance_first_features.csv','performance_first_summary.csv','performance_first_protocol.json','performance_first_celltypes.csv']:
             p=bench/folder/'stable_clock_optimization'/name
-            export(p,Path('TabulaStromal_Rebenchmark_2026/tables')/short/'current_performance_first'/name,
-                   'TabulaStromal_Rebenchmark_2026','Current compact EN selected using ALL100 outcomes; not independent validation')
+            export(p,Path('StromalClock_Rebenchmark_2026/tables')/short/'current_performance_first'/name,
+                   'StromalClock_Rebenchmark_2026','Current compact EN selected using ALL100 outcomes; not independent validation')
     p=bench/'StableClock_Optimization/balanced_ALL100_selected_summary.csv'
-    export(p,Path('TabulaStromal_Rebenchmark_2026/tables/current_performance_first_summary.csv'),'TabulaStromal_Rebenchmark_2026','ALL100 outcome-informed selection')
+    export(p,Path('StromalClock_Rebenchmark_2026/tables/current_performance_first_summary.csv'),'StromalClock_Rebenchmark_2026','ALL100 outcome-informed selection')
 
     # Evidence is aggregate only. IDs and exact numeric strings remain stable.
     evidence=read_csv(manuscript/'evidence_registry.csv')

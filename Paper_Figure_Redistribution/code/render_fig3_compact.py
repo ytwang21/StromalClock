@@ -40,7 +40,7 @@ def counts(lin,code):
     return stem
 
 def intersection_data():
-    model=r.PROJECT.parent/'AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026'
+    model=r.PROJECT.parent/'AgePrediction/GeneModel/StromalClock_Rebenchmark_2026'
     mapper=model/'resources/aging_sets_literature_20261208/update_aging_sets.py'
     spec=importlib.util.spec_from_file_location('fig3_hgnc_normalizer',mapper);mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
     normalize=mod.hgnc_mapper();result={}

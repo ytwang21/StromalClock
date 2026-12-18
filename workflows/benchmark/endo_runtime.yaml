@@ -15,4 +15,4 @@ gpu_memory_fraction: 0.10
 gpu_min_free_gb: 16
 gpu_adaptation: true
 gpu_min_samples: 64
-scratch_dir: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/runtime/endo_acceleration
+scratch_dir: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/runtime/endo_acceleration

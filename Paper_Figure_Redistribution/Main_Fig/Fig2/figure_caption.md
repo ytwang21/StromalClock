@@ -6,4 +6,4 @@ B–C, original R² and MAE values in enlarged heatmaps; D–E, original final s
 Current layout: two rows. A occupies exactly 75% of the canvas width, with D above E in the right column. B/C/F occupy the second row at widths 6.40/6.40/9.04 inches. Canvas 22.20 × 24.17 inches. C shifts left by 0.25 inches; the F table body shifts down by 0.28 inches below its letter. Fonts are coordinated at native composition size. All panels and all original values, color scales, observations and statistical results are retained. Rebuild: code/render_fig2_compact_two_rows.py.
 
 
-Workflow heading update: StromalClock identifies the clock workflow; TabulaStromal identifies the associated webserver/database extension. The title wording is updated with all plot geometry and scientific results retained.
+Project naming update (18 December 2026): StromalClock identifies the project, clock workflow and associated webserver/database resources. All plot geometry and scientific results are retained.

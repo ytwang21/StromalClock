@@ -10,7 +10,7 @@ The default `workflows/benchmark/config.yaml` retains the original relative proj
 | --- | --- |
 | Development H5AD | Cells × genes; `obs` fields `Age` (numeric years), `sample`, `GSE`, `GSM`, `Celltype`; gene symbols in `var_names` |
 | Combined external H5AD | Compatible gene identifiers, subtype annotations and expression scale; chronological ages required for evaluation |
-| Per-GSE external directory | Optional dataset files matching the discovery rules in `tabulastromal/data.py`; BBKNN and alternate Scanorama sources are distinguished |
+| Per-GSE external directory | Optional dataset files matching the discovery rules in `stromalclock/data.py`; BBKNN and alternate Scanorama sources are distinguished |
 | Donor crosswalk, if available | Explicit independently verified donor mapping; sample and GSM/GSE proxies do not prove unique donor identity |
 
 The source pipeline resolves conflicting labels, canonicalizes sample keys, rejects incompatible inputs and records schema audits. Review these audit outputs before interpreting a run. Development pseudobulk averages expression within each sample × subtype; the explicit Celltype × Gene schema is retained rather than parsing names at underscores. Missing subtype/gene blocks are zero-filled under the documented model convention. This is a modeling choice, not evidence of zero biological expression.

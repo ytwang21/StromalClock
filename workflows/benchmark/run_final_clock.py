@@ -8,7 +8,7 @@ os.environ.setdefault('MPLCONFIGDIR',str(ROOT/'runtime/endo_matplotlib'))
 
 def main():
     from final_clock_common import Context,STAGES,own_valid,mark,LOG,file_hash
-    from tabulastromal.storage import process_lock,write_json
+    from stromalclock.storage import process_lock,write_json
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--lineage',choices=['Fibro','Endo','both'],default='both')
     p.add_argument('--stage',choices=STAGES+['all','validate'],default='all');p.add_argument('--config');p.add_argument('--resume',action='store_true')
     p.add_argument('--workers',type=int);p.add_argument('--smoke-test',action='store_true')

@@ -19,7 +19,7 @@ KEYS = ['model', 'K', 'fold']
 
 
 def independent_metrics(age, prediction):
-    """Direct formulas; independent of tabulastromal.metrics/sklearn scoring."""
+    """Direct formulas; independent of stromalclock.metrics/sklearn scoring."""
     y = np.asarray(age, dtype=float)
     p = np.asarray(prediction, dtype=float)
     if y.ndim != 1 or y.shape != p.shape or not len(y):

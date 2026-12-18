@@ -181,7 +181,7 @@ def run(ctx,smoke=False):
     for i,(ax,kind) in enumerate(zip(axes.ravel(),keys)):
         DRAW[kind](ax,d);ax.set_title(f'{string.ascii_uppercase[i]}. {TITLES[kind]}',loc='left',fontsize=11)
     fig.suptitle(f'{ctx.lineage}: Final ElasticNet chronological aging clock\nFull-development predictive clock; stable-feature interpretation is separately identified',fontsize=19)
-    paths=save(fig,ctx.path(f'figures/Fig3_TabulaStromal_{ctx.lineage}_FINAL'),ctx.options['dpi']);outputs+=paths
+    paths=save(fig,ctx.path(f'figures/Fig3_StromalClock_{ctx.lineage}_FINAL'),ctx.options['dpi']);outputs+=paths
     # Ensure every additional detailed/composite image has source/model records.
     recorded={r['figure'] for r in records}
     for p in outputs:
@@ -272,7 +272,7 @@ def write_final_report():
             'Per-sample predictions: `'+str(c.path('external/final_clock_external_combined_predictions.csv'))+'`; per GSE: `'+str(c.path('external/final_clock_per_gse_predictions.csv'))+'`.',
             'Enrichment: `'+str(c.path('enrichment/enrichment_GO.csv'))+'`, enrichment_Reactome.csv, enrichment_KEGG.csv, aging_gene_set_overlap.csv, shared_vs_specific_stable_genes.csv.',
             f'Global significant pathway terms={enr["global_significant_pathways"]}; significant provided_unverified aging sets={enr["global_significant_aging_sets"]}.',
-            'Detailed Fig3: `'+str(c.path(f'figures/Fig3_TabulaStromal_{l}_FINAL.png'))+'` and same stem.pdf.',
+            'Detailed Fig3: `'+str(c.path(f'figures/Fig3_StromalClock_{l}_FINAL.png'))+'` and same stem.pdf.',
             '### Complete stable Celltype list','; '.join(cells.Celltype),
             '### Complete unique stable Gene list','; '.join(genes.Gene),
             '### Complete stable Celltype_Gene list','; '.join(s.feature)]

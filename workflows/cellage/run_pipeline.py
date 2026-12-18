@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Single reproducible entry point for TabulaStromal CellAge Exploration."""
+"""Single reproducible entry point for StromalClock CellAge Exploration."""
 from __future__ import annotations
 import argparse
 from datetime import datetime

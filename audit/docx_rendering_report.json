@@ -6,9 +6,9 @@
   "documents": [
     {
       "docx": "docs/results/Figure_Legends.docx",
-      "docx_sha256": "e132142bbc1385efee3c3b13250d6f89564b89863c4bd78f5d811d8ef3402241",
+      "docx_sha256": "a87fa96052cc39683fea743eaec53892e4fb7b02e24cfb0587231bd3802fad51",
       "pdf": "docs/results/Figure_Legends.pdf",
-      "pdf_sha256": "9b070b7feb3ed87198354918355ceb0731abe42cca48cf058139236afa6da635",
+      "pdf_sha256": "aac8ce54b1f7ab375a9988d65f4b0dbf0f3fbe467f6f20ddbb201a01082f8058",
       "page_count": 2,
       "source_text_blocks_checked": 11,
       "source_text_blocks_found": 11,
@@ -40,9 +40,9 @@
     },
     {
       "docx": "docs/results/Results_Part1_StromalAtlas.docx",
-      "docx_sha256": "939b7a85379bbd006164c265ce26df596c1aed51c2cbcd0683eb0d107e73e565",
+      "docx_sha256": "105fbeefd3a0ba2ac9ab8ffafc8ca7e92e9d9710d12b5a9c728f3a2c9cfa6dbd",
       "pdf": "docs/results/Results_Part1_StromalAtlas.pdf",
-      "pdf_sha256": "855865b7d8af7c0207e1b556fa4da69673f6acd52e492e40b8b8089f559fcd57",
+      "pdf_sha256": "1f11db78180c179655c2b9f38a919f2ad0182f404ac7bbd28ea6e4188da08ac2",
       "page_count": 2,
       "source_text_blocks_checked": 11,
       "source_text_blocks_found": 11,
@@ -74,9 +74,9 @@
     },
     {
       "docx": "docs/results/Results_Part2_ClockPerformance_CellAge.docx",
-      "docx_sha256": "68ff57e8aa86703a28d3e97bf12500f491ba23a1bacff20685e43b49c499c1da",
+      "docx_sha256": "cb75273685d3cc637bca35bfdd33a7ca5f358ba3d8b767a945e3cf26acafa84c",
       "pdf": "docs/results/Results_Part2_ClockPerformance_CellAge.pdf",
-      "pdf_sha256": "d725da1474f0bd9a77696a9167068875cca227938e715f12b5c1b16afe3c8945",
+      "pdf_sha256": "db057faff986c0c88b02b0df8495b2d221ee36f1187aa038d81a74be6189085d",
       "page_count": 2,
       "source_text_blocks_checked": 11,
       "source_text_blocks_found": 11,
@@ -108,9 +108,9 @@
     },
     {
       "docx": "docs/results/Results_Part3_StableFeatures_Mechanisms.docx",
-      "docx_sha256": "5dd9d6ff389334b3a046338ee13b326f4e553839a47d597a82b1ba522243a095",
+      "docx_sha256": "8e5c72dc0c85d114d8c57f9fa8cd9fe3def7016825daa4d8bd33eab7da6f12d2",
       "pdf": "docs/results/Results_Part3_StableFeatures_Mechanisms.pdf",
-      "pdf_sha256": "465c52395e308be3dd473f4eab2ea9f12b9daf237cad27dc0db6e1aaa90194f4",
+      "pdf_sha256": "e0e297fddc3cc34414f501f9a51aa7b45d3685329d5785d79661bbcab1eacb98",
       "page_count": 6,
       "source_text_blocks_checked": 27,
       "source_text_blocks_found": 27,
@@ -170,10 +170,10 @@
       "visual_review": "all pages inspected; no clipping or table overflow observed"
     },
     {
-      "docx": "docs/results/TabulaStromal_Results_Combined.docx",
-      "docx_sha256": "1f691b0b16d5d2a4853ed0affa99dd2964275cc0a396712a6b28d4941c2fc103",
-      "pdf": "docs/results/TabulaStromal_Results_Combined.pdf",
-      "pdf_sha256": "11a4ef51ae192ca63cf52f0cd63561acfeb5b0b895c0a59596200d2e4e14d6e7",
+      "docx": "docs/results/StromalClock_Results_Combined.docx",
+      "docx_sha256": "0683703674f38fffa2595ed06e2624b30f190fde85d1f70d4fdeeae276feeda8",
+      "pdf": "docs/results/StromalClock_Results_Combined.pdf",
+      "pdf_sha256": "be05f0ae282eb2e2f9c5027fce881ba3e0a3439a90127a9513140a95d15a0baa",
       "page_count": 10,
       "source_text_blocks_checked": 49,
       "source_text_blocks_found": 49,

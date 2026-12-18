@@ -39,8 +39,8 @@ def main(argv=None):
     os.environ.setdefault('MPLCONFIGDIR',str(ROOT/'runtime/endo_matplotlib'))
     os.environ.setdefault('NUMBA_CACHE_DIR',str(ROOT/'runtime/endo_numba'))
     os.environ['PYTHONPATH']=os.pathsep.join([str(ROOT),os.environ.get('PYTHONPATH','')])
-    from tabulastromal import pipeline
-    from tabulastromal.storage import write_json,process_lock,file_hash
+    from stromalclock import pipeline
+    from stromalclock.storage import write_json,process_lock,file_hash
     import endo_acceleration
     endo_acceleration.install(cfg,runtime)
     root=Path(cfg['output_root'])/'Endo'

@@ -9,7 +9,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 ENTRIES = {
     'atlas': ROOT / 'workflows/atlas/code/stromal_atlas_pipeline.py',
-    'benchmark': ROOT / 'workflows/benchmark/run_tabulastromal.py',
+    'benchmark': ROOT / 'workflows/benchmark/run_stromalclock.py',
     'final-clock': ROOT / 'workflows/benchmark/run_final_clock.py',
     'cellage': ROOT / 'workflows/cellage/run_pipeline.py',
     'signatures': ROOT / 'workflows/atlas/extended_figure1_SS/scripts/run_signature_score.py',

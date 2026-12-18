@@ -190,8 +190,8 @@ External XGBoost Fibroblast MAD,True,0.0,1,<PROJECT_ROOT>/F2_ModelPerformance/be
 External XGBoost Fibroblast PCC,True,9.71445146547012e-17,1,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/all_external_predictions.csv,1e-08
 External XGBoost Fibroblast RMSE,True,3.552713678800501e-15,1,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/all_external_predictions.csv,1e-08
 External paired rows,True,0.0,1,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/all_external_predictions.csv,1e-08
-Fibroblast feature count,True,0.0,1,<PROJECT_PARENT>/AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Fibro_Accelerated_20261102/results/Fibro/stable_clock_optimization/performance_first_features.csv,1e-08
-Endothelial feature count,True,0.0,1,<PROJECT_PARENT>/AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Endo/stable_clock_optimization/performance_first_features.csv,1e-08
+Fibroblast feature count,True,0.0,1,<PROJECT_PARENT>/AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Fibro_Accelerated_20261102/results/Fibro/stable_clock_optimization/performance_first_features.csv,1e-08
+Endothelial feature count,True,0.0,1,<PROJECT_PARENT>/AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Endo/stable_clock_optimization/performance_first_features.csv,1e-08
 Fold4 EN Endothelial External R2,True,8.326672684688674e-17,1,<PROJECT_ROOT>/F2_ModelPerformance/data/Fig2_performance_long.csv,1e-07
 Fold4 EN Endothelial External MAE,True,0.0,1,<PROJECT_ROOT>/F2_ModelPerformance/data/Fig2_performance_long.csv,1e-07
 Fold4 EN Endothelial Train R2,True,0.0,1,<PROJECT_ROOT>/F2_ModelPerformance/data/Fig2_performance_long.csv,1e-07

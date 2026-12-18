@@ -26,17 +26,17 @@ def main():
     ecm=f3+'/2026_Nat Aging_HAECA/stromal_ECM_20261118'
     cell=feature+'/ModelFeature_cellAge'
     scope='Current snapshot: **25 November 2026**. Counts refer to sample/proxy units unless stated otherwise. Selected expression features are not explicit cell-type proportions; predictive weights and regulatory annotations are not causal evidence.'
-    write('README.md',f'''# TabulaStromal
+    write('README.md',f'''# StromalClock
 
 **Human stromal atlases, celltype-resolved chronological-age prediction and downstream molecular associations.**
 
-TabulaStromal integrates fibroblast- and endothelial-lineage references containing **5,916,760** and **2,239,277 cells**. Clock development uses separately filtered sets of **640/437 samples**, grouped into **634/431 GSE/GSM proxies**. These labels are not independently verified donor counts, and the full atlas is not uniformly healthy.
+StromalClock integrates fibroblast- and endothelial-lineage references containing **5,916,760** and **2,239,277 cells**. Clock development uses separately filtered sets of **640/437 samples**, grouped into **634/431 GSE/GSM proxies**. These labels are not independently verified donor counts, and the full atlas is not uniformly healthy.
 
 This release updates all five result modules from the source-verified 25 November snapshot, including the downstream presentation, original figures, aggregate tables, evidence records and three English Results sections.
 
 ## Model Overview
 
-![TabulaStromal model overview](docs/assets/TabulaStromal_Workflow_V6.png)
+![StromalClock model overview](docs/assets/StromalClock_Workflow_V6.png)
 
 *Updated original workflow (6144 × 4096). The lower training/evaluation plots show current development-set in-sample fits; the lower external plots show adapted ALL100 results used in model selection. MAD in these plots means median absolute prediction error. The upper external correlation example, healthy-only/donor labels and GWAS artwork remain schematic. See [workflow interpretation and exact supporting tables](docs/workflow.md).*
 
@@ -60,7 +60,7 @@ The current Figure 2 E/F instead shows **development-set in-sample fits** of per
 
 **Neither the development fits nor the outcome-selected external estimates establish independent generalization of the current compact models.** The reused 70% outcomes also participated in ALL100 selection. MAD in these current fit/external panels means median absolute prediction error (MedAE), unlike panel D. Exact values and evaluation scopes are linked in [Results Part 2](docs/results/Results_Part2_ClockPerformance_CellAge.md).
 
-The updated full fourteen-model grouped five-fold benchmark ranked XGBoost first for fibroblasts (mean validation R² 0.803) and XGBoost first for endothelial cells (0.727). These are different configurations from the compact ElasticNet fits. The [earlier unreduced EN branch](TabulaStromal_Rebenchmark_2026/) retains its original unadapted and held-out adaptation metrics as historical protocol evidence.
+The updated full fourteen-model grouped five-fold benchmark ranked XGBoost first for fibroblasts (mean validation R² 0.803) and XGBoost first for endothelial cells (0.727). These are different configurations from the compact ElasticNet fits. The [earlier unreduced EN branch](StromalClock_Rebenchmark_2026/) retains its original unadapted and held-out adaptation metrics as historical protocol evidence.
 
 ## Explore the five result modules
 
@@ -69,7 +69,7 @@ The updated full fourteen-model grouped five-fold benchmark ranked XGBoost first
 | [F1_StromalAtlas](F1_StromalAtlas/) | Atlas overview, detailed states, metadata coverage, retrospective annotation agreement and filtering figures |
 | [F2_ModelPerformance](F2_ModelPerformance/) | Updated original workflow, current complete Figure 2, B–F panels and exact aggregate metric tables |
 | [F3_ds_analysis](F3_ds_analysis/) | Selected features, functional annotation, LISA2, RNA networks, adult raw-count ECM, current CellAge, and the **56-slide PPTX** |
-| [TabulaStromal_Rebenchmark_2026](TabulaStromal_Rebenchmark_2026/) | Current 750/350-feature definitions and optimization protocol, with the earlier unreduced EN branch labeled separately |
+| [StromalClock_Rebenchmark_2026](StromalClock_Rebenchmark_2026/) | Current 750/350-feature definitions and optimization protocol, with the earlier unreduced EN branch labeled separately |
 | [CellAge_Exploration](CellAge_Exploration/) | Historical score provenance and its distinction from the current selected-state CellAge analysis |
 
 Current selected features span **27 states per lineage**, encode **678/337 unique genes**, and share **45 genes**. Functional and regulatory results are exploratory annotations of the selected representation. Relative hUSI state differences are distinct from age slopes; no current primary adjusted hUSI–age or composition–age test survives its applicable correction. Read [Results Part 3](docs/results/Results_Part3_StableFeatures_Mechanisms.md) for complete correction families and coverage limits.
@@ -82,7 +82,7 @@ Current selected features span **27 states per lineage**, encode **678/337 uniqu
 | Clock overview, performance and CellAge context | [Part 2](docs/results/Results_Part2_ClockPerformance_CellAge.md) | [DOCX](docs/results/Results_Part2_ClockPerformance_CellAge.docx) | [PDF](docs/results/Results_Part2_ClockPerformance_CellAge.pdf) |
 | Features and molecular associations | [Part 3](docs/results/Results_Part3_StableFeatures_Mechanisms.md) | [DOCX](docs/results/Results_Part3_StableFeatures_Mechanisms.docx) | [PDF](docs/results/Results_Part3_StableFeatures_Mechanisms.pdf) |
 
-[Combined Results Word](docs/results/TabulaStromal_Results_Combined.docx) · [Combined PDF](docs/results/TabulaStromal_Results_Combined.pdf) · [Figure legends](docs/results/Figure_Legends.md) · [Verified references](docs/results/References.md) · [Panel/source manifest](audit/figure_manifest.csv)
+[Combined Results Word](docs/results/StromalClock_Results_Combined.docx) · [Combined PDF](docs/results/StromalClock_Results_Combined.pdf) · [Figure legends](docs/results/Figure_Legends.md) · [Verified references](docs/results/References.md) · [Panel/source manifest](audit/figure_manifest.csv)
 
 ## Audit and provenance
 
@@ -117,7 +117,7 @@ The source benchmark and inference workflows retain their documented data contra
 
 {scope}
 
-[Download the 56-slide downstream presentation](TabulaStromal_F3_Downstream_Results_20261119.pptx) · [Slide index](TabulaStromal_F3_PPT_slide_index.csv) · [Original image provenance](TabulaStromal_F3_PPT_sources.json) · [Results Part 3](../docs/results/Results_Part3_StableFeatures_Mechanisms.md) · [Figure legends](../docs/results/Figure_Legends.md)
+[Download the 56-slide downstream presentation](StromalClock_F3_Downstream_Results_20261119.pptx) · [Slide index](StromalClock_F3_PPT_slide_index.csv) · [Original image provenance](StromalClock_F3_PPT_sources.json) · [Results Part 3](../docs/results/Results_Part3_StableFeatures_Mechanisms.md) · [Figure legends](../docs/results/Figure_Legends.md)
 
 The presentation has **56 slides, 74 image placements and 72 unique original images**. Its source images and available PDF partners are reproduced below the corresponding analysis directories. Public PPTX XML paths are generalized; embedded scientific image bytes are unchanged. The PPT is a navigation aid; statistical claims use the underlying tables.
 
@@ -143,9 +143,9 @@ The two user-excluded audit trees and all their descendants are absent from this
 
 ## Updated model overview
 
-![Updated TabulaStromal workflow](figures/TabulaStromal_Workflow_V6.png)
+![Updated StromalClock workflow](figures/StromalClock_Workflow_V6.png)
 
-[Original workflow PNG, 6144 × 4096](figures/TabulaStromal_Workflow_V6.png) · [Workflow interpretation and supporting metrics](../docs/workflow.md) · [Source refresh record](../audit/workflow_refresh.json)
+[Original workflow PNG, 6144 × 4096](figures/StromalClock_Workflow_V6.png) · [Workflow interpretation and supporting metrics](../docs/workflow.md) · [Source refresh record](../audit/workflow_refresh.json)
 
 The lower development plots show in-sample R²≈0.950 for both lineages; the lower external plots show adapted ALL100 R²=0.377/0.391, with external outcomes used for model selection. MAD in these plots means median absolute prediction error. The upper external correlation example and other conceptual labels are distinguished in the linked interpretation.
 
@@ -177,7 +177,7 @@ The UMAPs display 160,000 stratified representative cells per lineage; counts an
 
 [Results Part 1](../docs/results/Results_Part1_StromalAtlas.md) · [Full PDF](figures/Fig1_StromalAtlas_main.pdf) · [Figure gallery](figures/) · [Aggregate source tables](tables/) · [Evidence](evidence/evidence_registry.csv) · [File inventory](audit/file_inventory.csv)
 ''')
-    write('TabulaStromal_Rebenchmark_2026/README.md','''# Rebenchmark — Current compact model and earlier EN protocols
+    write('StromalClock_Rebenchmark_2026/README.md','''# Rebenchmark — Current compact model and earlier EN protocols
 
 The current performance-first representation retains **750/350 Celltype_Gene pairs**, **678/337 unique genes**, and **27 states per lineage**. Feature masks and optimization settings were selected using ALL100 outcomes. Development-set R²≈0.950 is in-sample; adapted ALL100 R²=0.377/0.391 is outcome-selected, not independent validation. The reused 70% subset also participated in selection.
 
@@ -219,7 +219,7 @@ The historical figure is retained as provenance. Its equal-state relative compar
             direct=sorted(p.name for p in directory.iterdir() if p.is_file() and p.name!='README.md')
             child=sorted(p.name for p in directory.iterdir() if p.is_dir())
             content='# '+prefix.name+'\n\n'+scope+'\n\n[Module overview]('+os.path.relpath(ROOT/module/'README.md',directory)+') · [Results and legends]('+os.path.relpath(ROOT/'docs/results',directory)+')\n\n'
-            if module=='TabulaStromal_Rebenchmark_2026' and 'current_performance_first' not in str(prefix):
+            if module=='StromalClock_Rebenchmark_2026' and 'current_performance_first' not in str(prefix):
                 content+='Files named `final_clock_*` and the 438/23-pair signatures describe the earlier unreduced EN branch; the current compact representation is linked from the module overview.\n\n'
             if module=='CellAge_Exploration':content+='This folder belongs to the historical score snapshot. The current selected-state analysis is linked from the module overview.\n\n'
             if prefix==Path('F2_ModelPerformance/figures'):
@@ -300,15 +300,15 @@ The content-read inventory records **{release['source_reads_reverified']} files*
 
 Both excluded F3 audit subtrees and all descendants are absent from published paths. Original scientific images are unchanged. Presentation XML paths are generalized, with all embedded image bytes retained. PPT summaries are not replacements for statistical source tables. Counts do not equate sample proxies with independently verified donors.
 ''')
-    write('README.zh-CN.md',f'''# TabulaStromal
+    write('README.zh-CN.md',f'''# StromalClock
 
-本次更新为 **2026-11-25** 经审计结果快照，包含 [F1 图谱](F1_StromalAtlas/)、[F2 模型表现](F2_ModelPerformance/)、[F3 下游机制关联](F3_ds_analysis/)、[Rebenchmark](TabulaStromal_Rebenchmark_2026/) 与 [CellAge](CellAge_Exploration/) 五个模块。
+本次更新为 **2026-11-25** 经审计结果快照，包含 [F1 图谱](F1_StromalAtlas/)、[F2 模型表现](F2_ModelPerformance/)、[F3 下游机制关联](F3_ds_analysis/)、[Rebenchmark](StromalClock_Rebenchmark_2026/) 与 [CellAge](CellAge_Exploration/) 五个模块。
 
-[英文首页及模型图](README.md) · [56 页下游 PPT](F3_ds_analysis/TabulaStromal_F3_Downstream_Results_20261119.pptx) · [三段英文 Results 与 Word/PDF](docs/results/) · [审计清单](audit/README.md)
+[英文首页及模型图](README.md) · [56 页下游 PPT](F3_ds_analysis/StromalClock_F3_Downstream_Results_20261119.pptx) · [三段英文 Results 与 Word/PDF](docs/results/) · [审计清单](audit/README.md)
 
 ## 更新后的 Model Overview
 
-![更新后的 TabulaStromal workflow](docs/assets/TabulaStromal_Workflow_V6.png)
+![更新后的 StromalClock workflow](docs/assets/StromalClock_Workflow_V6.png)
 
 原图分辨率为 6144 × 4096。训练评估区下方为当前模型的开发集内拟合；外部评估区下方为参与模型选择的 adapted ALL100 结果。这些图中的 MAD 是预测误差中位数（MedAE）。上方 r=0.602 示例以及 healthy-only、donor 和 GWAS 等示意标签的解释见 [workflow 说明及来源](docs/workflow.md)。
 
@@ -336,7 +336,7 @@ All five modules are linked from the [project homepage](../README.md). The [audi
 ''')
     write('results/README.md','''# Aggregate result tables
 
-These existing tables preserve the earlier benchmark, original-EN and CellAge branches for reproducibility. Their `final_clock` names refer to that historical branch. Current compact-model and downstream results are in [F2](../F2_ModelPerformance/), [current Rebenchmark definitions](../TabulaStromal_Rebenchmark_2026/), and [F3](../F3_ds_analysis/). See [the current Results](../docs/results/) for protocol-specific comparisons.
+These existing tables preserve the earlier benchmark, original-EN and CellAge branches for reproducibility. Their `final_clock` names refer to that historical branch. Current compact-model and downstream results are in [F2](../F2_ModelPerformance/), [current Rebenchmark definitions](../StromalClock_Rebenchmark_2026/), and [F3](../F3_ds_analysis/). See [the current Results](../docs/results/) for protocol-specific comparisons.
 ''')
     write('evidence/README.md','''# Source-linked aggregate evidence
 

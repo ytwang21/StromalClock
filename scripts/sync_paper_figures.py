@@ -36,7 +36,7 @@ def exported(src,dst,project,kind=None):
  if binary:shutil.copyfile(src,dst)
  else:
   text=clean(src.read_text(),project)
-  if src.suffix=='.py':text=re.sub(r'^sys\.path\.insert\(0,[^\n]*tabulastromal-document-deps[^\n]*\)\s*\n','',text,flags=re.M)
+  if src.suffix=='.py':text=re.sub(r'^sys\.path\.insert\(0,[^\n]*stromalclock-document-deps[^\n]*\)\s*\n','',text,flags=re.M)
   dst.write_text(text)
  k=kind or ('figure' if src.suffix in ['.png','.pdf','.jpg'] else 'aggregate_table' if src.suffix in ['.csv','.gz','.json'] else 'source_code' if src.suffix=='.py' else 'documentation')
  rel=str(dst.relative_to(ROOT));ASSETS[rel]=dict(module='Paper_Figure_Redistribution',repository_file=rel,source_file=relative(src,project),bytes=dst.stat().st_size,sha256=digest(dst),source_sha256=digest(src),kind=k,figure_id='',panels='',evaluation_scope='current five-figure edition; see figure captions and protocol table',source_tables='',transformation='original scientific bytes unchanged' if binary else 'personal server paths generalized; scientific values retained',edition=DATE)
@@ -48,7 +48,7 @@ def main():
  parser.add_argument('--source-root',type=Path,default=ROOT.parent)
  parser.add_argument('--benchmark-root',type=Path)
  args=parser.parse_args();p=args.source_root.resolve();r=p/'Paper_Figure_Redistribution';m=p/'Manuscript'
- b=args.benchmark_root or p.parent/'AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026'
+ b=args.benchmark_root or p.parent/'AgePrediction/GeneModel/StromalClock_Rebenchmark_2026'
  assert r.is_dir() and m.is_dir()
  # Preserve prior asset receipts so historical artifacts remain checksum-verifiable.
  old=pd.read_csv(ROOT/'audit/released_assets.csv').fillna('')
@@ -71,7 +71,7 @@ Current edition: {DATE}. [All five figures](../../README.md) · [English Results
 
 [Original vector PDF]({stem}.pdf) · [Original PNG]({stem}.png) · [Source caption](figure_caption.md) · [Panel/source manifest](../../../audit/figure_manifest.csv)
 
-The source PNG/PDF bytes are copied unchanged. Independent panels and available source tables are retained in this directory. See the source caption for panel lettering and inference units. Figure 2 was updated on 17 December to distinguish StromalClock (the clock workflow) from TabulaStromal (the associated webserver/database extension); its scientific values are unchanged.
+The source PNG/PDF bytes are copied unchanged. Independent panels and available source tables are retained in this directory. See the source caption for panel lettering and inference units. The project, clock workflow and associated database/webserver resources are uniformly named StromalClock; scientific values are unchanged.
 
 {clean(caption,p)}
 ''')
@@ -97,13 +97,13 @@ The source PNG/PDF bytes are copied unchanged. Independent panels and available 
  for short,sub in [('Fibro','Fibro_Accelerated_20261102/results/Fibro'),('Endo','Endo')]:
   folder=b/sub/'stable_clock_optimization'
   for name in ['performance_first_features.csv','current_protocol.json']:
-   exported(folder/name,Path(f'TabulaStromal_Rebenchmark_2026/tables/{short}/current_performance_first')/name,p)
+   exported(folder/name,Path(f'StromalClock_Rebenchmark_2026/tables/{short}/current_performance_first')/name,p)
   exported(b/sub/'enrichment/provided_gene_sets_cleaned.json',Path(f'Paper_Figure_Redistribution/Main_Fig/Fig3/source_data/{short}_aging_sets_cleaned.json'),p)
  # Complete aggregate correction families make public statistical checks reproducible.
  for rel in ['GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz','GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz','Drug/drug_response/tables/all_drug_signature_tests.csv']:
   exported(p/'F5_durg_gwas'/rel,Path('F5_durg_gwas')/rel,p)
  # Compatibility URLs now point to current artwork, not the obsolete November overview.
- for src,dests in [(r/'Main_Fig/Fig2/panels/Fig2A_workflow.png',['docs/assets/TabulaStromal_Workflow_V6.png','F2_ModelPerformance/figures/TabulaStromal_Workflow_V6.png']), (r/'Main_Fig/Fig1/Fig1_StromalAtlas_main.png',['F1_StromalAtlas/figures/Fig1_StromalAtlas_main.png']), (r/'Main_Fig/Fig1/Fig1_StromalAtlas_main.pdf',['F1_StromalAtlas/figures/Fig1_StromalAtlas_main.pdf']), (r/'Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.png',['F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.png']), (r/'Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.pdf',['F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.pdf'])]:
+ for src,dests in [(r/'Main_Fig/Fig2/panels/Fig2A_workflow.png',['docs/assets/StromalClock_Workflow_V6.png','F2_ModelPerformance/figures/StromalClock_Workflow_V6.png']), (r/'Main_Fig/Fig1/Fig1_StromalAtlas_main.png',['F1_StromalAtlas/figures/Fig1_StromalAtlas_main.png']), (r/'Main_Fig/Fig1/Fig1_StromalAtlas_main.pdf',['F1_StromalAtlas/figures/Fig1_StromalAtlas_main.pdf']), (r/'Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.png',['F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.png']), (r/'Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.pdf',['F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.pdf'])]:
   for dst in dests:exported(src,Path(dst),p)
  for letter,name in [('B','R2_heatmap'),('C','MAE_heatmap')]:
   exported(r/f'Main_Fig/Fig2/panels/Fig2{letter}_{name}.png',Path(f'docs/assets/Fig2{letter}_{name}.png'),p)
@@ -140,7 +140,7 @@ The source PNG/PDF bytes are copied unchanged. Independent panels and available 
   write(Path(f'docs/results/Results_Part{n}_{name}.md'),text)
  for src,dst in [('08_Figure_Legends.md','Figure_Legends.md'),('09_References.md','References.md')]:exported(m/src,Path('docs/results')/dst,p)
  # Keep old branch readmes visibly historical, without rewriting their numerical results.
- banner='> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/TabulaStromal/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.\n\n'
+ banner='> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.\n\n'
  for module in ['F1_StromalAtlas','F2_ModelPerformance','F3_ds_analysis','CellAge_Exploration','results']:
   for file in (ROOT/module).rglob('README.md'):
    if file==ROOT/module/'README.md':continue
@@ -187,7 +187,7 @@ Other files retained in this module, including older tables, extended figures an
 
 [Panels, caption and selected source tables](../../Paper_Figure_Redistribution/Main_Fig/Fig5/README.md). Complete aggregate correlations are in drug_response/tables/. Twelve unsigned signatures are evaluated against 1,501 eligible profiles: 18,012 tests and 56 robust profile–signature pairs. Fifty-four drug names are displayed using a fixed representative batch per drug. Export rows with fewer than 30 cell lines have missing P values and are not tests. CCLE/PRISM cancer-cell associations do not validate efficacy or rejuvenation in normal stromal cells. Public ModelID rows refer to cancer cell lines, not human cohort participants.
 ''')
- release=dict(date=DATE,edition='current five-figure paper redistribution',figure_count=5,modules=['F1_StromalAtlas','F2_ModelPerformance','F3_ds_analysis','F5_durg_gwas/GWAS','F5_durg_gwas/Drug','TabulaStromal_Rebenchmark_2026','CellAge_Exploration'],evidence_records=len(reg),source_reads_reverified=len(log),local_statistical_checks=receipt['checks'],exclusions=EXCLUSIONS,raw_clinical_predictions_exported=False,full_unsubmitted_manuscript_exported=False,source_figure_bytes_preserved=True,current_feature_counts=[724,375],unique_gene_counts=[662,360],model_families=14,previous_release_commit='c09c390479d2340a3438c4ccf2f1c9f5c591a900')
+ release=dict(date=DATE,edition='current five-figure paper redistribution',figure_count=5,modules=['F1_StromalAtlas','F2_ModelPerformance','F3_ds_analysis','F5_durg_gwas/GWAS','F5_durg_gwas/Drug','StromalClock_Rebenchmark_2026','CellAge_Exploration'],evidence_records=len(reg),source_reads_reverified=len(log),local_statistical_checks=receipt['checks'],exclusions=EXCLUSIONS,raw_clinical_predictions_exported=False,full_unsubmitted_manuscript_exported=False,source_figure_bytes_preserved=True,current_feature_counts=[724,375],unique_gene_counts=[662,360],model_families=14,previous_release_commit='c09c390479d2340a3438c4ccf2f1c9f5c591a900')
  write(Path('audit/current_release.json'),json.dumps(release,indent=2))
  print(json.dumps(dict(current_export_assets=len(ASSETS),evidence_records=len(reg),masters=len(fig),scope='five figures; aggregate-only evidence'),indent=2))
 

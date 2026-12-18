@@ -2,7 +2,7 @@
 """Acceptance tests of actual final-clock artifacts, not simulated results."""
 from final_clock_common import *
 from scipy.stats import hypergeom
-from tabulastromal.biology import bh
+from stromalclock.biology import bh
 
 def check_metrics(frame,y,p):
     s=score(y,p)

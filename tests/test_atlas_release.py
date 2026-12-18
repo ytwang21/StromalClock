@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class AtlasReleaseTests(unittest.TestCase):
     def test_audit_from_external_working_directory_and_resume(self):
-        with tempfile.TemporaryDirectory(prefix='tabulastromal_atlas_release_') as tmp:
+        with tempfile.TemporaryDirectory(prefix='stromalclock_atlas_release_') as tmp:
             tmp = Path(tmp)
             cfg = json.loads((ROOT / 'workflows/atlas/code/config.json').read_text())
             cfg['inputs'] = {}

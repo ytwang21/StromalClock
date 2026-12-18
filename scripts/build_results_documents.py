@@ -17,7 +17,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / 'docs/results'
-REPOSITORY = 'https://github.com/ytwang21/TabulaStromal/blob/main/'
+REPOSITORY = 'https://github.com/ytwang21/StromalClock/blob/main/'
 INLINE = re.compile(r'\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*|`([^`]+)`')
 
 
@@ -90,11 +90,11 @@ def configured():
             fonts.attrib.pop(qn('w:'+attribute),None)
         for attribute in ['ascii','hAnsi','eastAsia','cs']:
             fonts.set(qn('w:'+attribute),'Times New Roman')
-    doc.core_properties.title='TabulaStromal — evidence-linked Results'
+    doc.core_properties.title='StromalClock — evidence-linked Results'
     doc.core_properties.author=''
     doc.core_properties.last_modified_by=''
     footer=sec.footer.paragraphs[0];footer.clear();footer.alignment=WD_ALIGN_PARAGRAPH.RIGHT
-    footer.add_run('TabulaStromal  |  ')
+    footer.add_run('StromalClock  |  ')
     field=OxmlElement('w:fldSimple');field.set(qn('w:instr'),'PAGE')
     footer._p.append(field)
     return doc
@@ -208,7 +208,7 @@ def main():
         if index:combined.add_page_break()
         expected,tables=append_markdown(combined,text,path)
         all_text+=expected;all_tables+=tables
-    target=DIR/'TabulaStromal_Results_Combined.docx';combined.save(target)
+    target=DIR/'StromalClock_Results_Combined.docx';combined.save(target)
     reports.append(verify(target,all_text,all_tables))
     legend=DIR/'Figure_Legends.md'
     if legend.exists():

@@ -135,7 +135,7 @@ def main():
     stable_sets = {}
     for lin, rel in [('Fibro', 'Fibro_Accelerated_20261102/results/Fibro'), ('Endo', 'Endo')]:
         root = BENCH / rel
-        module = 'TabulaStromal_Rebenchmark_2026'
+        module = 'StromalClock_Rebenchmark_2026'
         meta = read(root / 'features/train/samples.csv')
         s = summary[summary.lineage == lin].iloc[0]
         check(lin + ' development samples', len(meta) == int(s.n_development_samples))
@@ -243,13 +243,13 @@ def main():
     shared = sorted(stable_sets['Fibro'] & stable_sets['Endo'])
     check('shared final stable genes', len(shared) == 9)
     facts['shared_stable_genes'] = shared
-    ev('TabulaStromal_Rebenchmark_2026','Results3','both','shared_stable_genes',';'.join(shared),
+    ev('StromalClock_Rebenchmark_2026','Results3','both','shared_stable_genes',';'.join(shared),
        ';'.join(str(BENCH/p/'stability/stable_Celltype_Gene.csv') for p in ['Fibro_Accelerated_20261102/results/Fibro','Endo']),
        'set intersection of Gene columns','Figure 3 shared-gene supplement')
     sets_source=BENCH/'resources/provided_aging_sets.json'
     sets=json.loads((project/sets_source).read_text())
     record_source(sets_source)
-    ev('TabulaStromal_Rebenchmark_2026','Results3','both','n_provided_unverified_aging_lists',len(sets['sets']),
+    ev('StromalClock_Rebenchmark_2026','Results3','both','n_provided_unverified_aging_lists',len(sets['sets']),
        sets_source,'number of supplied sets; original source remains unverified','Figure 3','Q,R')
 
     cohort = read(CELL / 'tables/cohort_overview.csv')

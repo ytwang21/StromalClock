@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from audit_external_metric_scope import independent_metrics, verified_external_metrics, METRICS
-from tabulastromal.metrics import evaluate
+from stromalclock.metrics import evaluate
 
 
 class ExternalMetricScopeTests(unittest.TestCase):

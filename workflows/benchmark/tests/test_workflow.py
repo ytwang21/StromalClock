@@ -11,13 +11,13 @@ import anndata as ad
 import numpy as np
 import pandas as pd
 import scipy.sparse as sp
-from tabulastromal.metrics import evaluate
-from tabulastromal.models import Preprocessor,NAMES,fit_model,predict_model,save_bundle,load_bundle
+from stromalclock.metrics import evaluate
+from stromalclock.models import Preprocessor,NAMES,fit_model,predict_model,save_bundle,load_bundle
 # Native-H2O JungClock requires separately installed author ontology and backend.
 NAMES=[name for name in NAMES if name!='JungClock']
-from tabulastromal.training import grouped_splits
-from tabulastromal.external import adaptation_split
-from tabulastromal.storage import Cache,write_text
+from stromalclock.training import grouped_splits
+from stromalclock.external import adaptation_split
+from stromalclock.storage import Cache,write_text
 
 
 def toy_config(base):
@@ -109,9 +109,9 @@ class Invariants(unittest.TestCase):
                 self.assertFalse(cache.valid(marker))
 
     def test_end_to_end_and_resume(self):
-        with tempfile.TemporaryDirectory(prefix='tabulastromal_smoke_') as td:
+        with tempfile.TemporaryDirectory(prefix='stromalclock_smoke_') as td:
             base=Path(td);cfg=toy_config(base);config=base/'toy.yaml';config.write_text(yaml.safe_dump(cfg))
-            command=[sys.executable,str(ROOT/'run_tabulastromal.py'),'--config',str(config),'--lineage','Fibro','--stage','all']
+            command=[sys.executable,str(ROOT/'run_stromalclock.py'),'--config',str(config),'--lineage','Fibro','--stage','all']
             run=subprocess.run(command,text=True,capture_output=True)
             log=ROOT/'tests/last_smoke.log';log.write_text(run.stdout+'\n'+run.stderr)
             self.assertEqual(run.returncode,0,'See '+str(log)+'\n'+run.stdout[-3000:]+'\n'+run.stderr[-2000:])
@@ -124,7 +124,7 @@ class Invariants(unittest.TestCase):
             skips=pd.read_csv(out/'external/skipped_gse.csv');self.assertIn('GSE_small',set(skips.GSE))
             final=out/'models/final_model/model.json';before=final.stat().st_mtime_ns
             again=subprocess.run(command+['--resume'],text=True,capture_output=True);self.assertEqual(again.returncode,0,again.stderr);self.assertEqual(before,final.stat().st_mtime_ns)
-            self.assertTrue((out/'figures/Fig3_TabulaStromal_Fibro.pdf').stat().st_size>1000)
+            self.assertTrue((out/'figures/Fig3_StromalClock_Fibro.pdf').stat().st_size>1000)
             # Retain compact evidence without claiming toy values are real study results.
             evidence=dict(label='SYNTHETIC_SMOKE_ONLY',status='passed',benchmark_tasks=26,models=NAMES,cv_metric_rows=len(cv),paired_adaptation_rows=len(paired),stage_status=json.loads((out/'reports/run_status.json').read_text())['stages'],resume_preserved_model_mtime=True)
             (ROOT/'tests/smoke_evidence.json').write_text(json.dumps(evidence,indent=2))

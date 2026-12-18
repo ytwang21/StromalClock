@@ -10,7 +10,7 @@ from PIL import Image
 
 Image.MAX_IMAGE_PIXELS = None
 BASE = Path(__file__).resolve().parents[1]
-PPT = BASE / 'TabulaStromal_Figure.pptx'
+PPT = BASE / 'StromalClock_Figure.pptx'
 IMAGE = BASE / 'Main_Fig/Fig5/Fig5.png'
 
 def main():
@@ -42,7 +42,7 @@ def main():
     w, h = iw * scale, ih * scale
     pic.left, pic.top = Inches(bx + (bw-w)/2), Inches(by + (bh-h)/2)
     pic.width, pic.height = Inches(w), Inches(h)
-    temp = PPT.with_name('.TabulaStromal_Figure.updated.pptx')
+    temp = PPT.with_name('.StromalClock_Figure.updated.pptx')
     prs.save(temp)
     with zipfile.ZipFile(temp) as z:
         assert z.testzip() is None

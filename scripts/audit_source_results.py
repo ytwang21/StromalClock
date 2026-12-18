@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE_ROOTS = {
     'F1_StromalAtlas': 'F1_StromalAtlas',
     'F2_ModelPerformance': 'F2_ModelPerformance',
-    'TabulaStromal_Rebenchmark_2026': 'AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026',
+    'StromalClock_Rebenchmark_2026': 'AgePrediction/GeneModel/StromalClock_Rebenchmark_2026',
     'CellAge_Exploration': 'AgePrediction/CellAge_Exploration',
 }
 NONRESULT_PARTS = {'vendor', 'runtime', 'tmp', 'backups', 'source_snapshots', 'source_code',

@@ -103,7 +103,7 @@ def main():
     benchmark=OLD/'benchmark/benchmark_external_validation_compact.pdf'
     benchmark_hashes={str(p):sha(p) for p in [benchmark,benchmark.with_suffix('.png')]}
     with fitz.open(benchmark) as d:
-        assert 'TabulaStromal' not in d[0].get_text()
+        assert 'StromalClock' not in d[0].get_text()
         assert len(d[0].get_images())==0
     jobs=[(MAIN/'panels/Fig2A_workflow.pdf',(0,0),(rect.width/1008,rect.height/750)),
           (MAIN/'Fig2_StromalClock_ModelPerformance.pdf',(rect.x0,rect.y0),(rect.width/1008,rect.height/750)),

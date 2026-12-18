@@ -6,7 +6,7 @@ Current edition: 2026-12-17. [All five figures](../../README.md) · [English Res
 
 [Original vector PDF](Fig3.pdf) · [Original PNG](Fig3.png) · [Source caption](figure_caption.md) · [Panel/source manifest](../../../audit/figure_manifest.csv)
 
-The source PNG/PDF bytes are copied unchanged. Independent panels and available source tables are retained in this directory. See the source caption for panel lettering and inference units. Figure 2 was updated on 17 December to distinguish StromalClock (the clock workflow) from TabulaStromal (the associated webserver/database extension); its scientific values are unchanged.
+The source PNG/PDF bytes are copied unchanged. Independent panels and available source tables are retained in this directory. See the source caption for panel lettering and inference units. Figure 2 was updated on 17 December to distinguish StromalClock (the clock workflow) from StromalClock (the associated webserver/database extension); its scientific values are unchanged.
 
 Fig3. Stable features and biological context.
 

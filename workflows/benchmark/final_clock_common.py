@@ -14,13 +14,13 @@ import scipy.sparse as sp
 import yaml
 from sklearn.exceptions import ConvergenceWarning
 from sklearn.preprocessing import StandardScaler
-from tabulastromal.storage import file_hash,digest,write_json,write_csv,write_text,dump
+from stromalclock.storage import file_hash,digest,write_json,write_csv,write_text,dump
 from audit_external_metric_scope import independent_metrics
 
 ROOT=Path(__file__).resolve().parent
 # Use installed dependencies; checkpoint locations are explicit and overridable.
-RESULT_ROOT=Path(os.environ.get('TABULASTROMAL_BENCHMARK_ROOT',str(ROOT.parents[1]/'outputs/benchmark'))).resolve()
-ROOTS={lin:Path(os.environ.get('TABULASTROMAL_'+lin.upper()+'_ROOT',str(RESULT_ROOT/lin))).resolve()
+RESULT_ROOT=Path(os.environ.get('STROMALCLOCK_BENCHMARK_ROOT',str(ROOT.parents[1]/'outputs/benchmark'))).resolve()
+ROOTS={lin:Path(os.environ.get('STROMALCLOCK_'+lin.upper()+'_ROOT',str(RESULT_ROOT/lin))).resolve()
        for lin in ['Fibro','Endo']}
 METRICS=['R2','MAE','MAD','Age_MAD','MedAE','RMSE','PCC']
 STAGES=['audit','bootstrap','final_model','external','enrichment','figures']
@@ -97,7 +97,7 @@ def load_final_clock(model_path):
     p=Path(model_path)
     if p.is_dir():p=p/'models/final_clock.joblib' if (p/'models').is_dir() else p/'final_clock.joblib'
     b=joblib.load(p)
-    if b.get('format')!='TabulaStromal-FinalEN-v1':raise ValueError('Not a final ElasticNet clock bundle')
+    if b.get('format')!='StromalClock-FinalEN-v1':raise ValueError('Not a final ElasticNet clock bundle')
     if list(b['feature_schema']['selected_features'])!=list(b['selected_features']):raise ValueError('Feature-schema mismatch')
     return b
 
@@ -115,7 +115,7 @@ def selected_h5ad(path,b,expression='X'):
     source cache. Absent subtype/genes are zeros under the recorded old policy.
     """
     import anndata as ad
-    from tabulastromal.data import canonical_sample,matrix_source
+    from stromalclock.data import canonical_sample,matrix_source
     a=ad.read_h5ad(path,backed='r')
     try:
         f=b['fields'];obs=a.obs
@@ -182,7 +182,7 @@ def make_bundle(ctx,model,scaler,indices,schema,model_id):
     selected=[r['feature'] for r in mapping]
     fs=dict(selected_features=selected,selected_mapping=mapping,celltypes=schema['celltypes'],genes=schema['genes'],
         missing_policy='zero for unobserved subtype/gene BEFORE frozen source scaler; no proportions',age_unit='years')
-    return dict(format='TabulaStromal-FinalEN-v1',model=model,preprocessor=scaler,selected_features=selected,
+    return dict(format='StromalClock-FinalEN-v1',model=model,preprocessor=scaler,selected_features=selected,
         feature_schema=fs,model_id=model_id,lineage=ctx.lineage,K=ctx.K,source_signature=ctx.source_signature,
         training_scope='full_development',fields=ctx.cfg['fields'],min_cells_per_sample=ctx.cfg['features']['min_cells_per_sample'],
         chunk_cells=ctx.cfg['features']['chunk_cells'],created_at=now())

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-25",
   "scope": "Workflow source rechecked as part of the full five-root evidence refresh",
-  "source_file": "F2_ModelPerformance/overview/TabulaStromal_Workflow_V6.png",
+  "source_file": "F2_ModelPerformance/overview/StromalClock_Workflow_V6.png",
   "source_bytes": 17656382,
   "source_sha256": "487581078ae97fc10b151149c6cf455deae0d382d5568193aa91983da86afe11",
   "source_mtime_ns": 1795077744272742600,
@@ -10,8 +10,8 @@
     4096
   ],
   "repository_files": [
-    "docs/assets/TabulaStromal_Workflow_V6.png",
-    "F2_ModelPerformance/figures/TabulaStromal_Workflow_V6.png"
+    "docs/assets/StromalClock_Workflow_V6.png",
+    "F2_ModelPerformance/figures/StromalClock_Workflow_V6.png"
   ],
   "transformation": "original PNG bytes unchanged",
   "previous_published_bytes": 1895697,

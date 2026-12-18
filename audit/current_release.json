@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "edition": "current five-figure paper redistribution",
+  "date": "2026-12-18",
+  "edition": "project naming migration; scientific results retained from the 17 December release",
   "figure_count": 5,
   "modules": [
     "F1_StromalAtlas",
@@ -8,7 +8,7 @@
     "F3_ds_analysis",
     "F5_durg_gwas/GWAS",
     "F5_durg_gwas/Drug",
-    "TabulaStromal_Rebenchmark_2026",
+    "StromalClock_Rebenchmark_2026",
     "CellAge_Exploration"
   ],
   "evidence_records": 278,
@@ -30,5 +30,11 @@
     360
   ],
   "model_families": 14,
-  "previous_release_commit": "c09c390479d2340a3438c4ccf2f1c9f5c591a900"
+  "previous_release_commit": "d623164f528e9eba85ea630247c483ffae3ee641",
+  "project": "StromalClock",
+  "scientific_results_edition": "2026-12-17",
+  "scientific_audit_date": "2026-12-16",
+  "branding_only": true,
+  "quantitative_results_recomputed": false,
+  "master_figures_preserved_from_commit": "d623164f528e9eba85ea630247c483ffae3ee641"
 }

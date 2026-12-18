@@ -56,7 +56,7 @@ lineages:
         scope: partial age atlas; exact coverage audited
         source_script: external_inputs/run_ScenCID.py
     genemodel:
-      predictions: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Fibro/benchmark/cv_predictions.csv
+      predictions: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Fibro/benchmark/cv_predictions.csv
       model_column: model
       model_value: ElasticNet
       split_column: split
@@ -70,16 +70,16 @@ lineages:
       fold_column: fold
       donor_disjoint_verified: false
       donor_disjoint_evidence: null
-      stable_features: ./AgePrediction/GeneModel/code/TabulaStromal_Fibro_Downstream/results/Part2_StableFeatures/stable_Celltype_Gene_features.csv
-      feature_universe: ./AgePrediction/GeneModel/code/TabulaStromal_Fibro_Downstream/results/Part2_StableFeatures/bootstrap_selection_frequency.csv
-      gene_set_config: ./AgePrediction/GeneModel/code/TabulaStromal_Fibro_Downstream/config.yaml
+      stable_features: ./AgePrediction/GeneModel/code/StromalClock_Fibro_Downstream/results/Part2_StableFeatures/stable_Celltype_Gene_features.csv
+      feature_universe: ./AgePrediction/GeneModel/code/StromalClock_Fibro_Downstream/results/Part2_StableFeatures/bootstrap_selection_frequency.csv
+      gene_set_config: ./AgePrediction/GeneModel/code/StromalClock_Fibro_Downstream/config.yaml
       score_gene_lists:
         hUSI: external_inputs/SenOCLR_features.csv
-      historical_predictions: ./AgePrediction/GeneModel/code/TabulaStromal_Fibro_Downstream/results/Part2_StableFeatures/Recovery/archived_OOF_predictions.csv
+      historical_predictions: ./AgePrediction/GeneModel/code/StromalClock_Fibro_Downstream/results/Part2_StableFeatures/Recovery/archived_OOF_predictions.csv
       feature_count_column: K
       feature_count: 8000
       preprocessing_train_only_verified: true
-      preprocessing_evidence: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/tabulastromal/training.py
+      preprocessing_evidence: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/stromalclock/training.py
   endo:
     atlas: ./data/scalex/endo/human/Endo_human_EndoDEG_count_notAge_0.2_10X_tissueB_bbknn_onlyEndo.h5ad
     age_atlas: ./data/scalex/endo/human/Endo_human_EndoDEG_count_notAge_0.2_10X_tissueB_bbknn_onlyEndo_age.h5ad
@@ -113,7 +113,7 @@ lineages:
         scope: partial age atlas; exact coverage audited
         source_script: external_inputs/run_ScenCID.py
     genemodel:
-      predictions: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Endo/benchmark/cv_predictions.csv
+      predictions: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Endo/benchmark/cv_predictions.csv
       model_column: model
       model_value: ElasticNet
       split_column: split
@@ -127,16 +127,16 @@ lineages:
       fold_column: fold
       donor_disjoint_verified: false
       donor_disjoint_evidence: null
-      stable_features: ./AgePrediction/GeneModel/code/TabulaStromal_Endo_Downstream/results/Part2_StableFeatures/stable_Celltype_Gene_features.csv
-      feature_universe: ./AgePrediction/GeneModel/code/TabulaStromal_Endo_Downstream/results/Part2_StableFeatures/bootstrap_selection_frequency.csv
-      gene_set_config: ./AgePrediction/GeneModel/code/TabulaStromal_Endo_Downstream/config.yaml
+      stable_features: ./AgePrediction/GeneModel/code/StromalClock_Endo_Downstream/results/Part2_StableFeatures/stable_Celltype_Gene_features.csv
+      feature_universe: ./AgePrediction/GeneModel/code/StromalClock_Endo_Downstream/results/Part2_StableFeatures/bootstrap_selection_frequency.csv
+      gene_set_config: ./AgePrediction/GeneModel/code/StromalClock_Endo_Downstream/config.yaml
       score_gene_lists:
         hUSI: external_inputs/SenOCLR_features.csv
-      historical_predictions: ./AgePrediction/GeneModel/code/TabulaStromal_Endo_Downstream/results/Part2_StableFeatures/NewBaseline/new_EN_OOF_predictions.csv
+      historical_predictions: ./AgePrediction/GeneModel/code/StromalClock_Endo_Downstream/results/Part2_StableFeatures/NewBaseline/new_EN_OOF_predictions.csv
       feature_count_column: K
       feature_count: 8000
       preprocessing_train_only_verified: true
-      preprocessing_evidence: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/tabulastromal/training.py
+      preprocessing_evidence: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/stromalclock/training.py
 donor_column: sample
 donor_identity_evidence: Historical workflow uses sample as the aggregation unit;
   independent donor identity is not verified by this repository.

@@ -1,4 +1,4 @@
-output_root: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Fibro_Accelerated_20261102/results
+output_root: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Fibro_Accelerated_20261102/results
 seed: 42
 lineages:
   Fibro:
@@ -101,17 +101,17 @@ stability:
   min_fold_improvements: 4
   r2_tolerance: 0.02
 enrichment:
-  provided_sets: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/resources/provided_aging_sets.json
-  gmt_dir: ./AgePrediction/GeneModel/code/TabulaStromal_Fibro_Downstream/gene_sets
-  provenance_csv: ./AgePrediction/GeneModel/code/TabulaStromal_Endo_Downstream/results/Part4_FunctionalAnalysis/gene_set_provenance.csv
-  hgnc_tsv: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/resources/hgnc_complete_set.tsv
+  provided_sets: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/resources/provided_aging_sets.json
+  gmt_dir: ./AgePrediction/GeneModel/code/StromalClock_Fibro_Downstream/gene_sets
+  provenance_csv: ./AgePrediction/GeneModel/code/StromalClock_Endo_Downstream/results/Part4_FunctionalAnalysis/gene_set_provenance.csv
+  hgnc_tsv: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/resources/hgnc_complete_set.tsv
   stromal_sasp_evidence_csv: null
   min_set_size: 5
   max_set_size: 3000
 figures:
   dpi: 350
 accelerated:
-  source_root: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026
+  source_root: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026
   workers: 24
   bootstrap_workers: 40
   worker_threads: 2
@@ -126,7 +126,7 @@ accelerated:
   celer_max_iter: 100
   celer_max_epochs: 100000
   heartbeat_seconds: 30
-  scratch_dir: ./AgePrediction/GeneModel/TabulaStromal_Rebenchmark_2026/Fibro_Accelerated_20261102/runtime
+  scratch_dir: ./AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Fibro_Accelerated_20261102/runtime
   copy_existing_models: true
   reuse_features: true
   use_gpu_xgboost: false

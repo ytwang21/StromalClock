@@ -1,6 +1,6 @@
 """Fixed, group-disjoint 30% adaptation integrated with existing external tasks.
 
-Import the correct lineage's tabulastromal package before importing this module.
+Import the correct lineage's stromalclock package before importing this module.
 No development estimator, training scaler or feature selection is refitted here.
 """
 from pathlib import Path
@@ -11,9 +11,9 @@ import pandas as pd
 import scipy.sparse as sp
 from sklearn.linear_model import ElasticNet,Lasso,Ridge
 from sklearn.model_selection import train_test_split
-from tabulastromal import models,training,pipeline
-from tabulastromal.storage import Cache,digest,file_hash,write_json,write_csv,write_text,dump
-from tabulastromal.metrics import evaluate,METRICS
+from stromalclock import models,training,pipeline
+from stromalclock.storage import Cache,digest,file_hash,write_json,write_csv,write_text,dump
+from stromalclock.metrics import evaluate,METRICS
 
 ROOT=Path(__file__).resolve().parent
 LOG=logging.getLogger(__name__)
@@ -89,7 +89,7 @@ def context(cfg):
 def arrays(path,cells=False):
     p=Path(path)
     if cells:
-        from tabulastromal.data import load_dataset
+        from stromalclock.data import load_dataset
         return load_dataset(p)
     return dict(path=p,X=sp.load_npz(p/'pseudobulk.npz'),
         meta=pd.read_csv(p/'samples.csv',keep_default_na=False),

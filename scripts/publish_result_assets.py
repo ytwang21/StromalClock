@@ -20,7 +20,7 @@ import shutil
 from audit_source_results import SOURCE_ROOTS, write_csv
 
 ROOT = Path(__file__).resolve().parents[1]
-BENCH = Path(SOURCE_ROOTS['TabulaStromal_Rebenchmark_2026'])
+BENCH = Path(SOURCE_ROOTS['StromalClock_Rebenchmark_2026'])
 CELL = Path(SOURCE_ROOTS['CellAge_Exploration']) / 'runs/20261030_220917_407544'
 ATLAS = Path('F1_StromalAtlas/results/runs/meta_full_20261031_232542_2002510')
 
@@ -124,7 +124,7 @@ def main():
 
     # Exact Figure 2 sources; the original overview remains schematic.
     module = 'F2_ModelPerformance'
-    for source in ['overview/TabulaStromal_Workflow_V6.png', 'Fig2_StromalClock_ModelPerformance.png',
+    for source in ['overview/StromalClock_Workflow_V6.png', 'Fig2_StromalClock_ModelPerformance.png',
                    'Fig2_StromalClock_ModelPerformance.pdf']:
         export(Path(module) / source, Path(module) / 'figures' / Path(source).name, module,
                'Figure 2', 'A-F' if 'Fig2_' in source else 'A',
@@ -138,7 +138,7 @@ def main():
         export(Path(module) / 'data' / name, Path(module) / 'tables' / name, module)
 
     # Final EN figures are distinct from historical FT30/benchmark branches.
-    module = 'TabulaStromal_Rebenchmark_2026'
+    module = 'StromalClock_Rebenchmark_2026'
     for lin, rel in [('Fibro', 'Fibro_Accelerated_20261102/results/Fibro'), ('Endo', 'Endo')]:
         root = BENCH / rel
         figures = project / root / 'figures'
@@ -149,7 +149,7 @@ def main():
                        module, 'Figure 3 supporting figure', p.stem,
                        'Final EN; scope specified by filename; full-development stability exploratory',
                        str(root / ('enrichment' if any(x in p.name for x in ['enrichment', 'pathway', 'aging_sets', 'associations']) else 'stability')))
-        for name in [f'Fig3_TabulaStromal_{lin}_FINAL.png', f'Fig3_TabulaStromal_{lin}_FINAL.pdf']:
+        for name in [f'Fig3_StromalClock_{lin}_FINAL.png', f'Fig3_StromalClock_{lin}_FINAL.pdf']:
             export(root / 'figures' / name, Path(module) / 'figures' / lin / name,
                    module, 'Figure 3 lineage composite', 'source-labelled panels', 'Final EN protocols', str(root))
         for category, names in {

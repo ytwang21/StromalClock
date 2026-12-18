@@ -1,10 +1,10 @@
-# TabulaStromal
+# StromalClock
 
 **Human stromal transcriptomic atlas, StromalClock age prediction, and genetic and pharmacogenomic context.**
 
 This repository's current scientific entry point is the **five-figure paper edition updated 17 December 2026**. It replaces the November homepage narrative. Original PNG/PDF figures, independent panels, aggregate source tables, three English Results sections and evidence records are linked below.
 
-**StromalClock** identifies the chronological-age modeling workflow; **TabulaStromal** identifies the associated project and webserver/database extension. The current Figure 2A uses this naming distinction. No new model training or statistical test is performed by publishing this edition.
+**StromalClock** is the unified name of this project, its chronological-age modeling workflow, and its associated webserver/database resources. Project names, paths, figures and documents were unified on 18 December 2026. This naming update does not retrain models or change the scientific results.
 
 ## Model Overview
 
@@ -60,11 +60,13 @@ In Figure 4, **FADS2 occurs in 1,622 of 1,629 significant iFibro reported-trait 
 | Overview and age-clock performance | [Results Part 2](docs/results/Results_Part2_ClockPerformance_CellAge.md) | [DOCX](docs/results/Results_Part2_ClockPerformance_CellAge.docx) | [PDF](docs/results/Results_Part2_ClockPerformance_CellAge.pdf) |
 | Stable features, genetic traits and drug response | [Results Part 3](docs/results/Results_Part3_StableFeatures_Mechanisms.md) | [DOCX](docs/results/Results_Part3_StableFeatures_Mechanisms.docx) | [PDF](docs/results/Results_Part3_StableFeatures_Mechanisms.pdf) |
 
-[Combined Results Word](docs/results/TabulaStromal_Results_Combined.docx) · [Combined PDF](docs/results/TabulaStromal_Results_Combined.pdf) · [Five figure legends](docs/results/Figure_Legends.md) · [References](docs/results/References.md)
+[Combined Results Word](docs/results/StromalClock_Results_Combined.docx) · [Combined PDF](docs/results/StromalClock_Results_Combined.pdf) · [Five figure legends](docs/results/Figure_Legends.md) · [References](docs/results/References.md)
 
 The Part 2 filename retains CellAge for compatibility; its current content follows Figure 2. This update publishes the Results and supporting figure evidence, not the full unsubmitted manuscript. Literature numbering follows the manuscript's reference list.
 
 ## Audit, Scope and Reproduction
+
+The 18 December update unifies the project name and paths. The scientific figures and numerical results in this public edition retain their 17 December versions. Scientific audit receipts below are dated records; separately revised local upstream analyses are not substituted into this release.
 
 The 16 December local manuscript audit records **397 passing numerical/statistical checks** and **278 evidence records**. Its 89 source inputs were rechecked for this export: only the Figure 2 README/caption naming text changed; the registered scientific tables were unchanged. [Local audit receipt](audit/local_scientific_audit.json) · [Source recheck](audit/source_recheck.csv). These receipts are distinguished from the [public release checks](audit/results_release_validation.json), which can be rerun from exported aggregate tables.
 

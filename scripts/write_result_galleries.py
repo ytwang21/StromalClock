@@ -20,25 +20,25 @@ def main():
     result_files = {
         'F1_StromalAtlas': 'Results_Part1_StromalAtlas',
         'F2_ModelPerformance': 'Results_Part2_ClockPerformance_CellAge',
-        'TabulaStromal_Rebenchmark_2026': 'Results_Part3_StableFeatures_Mechanisms',
+        'StromalClock_Rebenchmark_2026': 'Results_Part3_StableFeatures_Mechanisms',
         'CellAge_Exploration': 'Results_Part2_ClockPerformance_CellAge',
     }
     workflows = {'F1_StromalAtlas':'atlas','F2_ModelPerformance':'model_performance',
-                 'TabulaStromal_Rebenchmark_2026':'benchmark','CellAge_Exploration':'cellage'}
+                 'StromalClock_Rebenchmark_2026':'benchmark','CellAge_Exploration':'cellage'}
 
     def pair(a, b, alt_a, alt_b):
         return f'<p>\n  <a href="{a}"><img src="{a}" width="49%" alt="{alt_a}" /></a>\n  <a href="{b}"><img src="{b}" width="49%" alt="{alt_b}" /></a>\n</p>\n'
 
     heroes = {
         'F1_StromalAtlas':'F1_StromalAtlas/figures/ExtendFig1_subtype_umap_composition_preview.png',
-        'F2_ModelPerformance':'F2_ModelPerformance/figures/TabulaStromal_Workflow_V6.png',
-        'TabulaStromal_Rebenchmark_2026':'TabulaStromal_Rebenchmark_2026/figures/combined/Stromal_individual_aging_clock_Fibroblast_Endothelial_FINAL_v2.png',
+        'F2_ModelPerformance':'F2_ModelPerformance/figures/StromalClock_Workflow_V6.png',
+        'StromalClock_Rebenchmark_2026':'StromalClock_Rebenchmark_2026/figures/combined/Stromal_individual_aging_clock_Fibroblast_Endothelial_FINAL_v2.png',
         'CellAge_Exploration':'CellAge_Exploration/figures/Fig_CellAge_Stromal_Integration.png',
     }
     for module in source_map:
         own = [r for r in assets if r['module'] == module]
         title = {'F1_StromalAtlas':'Stromal Atlas','F2_ModelPerformance':'Clock Overview and Source-Fold Performance',
-                 'TabulaStromal_Rebenchmark_2026':'Rebenchmark, Final ElasticNet and Stable Features',
+                 'StromalClock_Rebenchmark_2026':'Rebenchmark, Final ElasticNet and Stable Features',
                  'CellAge_Exploration':'CellAge: Senescence-Associated Scores and Clock Integration'}[module]
         text = [f'# {title}', '',
                 f'Source project directory: `{source_map[module]}`. This page presents the selected verified result versions, original figure files, and aggregate evidence.', '',
@@ -67,7 +67,7 @@ def main():
                      '## Supplementary filtering figures', '',
                      '[Supplementary Figure 1 — TISCH](figures/Extended_Figure1_TISCH.pdf) · [Supplementary Figure 2 — HUSCH](figures/Extended_Figure1_HUSCH.pdf)', '']
         elif module == 'F2_ModelPerformance':
-            text += ['## Model Overview', '', '![Supplied model overview](figures/TabulaStromal_Workflow_V6.png)', '',
+            text += ['## Model Overview', '', '![Supplied model overview](figures/StromalClock_Workflow_V6.png)', '',
                      'The supplied overview is schematic. Its illustrative values, healthy-only label and GWAS/TF sketches are not substituted for audited study evidence.', '',
                      '## Model Performance: panels B–D', '', '<p>',
                      '  <img src="figures/panels/Fig2B_R2_heatmap.png" width="32%" alt="Figure 2B R2" />',
@@ -77,8 +77,8 @@ def main():
                      '## ElasticNet example: panels E–F', '',
                      pair('figures/panels/Fig2E_Fibro_squareplot.png','figures/panels/Fig2F_Endo_squareplot.png','Source-fold-4 fibroblast EN','Source-fold-4 endothelial EN'),
                      'Both displayed EN examples use K=20,000. They differ from the later full-development final clocks. The historical biological-age axis wording refers to the recorded chronological-age target.', '',
-                     '[Full Figure 2 PNG](figures/Fig2_StromalClock_ModelPerformance.png) · [Full Figure 2 PDF](figures/Fig2_StromalClock_ModelPerformance.pdf) · [Final-clock gallery](../TabulaStromal_Rebenchmark_2026/)', '']
-        elif module == 'TabulaStromal_Rebenchmark_2026':
+                     '[Full Figure 2 PNG](figures/Fig2_StromalClock_ModelPerformance.png) · [Full Figure 2 PDF](figures/Fig2_StromalClock_ModelPerformance.pdf) · [Final-clock gallery](../StromalClock_Rebenchmark_2026/)', '']
+        elif module == 'StromalClock_Rebenchmark_2026':
             text += ['## Figure 3: final EN protocols and interpretation', '',
                      '![Final EN clocks and stable features](figures/combined/Stromal_individual_aging_clock_Fibroblast_Endothelial_FINAL_v2.png)', '',
                      '[Original PDF](figures/combined/Stromal_individual_aging_clock_Fibroblast_Endothelial_FINAL_v2.pdf). Fibroblast/endothelial final EN uses K=20,000/10,000. Stable features remain explanatory because reduced EN models predict less well.', '',

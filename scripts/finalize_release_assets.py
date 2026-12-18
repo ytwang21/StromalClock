@@ -21,7 +21,7 @@ def main():
         reader = csv.DictReader(handle)
         fields = reader.fieldnames
         records = {r['repository_file']: r for r in reader}
-    changed = subprocess.check_output(['git', 'diff', '--name-only', '-z'], cwd=ROOT).split(b'\0')
+    changed = subprocess.check_output(['git', 'diff', 'HEAD', '--name-only', '-z'], cwd=ROOT).split(b'\0')
     new = subprocess.check_output(['git', 'ls-files', '--others', '--exclude-standard', '-z'], cwd=ROOT).split(b'\0')
     for name in sorted({n.decode() for n in changed + new if n}):
         path = ROOT / name
@@ -33,7 +33,7 @@ def main():
                      kind='document' if path.suffix in {'.docx', '.pdf', '.md'} else 'public_support',
                      transformation='generated public documentation, code or aggregate evidence; reviewed release')
         r.update(bytes=path.stat().st_size, sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                 edition='2026-12-17')
+                 edition='2026-12-18')
         records[name] = r
     with receipt.open('w') as handle:
         writer = csv.DictWriter(handle, fieldnames=fields, lineterminator='\n')

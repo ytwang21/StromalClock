@@ -1,0 +1,219 @@
+{
+  "protocol": {
+    "version": "Nov21-Nov22-balanced-bootstrap-ALL100-current-annotation-v1",
+    "seed": 42,
+    "variance_threshold": 1e-05,
+    "pool_per_celltype": 200,
+    "min_present_groups": 5,
+    "pilot_bootstraps": 128,
+    "final_bootstraps": 1500,
+    "bootstrap_unit": "GSE|GSM group; balanced bootstrap seed=i; global seed=42+i",
+    "selector_l1": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "selector_alpha_fraction": [
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "thresholds": [
+      0.5,
+      0.6
+    ],
+    "constrained_counts": [
+      200,
+      300,
+      400,
+      500
+    ],
+    "minimum_celltypes": 21,
+    "performance_counts": [
+      50,
+      75,
+      100,
+      125,
+      150,
+      175,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      600,
+      750,
+      1000,
+      1250,
+      1500
+    ],
+    "compact_Fibro_range": [
+      500,
+      1000
+    ],
+    "compact_target_step": 25,
+    "source_l1": [
+      0.01,
+      0.1,
+      0.5,
+      0.9
+    ],
+    "source_alpha_fraction": [
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1
+    ],
+    "source_candidates_per_mask": 2,
+    "adaptation_alpha_multiplier": [
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0,
+      300.0
+    ],
+    "source_blend": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "calibration_ridge": [
+      0.0,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "calibration_gene_blend": [
+      0.0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "objective": "(1-R2) + MAE/SD(age) + median(abs(true_age-predicted_age))/SD(age)",
+    "selection": "ALL100 exploratory; Fibro final compact500-1000, Endo unrestricted; numerical ties favor Celltype coverage",
+    "support": "exact nonzero EN coefficient; global core>=900/1500, balanced eligible>=750/1500",
+    "source_samples": "all valid-age h5ad samples; includes1-4-cell samples",
+    "external": "fixed existing30%; actual EN fit; full historical blend/calibration grid plus native EN-only branch; ALL100 evaluation, no QC exclusions",
+    "MAD": "median(abs(true_age-predicted_age))",
+    "independent_external_validation": false
+  },
+  "selection_override": {
+    "version": "Fibro-R2-MAE-coverage-v1",
+    "minimum_selected_celltypes": 26,
+    "R2_gap": 0.005,
+    "MAE_tolerance_years": 0.05,
+    "target_R2": 0.4,
+    "target_MAE": 10.0,
+    "rule": "Selected Celltypes>=26; if R2>0.4 and MAE<=10 feasible restrict to that target; otherwise prefer MAE<=10 when available; within0.005 of maximum R2 minimize MAE, then within0.05years prefer nonzero/selected Celltype coverage. Targets are not guaranteed.",
+    "fit_data": "fixed external30 only",
+    "selection_data": "ALL100 exploratory",
+    "mask_counts": [
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000,
+      1250,
+      1500
+    ],
+    "mask_min_celltypes": [
+      26,
+      28,
+      31
+    ],
+    "additional_training_only_ranks": [
+      "mean absolute bootstrap coefficient",
+      "frequency times mean absolute coefficient",
+      "Celltype round-robin frequency",
+      "Celltype round-robin effect"
+    ],
+    "additional_counts": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      800,
+      1000
+    ],
+    "additional_min_celltypes": [
+      26,
+      31
+    ]
+  },
+  "source_signature": "acdcadd095fb7f9bb6ebf123f8394a71aef08f2cc930a4b99cb8a1ed811cf3a3",
+  "signature": "6d180e9139a6fe94f5e3898dc5721bc0f34ffcbaffc9c1b0d94631ddbb7b226a",
+  "selected": {
+    "lineage": "Fibro",
+    "criterion": "performance_first",
+    "prediction_index": 468626,
+    "source_model_key": "6be4f46a07b82c7a_1",
+    "source_model_path": "<PROJECT_PARENT>/AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Fibro_Accelerated_20261102/results/Fibro/stable_clock_optimization/training_only_bootstrap/frozen_source.joblib#6be4f46a07b82c7a_1",
+    "family": "compact_global_core_balanced_threshold",
+    "n_features": 724,
+    "n_celltypes": 28,
+    "n_nonzero_celltypes": 28,
+    "alpha_multiplier": 6.283487915845369,
+    "source_blend": 1.0,
+    "calibration_ridge": 100.0,
+    "gene_weight": 0.9750000000000001,
+    "native_fit30": false,
+    "method": "historical_source_EN_and_age_calibration_blend",
+    "primary_eligible": true,
+    "R2": 0.24878656064458982,
+    "MAE": 9.923924976711351,
+    "MAD": 6.245969546024874,
+    "RMSE": 14.517514695738633,
+    "loss": 1.7165896380925236,
+    "benchmark_phase": "fine_R2_MAE_coverage",
+    "source_fine_grid_evaluated": 72000.0,
+    "retention_rule": "R2>=source maximum-0.025; MAE<=10 R2>=feasible maximum-0.025; all native fits; best100 MAE/MAD/loss",
+    "selection_policy": "Fibro_R2_MAE_coverage",
+    "source_bundle": "<PROJECT_PARENT>/AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Fibro_Accelerated_20261102/results/Fibro/stable_clock_optimization/performance_first_source_bundle.joblib",
+    "adapted_bundle": "<PROJECT_PARENT>/AgePrediction/GeneModel/StromalClock_Rebenchmark_2026/Fibro_Accelerated_20261102/results/Fibro/stable_clock_optimization/performance_first_FT30_bundle.joblib",
+    "n_genes": 662,
+    "selection_data": "ALL100 exploratory outcomes",
+    "independent_external_validation": false,
+    "ALL100_n": 93,
+    "ALL100_R2": 0.2487865606445897,
+    "ALL100_MAE": 9.923924976711355,
+    "ALL100_MAD": 6.245969546024874,
+    "ALL100_MedAE": 6.245969546024874,
+    "ALL100_Age_MAD": 13.214013180714533,
+    "ALL100_RMSE": 14.517514695738635,
+    "ALL100_PCC": 0.4999329896811044,
+    "REUSED70_n": 65,
+    "REUSED70_R2": 0.036931061631033324,
+    "REUSED70_MAE": 13.264842836064718,
+    "REUSED70_MAD": 10.305696783744636,
+    "REUSED70_MedAE": 10.305696783744636,
+    "REUSED70_Age_MAD": 13.891124260355028,
+    "REUSED70_RMSE": 17.262404972357487,
+    "REUSED70_PCC": 0.229714159497143
+  }
+}
