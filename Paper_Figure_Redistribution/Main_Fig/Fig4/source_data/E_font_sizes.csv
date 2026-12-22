@@ -1,0 +1,39 @@
+text,before_pt,after_pt
+0.034,14.0,36.0
+0.034,14.0,36.0
+0.042,14.0,36.0
+0.034,14.0,36.0
+0.034,14.0,36.0
+0.159,14.0,36.0
+0.034,14.0,36.0
+0.043,14.0,36.0
+"P(Zstable > Zother)
+Gene-score comparison",17.0,36.0
+0.50,15.0,36.0
+0.50,15.0,36.0
+0.52,15.0,36.0
+0.52,15.0,36.0
+0.54,15.0,36.0
+0.54,15.0,36.0
+0.56,15.0,36.0
+0.56,15.0,36.0
+Schizophrenia¹,17.0,36.0
+Schizophrenia¹,17.0,36.0
+Hematocrit¹,17.0,36.0
+Hematocrit¹,17.0,36.0
+Hemoglobin¹,17.0,36.0
+Hemoglobin¹,17.0,36.0
+Reticulocyte count¹,17.0,36.0
+Reticulocyte count¹,17.0,36.0
+HLR count¹,17.0,36.0
+HLR count¹,17.0,36.0
+HLR percentage¹,17.0,36.0
+HLR percentage¹,17.0,36.0
+MCV¹,17.0,36.0
+MCV¹,17.0,36.0
+Height¹,17.0,36.0
+Height¹,17.0,36.0
+E,31.0,62.0
+Selected trait associations,19.0,40.0
+q value,16.0,36.0
+Fibroblast · q ≤ 0.25,14.0,36.0

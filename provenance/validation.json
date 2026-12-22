@@ -1,24 +1,26 @@
 {
   "status": "passed",
-  "files": 1329,
-  "payload_bytes": 542708820,
+  "files": 1450,
+  "payload_bytes": 760213676,
   "checks": {
-    "python": 165,
+    "python": 191,
     "notebooks": 16,
-    "structured": 74,
-    "markdown_links": 1533,
+    "structured": 86,
+    "markdown_links": 1566,
     "aggregate_metric_comparisons": 2496
   },
   "errors": [],
-  "date": "2026-12-18",
-  "scientific_results_edition": "2026-12-17",
-  "branding_only": true,
-  "public_results_checks": 1098,
+  "date": "2026-12-22",
+  "scientific_results_edition": "2026-12-22",
+  "branding_only": false,
   "unit_tests": {
     "atlas": 1,
     "benchmark": 18,
     "cellage": 18
   },
-  "local_test_environment": "CellAge tests used temporary SciPy 1.13.1 matching the declared requirement.",
-  "cellage_synthetic_smoke": "Previous scientific-release smoke passed; current renamed release is additionally checked by GitHub Actions."
+  "local_test_environment": "Benchmark and CellAge suites used temporary SciPy 1.13.1 matching the declared requirement.",
+  "word_pdf_documents": 5,
+  "word_pdf_pages": 29,
+  "word_visual_review": "all pages inspected",
+  "public_results_checks": 1687
 }

@@ -2,7 +2,7 @@
 
 **Human stromal transcriptomic atlas, StromalClock age prediction, and genetic and pharmacogenomic context.**
 
-This repository's current scientific entry point is the **five-figure paper edition updated 17 December 2026**. It replaces the November homepage narrative. Original PNG/PDF figures, independent panels, aggregate source tables, three English Results sections and evidence records are linked below.
+This repository's current scientific entry point is the **five-figure paper edition updated 22 December 2026**. It replaces the November homepage narrative. Five original main figures, four supporting figures, independent panels, aggregate source tables, three English Results sections and evidence records are linked below.
 
 **StromalClock** is the unified name of this project, its chronological-age modeling workflow, and its associated webserver/database resources. Project names, paths, figures and documents were unified on 18 December 2026. This naming update does not retrain models or change the scientific results.
 
@@ -38,19 +38,34 @@ The development fits are in-sample. **ALL100 includes the 30% adaptation observa
 
 | Figure | Content and main finding | Original figures, panels and evidence |
 |---|---|---|
-| 1 | Atlas: 5,916,760 fibroblast-lineage and 2,239,277 endothelial-lineage cells; exploratory eFibro/ArtEC composition curves | [Figure 1](Paper_Figure_Redistribution/Main_Fig/Fig1/README.md) |
+| 1 | Atlas: 5,916,760 fibroblast-lineage and 2,239,277 endothelial-lineage cells; four fibroblast and six endothelial broad-state composition curves | [Figure 1](Paper_Figure_Redistribution/Main_Fig/Fig1/README.md) |
 | 2 | StromalClock overview, 14-model comparison and compact 724/375-feature clocks | [Figure 2](Paper_Figure_Redistribution/Main_Fig/Fig2/README.md) |
 | 3 | Stable genes, seven aging-resource intersections, pathway ORA and CollecTRI prior-target context | [Figure 3](Paper_Figure_Redistribution/Main_Fig/Fig3/README.md) |
-| 4 | Genetic context: dependent Catalog trait labels, FADS2 concentration, and complete scored-GWAS comparisons | [Figure 4](Paper_Figure_Redistribution/Main_Fig/Fig4/README.md) |
+| 4 | Genetic context: 16 gene sets, 830 precomputed scored-GWAS datasets, and exploratory aging-trait annotation | [Figure 4](Paper_Figure_Redistribution/Main_Fig/Fig4/README.md) |
 | 5 | Twelve unsigned signatures versus measured CCLE/PRISM cancer-cell drug response: 18,012 tests and 56 robust profile–signature pairs | [Figure 5](Paper_Figure_Redistribution/Main_Fig/Fig5/README.md) |
 
 [Full figure gallery](Paper_Figure_Redistribution/Main_Fig/README.md) · [Panel/source manifest](audit/figure_manifest.csv) · [Evidence register](evidence/evidence_registry.csv)
 
-The atlas has 4,818/3,553 recorded sample labels and 848/748 study labels; the collections overlap and counts are not unique people. Tissue suffixes, including pan, describe the annotation hierarchy. Both displayed atlas adjusted composition q values exceed 0.05.
+The atlas has 4,818/3,553 recorded sample labels and 848/748 study labels; the collections overlap and counts are not unique people. Tissue suffixes, including pan, describe the annotation hierarchy. None of the atlas broad-state adjusted trends reaches q < 0.05. External Myfibro and ArtEC trends have adjusted q = 0.0333 and 0.0281, respectively; these are sample-proxy composition associations.
 
 At least one of seven aging resources annotates **174/662** fibroblast genes and **77/360** endothelial genes. These are annotation intersections, not proof of senescence. BMAL1 and CLOCK prior-target overlap is significant in eFibro_COL6A3_pan; no endothelial separate-query TF test is significant. Networks retain curated priors and ranked candidates rather than demonstrating direct binding or causal regulation.
 
-In Figure 4, **FADS2 occurs in 1,622 of 1,629 significant iFibro reported-trait labels**. These are dependent labels, not independent diseases or loci. No explicitly aging-related comparison meets the all-testable q<0.05 criterion. In Figure 5, high unsigned ssGSEA scores do not mean older age; lower cancer-cell AUC does not demonstrate normal stromal rejuvenation or senolytic efficacy.
+Figure 4 uses an exploratory **reference q ≤ 0.25** display. The reference overlap analysis uses full input gene lists and omits zero-overlap comparisons from BH; the all-testable sensitivity analysis restricts queries to background genes and includes the complete eligible family. For example, fibroblast biological-age annotation has reference q = 0.035 but all-testable q = 0.172. These definitions are distinct. The analysis reuses precomputed gene-level GWAS/MAGMA tables; it does not calculate new MAGMA scores or establish causal genes.
+
+Figure 5 contains panels **A–I**, including a workflow and four measured cancer-cell response examples. High unsigned ssGSEA scores do not mean older age; lower cancer-cell AUC does not demonstrate normal stromal rejuvenation or senolytic efficacy.
+
+## Supporting Figures
+
+| Figure | Content | Files and evidence |
+|---|---|---|
+| S1 | Marker/DEG lineage-filtering benchmarks across 24 TISCH and 32 HUSCH datasets | [Originals and preview](Paper_Figure_Redistribution/SuppFig/README.md) |
+| S2 | Fixed-threshold selected fractions versus reference annotations | [Originals and preview](Paper_Figure_Redistribution/SuppFig/README.md) |
+| S3 | Matched-subset integration metrics and full-atlas-reference diagnostics | [Originals and preview](Paper_Figure_Redistribution/SuppFig/README.md) |
+| S4 | Detailed cell-state annotations, marker coverage and tissue-suffix consistency | [Originals and preview](Paper_Figure_Redistribution/SuppFig/README.md) |
+
+[Supporting methods and legends](docs/results/Supporting_Figures_and_Methods.md) · [Supporting-figure hashes](audit/supplementary_figure_manifest.csv) · [Table S1 aggregate metadata companion](Paper_Figure_Redistribution/SuppTable/README.md)
+
+The full S1 image is approximately 85 MB; bounded previews aid browsing while the original PNG/PDF files remain available. Integration diagnostics are not an overall method ranking. Incomplete T/NK marker coverage limits contamination claims. Table S1 sample-level metadata stays local; the public companion reports study coverage and missingness.
 
 ## Read the Updated Results
 
@@ -66,11 +81,9 @@ The Part 2 filename retains CellAge for compatibility; its current content follo
 
 ## Audit, Scope and Reproduction
 
-The 18 December update unifies the project name and paths. The scientific figures and numerical results in this public edition retain their 17 December versions. Scientific audit receipts below are dated records; separately revised local upstream analyses are not substituted into this release.
+The **22 December scientific refresh** follows the current five main figures and four supporting figures. The local source audit records **812 passing numerical/statistical checks**, **419 evidence records**, **180 directly read source files**, and **46,622 inventoried files**. Inventory entries do not imply every file was read. All registered source hashes are rechecked at export. [Local audit receipt](audit/local_scientific_audit.json) · [Source recheck](audit/source_recheck.csv) · [Publicly rerunnable checks](audit/results_release_validation.json).
 
-The 16 December local manuscript audit records **397 passing numerical/statistical checks** and **278 evidence records**. Its 89 source inputs were rechecked for this export: only the Figure 2 README/caption naming text changed; the registered scientific tables were unchanged. [Local audit receipt](audit/local_scientific_audit.json) · [Source recheck](audit/source_recheck.csv). These receipts are distinguished from the [public release checks](audit/results_release_validation.json), which can be rerun from exported aggregate tables.
-
-Public files contain original figures, aggregate tests, selected gene lists and public cancer-cell-line data. Clinical sample predictions, cell matrices, fitted weights and local credentials are not bundled. The public testing families preserve eligible zero-overlap/positive/negative comparisons as applicable. The drug export contains 18,024 rows, including twelve ineligible aripiprazole rows with only 27 cell lines; 18,012 finite tests enter correction. [Audit details](audit/README.md).
+Public files contain original figures, aggregate tests, selected gene lists and public cancer-cell-line data. Clinical sample predictions, cell matrices, fitted weights and local credentials are not bundled. The drug export has 18,024 rows, including twelve ineligible rows with missing P values; 18,012 finite tests enter correction. Two selected GWAS datasets lack their original raw score tables; saved aggregate results and coverage receipts remain explicit. [Audit details](audit/README.md).
 
 ```bash
 python -m venv .venv
@@ -90,3 +103,5 @@ The excluded F3 audit descendants VenEC_CLU_eye_audit and F3_features/Age10_20_a
 [CITATION.cff](CITATION.cff) supplies project attribution; it does not assert a published paper or manuscript DOI. A project-wide license remains an author decision: [NOTICE](NOTICE). Third-party resources retain their terms; see the current captions and reference list.
 
 [中文说明](README.zh-CN.md) · [Contributing](CONTRIBUTING.md)
+
+Source recheck note: three background full-atlas job status JSONs changed after the local audit; these runtime receipts do not supply the current matched-subset figure statistics. All registered scientific evidence and documentation hashes remained unchanged. [Exact recheck](audit/source_recheck.csv).

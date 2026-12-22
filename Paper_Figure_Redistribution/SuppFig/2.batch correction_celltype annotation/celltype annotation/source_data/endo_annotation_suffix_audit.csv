@@ -1,0 +1,45 @@
+leiden,n_cells,dominant_tissue,dominant_fraction,rule_suffix,Celltype,stored_suffix,suffix_matches_rule
+0,124381,skin,0.16434182069608702,pan,VenEC_SPARCL1_pan,pan,True
+1,107121,breast,0.4857030834290195,pan,CapEC_CD93_pan,pan,True
+2,103094,prostate,0.7926164471259239,prostate,CapEC_TM4SF1_prostate,prostate,True
+3,102034,bone marrow,0.8372797302859831,bone marrow,EndoMT_S100A4_bone marrow,bone marrow,True
+4,99335,kidney,0.23550611566920018,pan,ArtEC_LDB2_pan,pan,True
+5,96150,peripheral nerve,0.468653146125845,pan,EndoMT_PTN_pan,pan,True
+6,91325,breast,0.9751656173008486,breast,CapEC_TMEM238_breast,breast,True
+7,82362,skin,0.41391661202981955,pan,VenEC_AQP1_pan,pan,True
+8,81819,breast,0.8246617533824662,breast,CapEC_IGFBP7_breast,breast,True
+9,81541,lung,0.40367422523638413,pan,CapEC_CD93_pan,pan,True
+10,75861,oral cavity,0.14446158104955115,pan,CapEC_CD93_pan,pan,True
+11,67139,breast,0.7839109906313767,breast,VenEC_TSTD1_breast,breast,True
+12,65276,eye,0.9813560879955879,eye,VenEC_DKK3_eye,eye,True
+13,59595,vessel,0.7952680594009565,vessel,EndoMT_HSPG2_vessel,vessel,True
+14,59285,embryo,0.4733237749852408,pan,CapEC_ESAM_pan,pan,True
+15,58527,ascites,0.4741572265791857,pan,EndoMT_C1R_pan,pan,True
+16,57159,skin,0.4370090449448031,pan,EndoMT_NME1_pan,pan,True
+17,53897,pancreas,0.8085051116017589,pancreas,VenEC_GDF15_pancreas,pancreas,True
+18,52463,skin,0.1603415740617197,pan,ArtEC_CXCL12_pan,pan,True
+19,51107,lung,0.3341029604555149,pan,VenEC_KLF4_pan,pan,True
+20,49580,brain,0.9914683340056475,brain,ArtEC_ABCB1_brain,brain,True
+21,48373,oral cavity,0.6558203956752734,pan,EndoMT_RRM2_pan,pan,True
+22,47184,lung,0.4972872160054256,pan,EndoMT_CFD_pan,pan,True
+23,44155,eye,0.7958781564941683,eye,VenEC_DKK3_eye,eye,True
+24,43862,skin,0.6563996169805298,pan,MCs_TPM2_pan,pan,True
+25,43159,embryo,0.2784818925368984,pan,EndoMT_QPRT_pan,pan,True
+26,43031,breast,0.939810834049871,breast,VenEC_SYTL2_breast,breast,True
+27,42166,skin,0.22978228904804818,pan,LEC_PDPN_pan,pan,True
+28,38706,kidney,0.343590141063401,pan,EndoMT_QPRT_pan,pan,True
+29,34637,uterus,0.8737188555590842,uterus,CapEC_PTPRM_uterus,uterus,True
+30,33236,breast,0.6613912624864605,pan,CapEC_EFNA1_pan,pan,True
+31,31028,embryo,0.5948820420265567,pan,CapEC_ESAM_pan,pan,True
+32,29347,skin,0.35407367022182845,pan,EndoMT_TGFBI_pan,pan,True
+33,27872,skin,0.23930826636050517,pan,EndoMT_C1R_pan,pan,True
+34,24108,brain,0.46349759415961506,pan,EndoMT_CENPF_pan,pan,True
+35,23941,ascites,0.5437951631093104,pan,VenEC_IFI27_pan,pan,True
+36,19431,brain,0.6759816787607431,pan,ArtEC_EDIL3_pan,pan,True
+37,13634,lung,0.2538506674490245,pan,EndoMT_RAMP2_pan,pan,True
+38,13298,embryo,0.5330876823582493,pan,VenEC_GATA2_pan,pan,True
+39,12058,eye,0.9450157571736606,eye,EndoMT_CLU_eye,eye,True
+40,4990,skin,0.8474949899799599,skin,EndoMT_EFEMP1_skin,skin,True
+41,1289,brain,0.622187742435997,pan,ArtEC_PALD1_pan,pan,True
+42,681,brain,0.9911894273127754,brain,ArtEC_EVC2_brain,brain,True
+43,40,lymph,0.975,lymph,EndoMT_HSPA6_lymph,lymph,True

@@ -1,0 +1,56 @@
+leiden,n_cells,dominant_tissue,dominant_fraction,rule_suffix,Celltype,stored_suffix,suffix_matches_rule
+0,323938,skin,0.19655921812198632,pan,eFibro_COL1A2_pan,pan,True
+1,270549,skin,0.35211736136522404,pan,eFibro_COL6A3_pan,pan,True
+2,260258,breast,0.7185408325584612,breast,qFibro_GSN_breast,breast,True
+3,254988,breast,0.22896763769275416,pan,qFibro_CFD_pan,pan,True
+4,238020,adipose,0.3109486597764894,pan,eFibro_DCN_pan,pan,True
+5,227946,skin,0.20719819606398007,pan,Myfibro_TAGLN_pan,pan,True
+6,207999,vessel,0.23824153000735582,pan,Myfibro_TAGLN_pan,pan,True
+7,191173,peripheral nerve,0.6384688214339891,pan,Myfibro_FGFBP3_pan,pan,True
+8,188446,embryo,0.2804092419048428,pan,eFibro_MFAP2_pan,pan,True
+9,184954,adipose,0.33636471771359366,pan,eFibro_COL6A3_pan,pan,True
+10,173075,lung,0.856062400693341,lung,eFibro_ROR2_lung,lung,True
+11,167717,liver,0.31811921272142957,pan,eFibro_COL3A1_pan,pan,True
+12,163582,uterus,0.6756733625949065,pan,eFibro_COL3A1_pan,pan,True
+13,153472,heart,0.7048256359466222,heart,eFibro_MGP_heart,heart,True
+14,143844,embryo,0.5495953950112622,pan,Myfibro_TPM1_pan,pan,True
+15,141611,bone marrow,0.8203105690942087,bone marrow,iFibro_RAB37_bone marrow,bone marrow,True
+16,133943,bone marrow,0.8309206154856916,bone marrow,iFibro_RAB37_bone marrow,bone marrow,True
+17,129984,ovary,0.2786035204332841,pan,eFibro_DCN_pan,pan,True
+18,128612,breast,0.2157885733835101,pan,eFibro_COL1A2_pan,pan,True
+19,124132,bone marrow,0.5158379789256597,pan,iFibro_VAMP8_pan,pan,True
+20,122384,breast,0.5683177539547654,pan,eFibro_COL6A3_pan,pan,True
+21,122324,muscle,0.3368349628854517,pan,qFibro_CLU_pan,pan,True
+22,119892,embryo,0.3609748773896507,pan,Myfibro_MEST_pan,pan,True
+23,119865,brain,0.7397989404747007,brain,Myfibro_ARAP2_brain,brain,True
+24,102623,kidney,0.8338189294797462,kidney,Myfibro_MACC1_kidney,kidney,True
+25,102503,skin,0.3844277728456728,pan,eFibro_GMPR_pan,pan,True
+26,101905,bone marrow,0.44533634267209654,pan,iFibro_IFITM1_pan,pan,True
+27,97839,brain,0.5375259354654075,pan,qFibro_CLU_pan,pan,True
+28,93743,bone,0.7383911332046126,bone,qFibro_PCOLCE2_bone,bone,True
+29,92225,uterus,0.884760097587422,uterus,Myfibro_MYH11_uterus,uterus,True
+30,83571,embryo,0.2408610642447739,pan,eFibro_COL1A2_pan,pan,True
+31,66732,heart,0.32140502307738417,pan,eFibro_COL1A2_pan,pan,True
+32,65146,skin,0.7450188806680379,skin,Myfibro_CTSA_skin,skin,True
+33,63144,peripheral nerve,0.30829532497149376,pan,Myfibro_TAGLN_pan,pan,True
+34,62009,embryo,0.6051057104613846,pan,Myfibro_CALD1_pan,pan,True
+35,54793,skin,0.599036373259358,pan,Myfibro_TAGLN_pan,pan,True
+36,54428,peripheral nerve,0.6291430881164106,pan,Myfibro_MEST_pan,pan,True
+37,51418,vessel,0.48564704967132133,pan,Myfibro_CALD1_pan,pan,True
+38,51021,brain,0.328217792673605,pan,eFibro_SPARC_pan,pan,True
+39,45206,brain,0.6596911914347653,pan,Myfibro_CALD1_pan,pan,True
+40,45028,lung,0.7293683929999112,lung,eFibro_COL1A1_lung,lung,True
+41,42707,lung,0.3749502423490294,pan,Myfibro_CALD1_pan,pan,True
+42,41624,muscle,0.2590332500480492,pan,Myfibro_CALD1_pan,pan,True
+43,40160,brain,0.9383964143426294,brain,Myfibro_CDKN2A_brain,brain,True
+44,39354,peripheral nerve,0.5094272500889363,pan,Myfibro_FGFBP3_pan,pan,True
+45,38926,uterus,0.5264604634434568,pan,eFibro_DCN_pan,pan,True
+46,38245,eye,0.9151523074911753,eye,Myfibro_FMN1_eye,eye,True
+47,36936,brain,0.20059021009313407,pan,eFibro_COL6A3_pan,pan,True
+48,31390,brain,0.9963364128703409,brain,Myfibro_ARAP2_brain,brain,True
+49,30822,uterus,0.8318084485108039,uterus,eFibro_IGFBP6_uterus,uterus,True
+50,28884,heart,0.4157318930895998,pan,Myfibro_CALD1_pan,pan,True
+51,14394,skin,0.8128386827844936,skin,iFibro_IGFBP5_skin,skin,True
+52,3525,adipose,0.9358865248226951,adipose,eFibro_COL6A1_adipose,adipose,True
+53,2511,adipose,0.5583432895260853,pan,eFibro_COL1A2_pan,pan,True
+54,1240,eye,0.9838709677419355,eye,qFibro_APOD_eye,eye,True

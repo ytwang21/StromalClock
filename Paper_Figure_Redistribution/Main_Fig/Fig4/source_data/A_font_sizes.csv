@@ -1,0 +1,23 @@
+text,before_pt,after_pt
+Stable aging genes,40.0,36.0
+GWAS resources,40.0,36.0
+Association tests,40.0,36.0
+Trait links,40.0,36.0
+sc2GWAS · 784,36.0,36.0
+Public MAGMA · 46,36.0,36.0
+"GWAS Catalog · 54,745",36.0,36.0
+"GENEasso · 8,546",36.0,36.0
+Hypergeometric,36.0,36.0
+Mann–Whitney U,36.0,36.0
+BH · q ≤ 0.25,36.0,36.0
+Fibroblast,36.0,36.0
+662 unique genes,36.0,36.0
+APOE · ATP2B1,36.0,36.0
+Biological age (BioAge),36.0,36.0
+Catalog q = 0.035,36.0,36.0
+Endothelial,36.0,36.0
+360 unique genes,36.0,36.0
+MYO5B,36.0,36.0
+Longevity (100+ years),36.0,36.0
+Catalog q = 0.212,36.0,36.0
+A,31.0,62.0

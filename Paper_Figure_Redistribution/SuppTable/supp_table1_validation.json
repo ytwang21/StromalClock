@@ -1,0 +1,131 @@
+{
+  "prepared": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "summary": {
+    "Fibroblast": {
+      "GSEs": 848,
+      "atlas_samples": 4818,
+      "resolved_unique_GSMs": 4665,
+      "unresolved_GSM_rows": 130,
+      "rows_with_cached_GEO": 4687,
+      "NR_by_field": {
+        "GSE id": 0,
+        "GSM": 130,
+        "sample": 0,
+        "tissue": 0,
+        "disease": 3013,
+        "age": 3258,
+        "treatment": 3853,
+        "gender": 3811
+      },
+      "cells": 5916760,
+      "atlas": {
+        "path": "<PROJECT_PARENT>/data/scalex/fibro/human/Fibro_human_FibDEG_count_notAge_0.2_10X_tissueB_bbknn_onlyFib.h5ad",
+        "bytes": 262351510232,
+        "mtime_ns": 1795260479446176836
+      }
+    },
+    "Endothelial": {
+      "GSEs": 748,
+      "atlas_samples": 3553,
+      "resolved_unique_GSMs": 3433,
+      "unresolved_GSM_rows": 97,
+      "rows_with_cached_GEO": 3456,
+      "NR_by_field": {
+        "GSE id": 0,
+        "GSM": 97,
+        "sample": 0,
+        "tissue": 0,
+        "disease": 2145,
+        "age": 2496,
+        "treatment": 2819,
+        "gender": 2861
+      },
+      "cells": 2239277,
+      "atlas": {
+        "path": "<PROJECT_PARENT>/data/scalex/endo/human/Endo_human_EndoDEG_count_notAge_0.2_10X_tissueB_bbknn_onlyEndo.h5ad",
+        "bytes": 93452494407,
+        "mtime_ns": 1795260615146070913
+      }
+    }
+  },
+  "distinct_GSEs": 941,
+  "shared_GSEs": 655,
+  "inputs": [
+    {
+      "path": "<PROJECT_ROOT>/F1_StromalAtlas/meta_check/results/geo_sample_metadata.tsv",
+      "bytes": 16626439,
+      "mtime_ns": 1794913643912767130,
+      "sha256": "41cf71b9b31de83243df2d6db3ab4c7802fc2c129d6c240830e1b5919f064b38"
+    },
+    {
+      "path": "<PROJECT_ROOT>/F1_StromalAtlas/meta_check/results/geo_series_metadata.tsv",
+      "bytes": 1963782,
+      "mtime_ns": 1794913643951767678,
+      "sha256": "6377d6914347609daadc35d94786e3e19eb4eb78d402eb3b86039bd02616cb8b"
+    },
+    {
+      "path": "<PROJECT_ROOT>/F1_StromalAtlas/disease_sample/source_provenance.json",
+      "bytes": 1247,
+      "mtime_ns": 1796794983253348031,
+      "sha256": "c2972dff069e4201d91fd4f95a157a0623abd1d07d2684853935043aecb9778f"
+    },
+    {
+      "path": "<PROJECT_ROOT>/F1_StromalAtlas/disease_sample/fibro_sample_evidence.tsv",
+      "bytes": 1062769,
+      "mtime_ns": 1796794972647199967,
+      "sha256": "12d3179e5a6cef522d2eea0caec7a3702c5a8ae40d4b70f604cefb52e78a4163"
+    },
+    {
+      "path": "<PROJECT_ROOT>/F1_StromalAtlas/disease_sample/fibro_metadata_inventory.tsv",
+      "bytes": 339373,
+      "mtime_ns": 1796794954798950801,
+      "sha256": "0160556091a7d7274feec9efe802cca6225c4bb6deaf84d03585e30cefc4088a"
+    },
+    {
+      "path": "<PROJECT_ROOT>/F1_StromalAtlas/disease_sample/endo_sample_evidence.tsv",
+      "bytes": 1546732,
+      "mtime_ns": 1796794983135346384,
+      "sha256": "27e828f758e39525e4bd897ee3d33dafd2a3bc8aed4b2beff14b6ffdad6f91a4"
+    },
+    {
+      "path": "<PROJECT_ROOT>/F1_StromalAtlas/disease_sample/endo_metadata_inventory.tsv",
+      "bytes": 238373,
+      "mtime_ns": 1796794974062219721,
+      "sha256": "918ce7b5664b1d688f964ffd4cafc264ebae4f503759bcfaf14ac622d0107eee"
+    }
+  ],
+  "validation": {
+    "workbook_readback_matches_TSV": true,
+    "no_sample_rows_lost": true,
+    "GEO_series_membership_checked": true,
+    "atlas_fingerprints_unchanged": true
+  },
+  "outputs": [
+    {
+      "path": "supp_table1_atlas dataset.xlsx",
+      "bytes": 1220010,
+      "sha256": "0ffeb91d1f9628afd6ad6c3d91a68322e82ffa629e0f57daac817f2a30eb4674"
+    },
+    {
+      "path": "supp_table1_atlas dataset_GSE_index.tsv",
+      "bytes": 17186,
+      "sha256": "edbcb2cfea00cdf9658af4acec9151718b2d3016fa30cd87d0e41be5f2a2fe6e"
+    },
+    {
+      "path": "supp_table1_atlas dataset_endo.tsv",
+      "bytes": 243801,
+      "sha256": "0840f053b1c9e092a212be47e1b2bc6d2457e3d2c4ee5136949aa289372c98b3"
+    },
+    {
+      "path": "supp_table1_atlas dataset_fibro.tsv",
+      "bytes": 334825,
+      "sha256": "6c5148b73bfcdcc4c357589e85080c0f9f782c666c621a943f4f8eccab236d35"
+    },
+    {
+      "path": "supp_table1_atlas dataset_source_audit.tsv",
+      "bytes": 9198380,
+      "sha256": "814509b140f06c5726c574462102496a3bff514829c332a2504d7be36e5db442"
+    }
+  ]
+}

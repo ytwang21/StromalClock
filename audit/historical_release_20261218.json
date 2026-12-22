@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-18",
+  "edition": "project naming migration; scientific results retained from the 17 December release",
+  "figure_count": 5,
+  "modules": [
+    "F1_StromalAtlas",
+    "F2_ModelPerformance",
+    "F3_ds_analysis",
+    "F5_durg_gwas/GWAS",
+    "F5_durg_gwas/Drug",
+    "StromalClock_Rebenchmark_2026",
+    "CellAge_Exploration"
+  ],
+  "evidence_records": 278,
+  "source_reads_reverified": 89,
+  "local_statistical_checks": 397,
+  "exclusions": [
+    "VenEC_CLU_eye_audit",
+    "F3_features/Age10_20_audit_20261117"
+  ],
+  "raw_clinical_predictions_exported": false,
+  "full_unsubmitted_manuscript_exported": false,
+  "source_figure_bytes_preserved": true,
+  "current_feature_counts": [
+    724,
+    375
+  ],
+  "unique_gene_counts": [
+    662,
+    360
+  ],
+  "model_families": 14,
+  "previous_release_commit": "d623164f528e9eba85ea630247c483ffae3ee641",
+  "project": "StromalClock",
+  "scientific_results_edition": "2026-12-17",
+  "scientific_audit_date": "2026-12-16",
+  "branding_only": true,
+  "quantitative_results_recomputed": false,
+  "master_figures_preserved_from_commit": "d623164f528e9eba85ea630247c483ffae3ee641"
+}

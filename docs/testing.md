@@ -1,4 +1,4 @@
-> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+> **Current edition: 22 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
 
 # Verification
 
@@ -65,6 +65,10 @@ python scripts/validate_results_release.py
 
 ## Updated fourteen-family results and optional native H2O comparator
 
-Current saved real-data benchmark tables contain fourteen families, including `JungClock`, while the saved Figure 2 heatmaps and self-contained generic CI cover thirteen. The public default retains those thirteen families. To opt in to `JungClock`, append it to `models.names`, install the official H2O Python package 3.44.0.3 and compatible Java, and supply the reviewed level-3 process ontology and author reference resources via `jungclock.ontology`/`reference_dir`. Those external resources are not silently downloaded or relicensed. Configure `python_vendor`, JVM heap and `ice_root` for your installation. The source implementation uses native H2O GLMs and grouped process selection; normalized cell-state inputs omit bulk TPM/fsva, so this is an adaptation rather than exact reproduction of the original bulk model.
+Current saved real-data benchmark tables and Figure 2 heatmaps contain fourteen families, including `JungClock`; self-contained generic CI exercises the thirteen default families. The public default retains those thirteen families. To opt in to `JungClock`, append it to `models.names`, install the official H2O Python package 3.44.0.3 and compatible Java, and supply the reviewed level-3 process ontology and author reference resources via `jungclock.ontology`/`reference_dir`. Those external resources are not silently downloaded or relicensed. Configure `python_vendor`, JVM heap and `ice_root` for your installation. The source implementation uses native H2O GLMs and grouped process selection; normalized cell-state inputs omit bulk TPM/fsva, so this is an adaptation rather than exact reproduction of the original bulk model.
 
 Source: https://github.com/saschajung/Clock and https://doi.org/10.1038/s43587-026-01234-8 . Generic synthetic CI does not claim to rerun the native-H2O real-data study. The full fourteen-family saved metrics are independently recomputed in the manuscript evidence audit.
+
+## 22 December scientific release check
+
+The current release passed the atlas packaging test (1), benchmark/inference suite (18), and CellAge suite (18): **37 tests**. Real-data aggregate checks and source-preserving image hashes are recorded separately in [results_release_validation.json](../audit/results_release_validation.json). The five public Word/PDF documents contain 29 rendered pages, all inspected. Public aggregate checks do not imply an independent cohort evaluation or raw-data regeneration.

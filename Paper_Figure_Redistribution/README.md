@@ -1,9 +1,7 @@
-# Current five-figure paper edition
+# Current paper figure edition — 22 December 2026
 
-[Five-figure gallery](Main_Fig/README.md) · [Current Results](../docs/results/README.md) · [Evidence register](../evidence/evidence_registry.csv)
+[Five main figures](Main_Fig/README.md) · [Four supporting figures](SuppFig/README.md) · [Table S1 aggregate companion](SuppTable/README.md) · [Current Results](../docs/results/README.md) · [Evidence register](../evidence/evidence_registry.csv)
 
-This is the curated 17 December 2026 export of the original Paper_Figure_Redistribution outputs. Master PNG/PDF bytes, independent panels and selected aggregate source data are retained. Figure 2's heading distinguishes StromalClock from the associated StromalClock database/webserver; its scientific values are unchanged. Captions govern panel interpretation.
+All master PNG/PDF bytes are preserved. Current captions govern panel lettering: Figure 1 A–Q, Figure 2 A–F, Figure 3 A–J, Figure 4 A–G, and Figure 5 A–I. PDF-derived supporting-figure previews are explicitly separate from original masters. Complete exported correction families are retained; display selection does not receive a new subset-only correction.
 
-The code/ directory retains plotting source with personal paths generalized. data/ contains eligible aggregate composition and enrichment inputs; individual-level composition caches and expression matrices are not exported. A complete scientific rebuild requires the original source project and separately supplied inputs. `scripts/sync_paper_figures.py` performs an export, not a new biological analysis.
-
-The latest Results files describe the figures, not older November panel numbering. Source-data filenames may retain earlier panel identifiers; exact mapping is documented in each figure caption. No selected display receives a new favorable subset-only significance correction.
+code/ retains plotting source with personal server paths generalized. data/ and per-figure source_data/ retain aggregate scientific inputs. Per-cell caches, individual clinical sample metadata, expression matrices and fitted models are not exported. Supporting plotting code may require local, separately governed source objects. The export script synchronizes completed results; it does not rerun biological analyses.

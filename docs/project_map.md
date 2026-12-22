@@ -1,4 +1,4 @@
-> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+> **Current edition: 22 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
 
 # Mapping the original project
 

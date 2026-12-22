@@ -270,65 +270,480 @@ TF hypergeometric,True,1.1102230246251565e-16,6102,<PROJECT_ROOT>/Paper_Figure_R
 "TF BH ('Fibroblast',)",True,4.3048897779840445e-14,3074,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/source_data/Fig3E_all_TF_tests.csv,1e-08
 "TF BH ('Endothelial',)",True,6.272760089132134e-14,3028,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/source_data/Fig3E_all_TF_tests.csv,1e-08
 Endothelial significant TFs,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig3/source_data/Fig3E_all_TF_tests.csv,1e-08
-Catalog strict hypergeometric,True,1.1102230246251565e-16,930665,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Fibroblast__all',)",True,1.2651338310298854e-14,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Fibroblast__qFibro',)",True,0.0,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Fibroblast__eFibro',)",True,8.119893646352239e-14,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Fibroblast__iFibro',)",True,4.172009959724221e-15,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Fibroblast__Myfibro',)",True,1.609823385706477e-13,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Fibroblast__Myfibro_FMN1_eye',)",True,0.0,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Fibroblast__Myfibro_ARAP2_brain',)",True,0.0,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Endothelial__all',)",True,3.979039320256561e-13,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Endothelial__ArtEC',)",True,0.0,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Endothelial__CapEC',)",True,0.0,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Endothelial__VenEC',)",True,2.7278179715040096e-13,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Endothelial__LEC',)",True,0.0,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Endothelial__EndoMT',)",True,5.88418203051333e-15,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Endothelial__VenEC_DKK3_eye',)",True,0.0,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Endothelial__ArtEC_ABCB1_brain',)",True,0.0,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Cross_lineage__eye',)",True,2.0872192862952943e-13,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"Catalog all-testable BH ('Cross_lineage__brain',)",True,0.0,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Fibroblast__all,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Fibroblast__qFibro,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Fibroblast__eFibro,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Fibroblast__iFibro,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Fibroblast__Myfibro,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Fibroblast__Myfibro_FMN1_eye,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Fibroblast__Myfibro_ARAP2_brain,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Endothelial__all,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Endothelial__ArtEC,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Endothelial__CapEC,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Endothelial__VenEC,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Endothelial__LEC,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Endothelial__EndoMT,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Endothelial__MCs,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Endothelial__VenEC_DKK3_eye,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Endothelial__ArtEC_ABCB1_brain,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Cross_lineage__eye,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Catalog labels Cross_lineage__brain,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-Explicit aging q05,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-FADS2 participation,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz,1e-08
-"MW BH ('Fibroblast__all',)",True,1.479372180313021e-14,784,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Fibroblast__qFibro',)",True,2.220446049250313e-16,780,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Fibroblast__eFibro',)",True,2.886579864025407e-15,784,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Fibroblast__iFibro',)",True,6.8833827526759706e-15,782,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Fibroblast__Myfibro',)",True,1.9734214262712158e-14,784,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Fibroblast__Myfibro_FMN1_eye',)",True,1.199040866595169e-14,783,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Fibroblast__Myfibro_ARAP2_brain',)",True,1.887379141862766e-15,783,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Endothelial__all',)",True,7.549516567451064e-15,784,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Endothelial__ArtEC',)",True,3.5860203695392556e-14,783,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Endothelial__CapEC',)",True,4.118927421359331e-14,779,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Endothelial__VenEC',)",True,1.7430501486614958e-14,783,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Endothelial__LEC',)",True,1.1102230246251565e-16,596,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Endothelial__EndoMT',)",True,2.220446049250313e-16,783,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Endothelial__VenEC_DKK3_eye',)",True,2.375877272697835e-14,783,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Endothelial__ArtEC_ABCB1_brain',)",True,7.93809462606987e-15,781,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Cross_lineage__eye',)",True,1.1157741397482823e-14,783,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-"MW BH ('Cross_lineage__brain',)",True,1.6431300764452317e-14,783,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-MW significant tests,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz,1e-08
-Measured MW SC_G_294,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/F_gene_ZSTAT_displayed_distributions.csv,1e-08
-Measured MW SC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/F_gene_ZSTAT_displayed_distributions.csv,1e-08
-Measured MW SC_G_704,True,3.3881317890172014e-21,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/F_gene_ZSTAT_displayed_distributions.csv,1e-08
+"Full-score reference BH ('Fibroblast__all', 'hypergeom')",True,2.525757381022231e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__all', 'mannwhitney')",True,6.952771691715043e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__qFibro', 'hypergeom')",True,1.2212453270876722e-15,814,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__qFibro', 'mannwhitney')",True,1.1102230246251565e-16,826,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__eFibro', 'hypergeom')",True,5.398459457239824e-15,828,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__eFibro', 'mannwhitney')",True,2.3314683517128287e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__iFibro', 'hypergeom')",True,5.10702591327572e-15,780,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__iFibro', 'mannwhitney')",True,7.216449660063518e-15,828,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__Myfibro', 'hypergeom')",True,7.983197436445266e-15,827,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__Myfibro', 'mannwhitney')",True,2.0872192862952943e-14,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__Myfibro_FMN1_eye', 'hypergeom')",True,8.590350653037149e-15,783,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__Myfibro_FMN1_eye', 'mannwhitney')",True,1.2656542480726785e-14,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__Myfibro_ARAP2_brain', 'hypergeom')",True,5.329070518200751e-15,743,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Fibroblast__Myfibro_ARAP2_brain', 'mannwhitney')",True,1.887379141862766e-15,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__all', 'hypergeom')",True,8.933825901280557e-15,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__all', 'mannwhitney')",True,6.661338147750939e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__ArtEC', 'hypergeom')",True,9.922618282587337e-15,817,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__ArtEC', 'mannwhitney')",True,3.8039016381219426e-14,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__CapEC', 'hypergeom')",True,4.6407322429331543e-14,712,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__CapEC', 'mannwhitney')",True,4.360400929215302e-14,825,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__VenEC', 'hypergeom')",True,1.697253448895708e-14,817,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__VenEC', 'mannwhitney')",True,1.837419105754634e-14,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__LEC', 'hypergeom')",True,2.220446049250313e-16,185,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__LEC', 'mannwhitney')",True,2.220446049250313e-16,642,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__EndoMT', 'hypergeom')",True,1.6708856520608606e-14,812,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__EndoMT', 'mannwhitney')",True,2.220446049250313e-16,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__VenEC_DKK3_eye', 'hypergeom')",True,1.1296519275560968e-14,797,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__VenEC_DKK3_eye', 'mannwhitney')",True,2.525757381022231e-14,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__ArtEC_ABCB1_brain', 'hypergeom')",True,1.0325074129013956e-14,738,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score reference BH ('Endothelial__ArtEC_ABCB1_brain', 'mannwhitney')",True,8.382183835919932e-15,827,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__all', 'hypergeom')",True,1.3556863964758747e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__all', 'mannwhitney')",True,6.952771691715043e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__qFibro', 'hypergeom')",True,1.5543122344752192e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__qFibro', 'mannwhitney')",True,1.1102230246251565e-16,826,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__eFibro', 'hypergeom')",True,3.599551212651875e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__eFibro', 'mannwhitney')",True,2.3314683517128287e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__iFibro', 'hypergeom')",True,5.329070518200751e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__iFibro', 'mannwhitney')",True,7.216449660063518e-15,828,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__Myfibro', 'hypergeom')",True,5.715913853343579e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__Myfibro', 'mannwhitney')",True,2.0872192862952943e-14,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__Myfibro_FMN1_eye', 'hypergeom')",True,6.852157730108388e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__Myfibro_FMN1_eye', 'mannwhitney')",True,1.2656542480726785e-14,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__Myfibro_ARAP2_brain', 'hypergeom')",True,5.995204332975845e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Fibroblast__Myfibro_ARAP2_brain', 'mannwhitney')",True,1.887379141862766e-15,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__all', 'hypergeom')",True,5.122638424559511e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__all', 'mannwhitney')",True,6.661338147750939e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__ArtEC', 'hypergeom')",True,2.5930646518901312e-14,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__ArtEC', 'mannwhitney')",True,3.8039016381219426e-14,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__CapEC', 'hypergeom')",True,5.412337245047638e-14,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__CapEC', 'mannwhitney')",True,4.360400929215302e-14,825,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__VenEC', 'hypergeom')",True,6.619704784327496e-15,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__VenEC', 'mannwhitney')",True,1.837419105754634e-14,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__LEC', 'hypergeom')",True,0.0,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__LEC', 'mannwhitney')",True,2.220446049250313e-16,642,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__EndoMT', 'hypergeom')",True,1.5404344466674047e-14,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__EndoMT', 'mannwhitney')",True,2.220446049250313e-16,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__VenEC_DKK3_eye', 'hypergeom')",True,2.491062911502695e-14,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__VenEC_DKK3_eye', 'mannwhitney')",True,2.525757381022231e-14,829,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__ArtEC_ABCB1_brain', 'hypergeom')",True,1.1601830607332886e-14,830,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Full-score all-testable BH ('Endothelial__ArtEC_ABCB1_brain', 'mannwhitney')",True,8.382183835919932e-15,827,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+Full-score reference hypergeometric,True,1.1102230246251565e-16,11312,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+Full-score background-restricted hypergeometric,True,1.1102230246251565e-16,12450,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+Scored GWAS datasets,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__allhypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__allmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__qFibrohypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__qFibromannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__eFibrohypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__eFibromannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__iFibrohypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__iFibromannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__Myfibrohypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__Myfibromannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__Myfibro_FMN1_eyehypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__Myfibro_FMN1_eyemannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__Myfibro_ARAP2_brainhypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Fibroblast__Myfibro_ARAP2_brainmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__allhypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__allmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__ArtEChypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__ArtECmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__CapEChypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__CapECmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__VenEChypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__VenECmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__LEChypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__LECmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__EndoMThypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__EndoMTmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__MCshypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__MCsmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__VenEC_DKK3_eyehypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__VenEC_DKK3_eyemannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__ArtEC_ABCB1_brainhypergeom,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+GWAS count Endothelial__ArtEC_ABCB1_brainmannwhitney,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/gwas_enrichment/all_results.csv.gz,1e-08
+"Catalog reference BH ('Fibroblast__all',)",True,2.230854390106174e-15,9596,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+"Catalog all-testable BH ('Fibroblast__all',)",True,1.2651338310298854e-14,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog label coverage Fibroblast,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog HG Fibroblast,True,1.1102230246251565e-16,9596,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog sensitivity HG Fibroblast,True,1.1102230246251565e-16,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastBiological age (BioAge)Inter,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastBiological age (BioAge)p_value,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastBiological age (BioAge)FDR,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastBiological age (BioAge)FDR_all_testable,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastHospital frailty risk scoreInter,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastHospital frailty risk scorep_value,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastHospital frailty risk scoreFDR,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastHospital frailty risk scoreFDR_all_testable,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastFrailty (Factor 3 - Multimorbidity)Inter,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastFrailty (Factor 3 - Multimorbidity)p_value,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastFrailty (Factor 3 - Multimorbidity)FDR,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastFrailty (Factor 3 - Multimorbidity)FDR_all_testable,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastTelomere length (principal component 1)Inter,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastTelomere length (principal component 1)p_value,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastTelomere length (principal component 1)FDR,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastTelomere length (principal component 1)FDR_all_testable,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastLongevity (age >90th survival percentile)Inter,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastLongevity (age >90th survival percentile)p_value,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastLongevity (age >90th survival percentile)FDR,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastLongevity (age >90th survival percentile)FDR_all_testable,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastLongevity (age >99th survival percentile)Inter,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastLongevity (age >99th survival percentile)p_value,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastLongevity (age >99th survival percentile)FDR,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastLongevity (age >99th survival percentile)FDR_all_testable,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastParental lifespanInter,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastParental lifespanp_value,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastParental lifespanFDR,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted FibroblastParental lifespanFDR_all_testable,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Fibroblast__all/hypergeom_all.csv.gz,1e-08
+"Catalog reference BH ('Endothelial__all',)",True,4.8377968298041196e-14,6252,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+"Catalog all-testable BH ('Endothelial__all',)",True,3.979039320256561e-13,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog label coverage Endothelial,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog HG Endothelial,True,1.1102230246251565e-16,6252,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog sensitivity HG Endothelial,True,1.1102230246251565e-16,54745,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted EndothelialEpigenetic age acceleration in alcohol use disorderInter,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted EndothelialEpigenetic age acceleration in alcohol use disorderp_value,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted EndothelialEpigenetic age acceleration in alcohol use disorderFDR,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted EndothelialEpigenetic age acceleration in alcohol use disorderFDR_all_testable,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted EndothelialLongevity (100 years and older)Inter,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted EndothelialLongevity (100 years and older)p_value,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted EndothelialLongevity (100 years and older)FDR,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Catalog plotted EndothelialLongevity (100 years and older)FDR_all_testable,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/Endothelial__all/hypergeom_all.csv.gz,1e-08
+Shared blood-trait genes,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood-trait displayed genes,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene HECTD4PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene HECTD4PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene HECTD4PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FADS2PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FADS2PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FADS2PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene COBLL1PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene COBLL1PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene COBLL1PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene ARL17BPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene ARL17BPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene ARL17BPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene ADMPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene ADMPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene ADMPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FADS1PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FADS1PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FADS1PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene SAP25PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene SAP25PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene SAP25PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene TMEM258PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene TMEM258PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene TMEM258PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FCGRTPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FCGRTPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FCGRTPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene NT5DC2PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene NT5DC2PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene NT5DC2PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene NUTF2PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene NUTF2PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene NUTF2PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FLNBPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FLNBPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene FLNBPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene MYH9PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene MYH9PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene MYH9PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene STMN1PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene STMN1PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene STMN1PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene RPL13APUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene RPL13APUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene RPL13APUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene YIPF3PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene YIPF3PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene YIPF3PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene NT5C2PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene NT5C2PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene NT5C2PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene SNRPD2PUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene SNRPD2PUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+Blood gene SNRPD2PUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/D_all_shared_genes.csv,1e-08
+MW probability effect,True,0.0,8,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Measured MW SC_G_294,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/F_displayed_gene_statistics.csv,1e-08
+MW plotted q SC_G_294,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Measured MW SC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/F_displayed_gene_statistics.csv,1e-08
+MW plotted q SC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Measured MW SC_G_704,True,3.3881317890172014e-21,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/F_displayed_gene_statistics.csv,1e-08
+MW plotted q SC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTSC_G_662,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTSC_G_680,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTSC_G_704,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTSC_G_706,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Pardinas2018.SCZ,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Vuckovic2020.eo,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Vuckovic2020.hct,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Vuckovic2020.hgb,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Vuckovic2020.hlr,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Vuckovic2020.hlr_p,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Vuckovic2020.mcv,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Vuckovic2020.rbc,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Vuckovic2020.ret,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_Yengo2018.Height,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__allPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__allPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__eFibroPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__eFibroPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Fibroblast__MyfibroPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Fibroblast__MyfibroPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__allPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__allPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__ArtECPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__ArtECPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__CapECPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__CapECPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__VenECPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__VenECPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape HG Endothelial__EndoMTPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Landscape MW Endothelial__EndoMTPUB_ieu-a-1239,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/source_data/E_MW_lineage_effects.csv,1e-08
+Supp1 Recall,True,1.1102230246251565e-16,3024,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/benchmark_metrics.csv,1e-08
+Supp1 Accuracy,True,1.1102230246251565e-16,3024,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/benchmark_metrics.csv,1e-08
+Supp1 Precision,True,1.1102230246251565e-16,3024,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/benchmark_metrics.csv,1e-08
+Supp1 F1,True,1.1102230246251565e-16,3024,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/benchmark_metrics.csv,1e-08
+Supp2 HUSCHEndothelialDEG(like)difference_pp,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHEndothelialDEG(like)predicted_to_reference_ratio,True,2.220446049250313e-16,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHEndothelialDEG(only)difference_pp,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHEndothelialDEG(only)predicted_to_reference_ratio,True,2.220446049250313e-16,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHEndothelialMarkerdifference_pp,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHEndothelialMarkerpredicted_to_reference_ratio,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHFibroblastDEG(like)difference_pp,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHFibroblastDEG(like)predicted_to_reference_ratio,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHFibroblastDEG(only)difference_pp,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHFibroblastDEG(only)predicted_to_reference_ratio,True,2.220446049250313e-16,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHFibroblastMarkerdifference_pp,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 HUSCHFibroblastMarkerpredicted_to_reference_ratio,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHEndothelialDEG(like)difference_pp,True,1.7763568394002505e-15,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHEndothelialDEG(like)predicted_to_reference_ratio,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHEndothelialDEG(only)difference_pp,True,1.7763568394002505e-15,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHEndothelialDEG(only)predicted_to_reference_ratio,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHEndothelialMarkerdifference_pp,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHEndothelialMarkerpredicted_to_reference_ratio,True,1.1102230246251565e-16,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHFibroblastDEG(like)difference_pp,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHFibroblastDEG(like)predicted_to_reference_ratio,True,2.220446049250313e-16,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHFibroblastDEG(only)difference_pp,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHFibroblastDEG(only)predicted_to_reference_ratio,True,2.220446049250313e-16,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHFibroblastMarkerdifference_pp,True,8.881784197001252e-16,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Supp2 TISCHFibroblastMarkerpredicted_to_reference_ratio,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/1.data_filtering/data/supp_fig2/proportion_comparison.csv,1e-08
+Table S1 Fibroblast rows,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppTable/supp_table1_validation.json,1e-08
+Table S1 Endothelial rows,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppTable/supp_table1_validation.json,1e-08
 Drug export rows,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/all_drug_signature_tests.csv,1e-08
 Drug ineligible rows,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/all_drug_signature_tests.csv,1e-08
 Drug test count,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/all_drug_signature_tests.csv,1e-08
@@ -360,39 +775,39 @@ Robust Endothelial__EndoMT_CFD_pan,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/Drug/d
 Robust Endothelial__CapEC_ESAM_pan,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/all_drug_signature_tests.csv,1e-08
 Robust Endothelial__ArtEC_ABCB1_brain,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/all_drug_signature_tests.csv,1e-08
 Robust Endothelial__ArtEC_LDB2_pan,True,0.0,1,<PROJECT_ROOT>/F5_durg_gwas/Drug/drug_response/tables/all_drug_signature_tests.csv,1e-08
-Case E N_cell_lines,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/E_measured_cell_line_points.csv,1e-08
-Case E N_lineages,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/E_measured_cell_line_points.csv,1e-08
-Case E Pearson_r,True,8.326672684688674e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/E_measured_cell_line_points.csv,1e-08
-Case E P_value,True,2.6469779601696886e-23,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/E_measured_cell_line_points.csv,1e-08
-Case E Lineage_adjusted_r,True,5.551115123125783e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/E_measured_cell_line_points.csv,1e-08
-Case E Spearman_rho,True,8.326672684688674e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/E_measured_cell_line_points.csv,1e-08
-Case E Fisher CI,True,1.1102230246251565e-16,2,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/E_measured_cell_line_points.csv,1e-08
-Case E adjusted df,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/E_measured_cell_line_points.csv,1e-08
-Case E adjusted P,True,1.2197274440461925e-19,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/E_measured_cell_line_points.csv,1e-08
 Case F N_cell_lines,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
 Case F N_lineages,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
-Case F Pearson_r,True,5.551115123125783e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
-Case F P_value,True,3.0292258760486853e-27,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
-Case F Lineage_adjusted_r,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
-Case F Spearman_rho,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
-Case F Fisher CI,True,8.326672684688674e-17,2,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
+Case F Pearson_r,True,8.326672684688674e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
+Case F P_value,True,2.6469779601696886e-23,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
+Case F Lineage_adjusted_r,True,5.551115123125783e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
+Case F Spearman_rho,True,8.326672684688674e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
+Case F Fisher CI,True,1.1102230246251565e-16,2,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
 Case F adjusted df,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
-Case F adjusted P,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
+Case F adjusted P,True,1.2197274440461925e-19,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/F_measured_cell_line_points.csv,1e-08
 Case G N_cell_lines,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
 Case G N_lineages,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
-Case G Pearson_r,True,1.942890293094024e-16,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
-Case G P_value,True,1.2685165418080402e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
-Case G Lineage_adjusted_r,True,2.7755575615628914e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
-Case G Spearman_rho,True,5.551115123125783e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
-Case G Fisher CI,True,1.8041124150158794e-16,2,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
+Case G Pearson_r,True,5.551115123125783e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
+Case G P_value,True,3.0292258760486853e-27,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
+Case G Lineage_adjusted_r,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
+Case G Spearman_rho,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
+Case G Fisher CI,True,8.326672684688674e-17,2,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
 Case G adjusted df,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
-Case G adjusted P,True,9.389190813724468e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
+Case G adjusted P,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/G_measured_cell_line_points.csv,1e-08
 Case H N_cell_lines,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
 Case H N_lineages,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
-Case H Pearson_r,True,5.551115123125783e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
-Case H P_value,True,6.776263578034403e-21,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
-Case H Lineage_adjusted_r,True,8.326672684688674e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
-Case H Spearman_rho,True,8.326672684688674e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
-Case H Fisher CI,True,8.326672684688674e-17,2,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
+Case H Pearson_r,True,1.942890293094024e-16,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
+Case H P_value,True,1.2685165418080402e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
+Case H Lineage_adjusted_r,True,2.7755575615628914e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
+Case H Spearman_rho,True,5.551115123125783e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
+Case H Fisher CI,True,1.8041124150158794e-16,2,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
 Case H adjusted df,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
-Case H adjusted P,True,4.469623456071492e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
+Case H adjusted P,True,9.389190813724468e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/H_measured_cell_line_points.csv,1e-08
+Case I N_cell_lines,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/I_measured_cell_line_points.csv,1e-08
+Case I N_lineages,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/I_measured_cell_line_points.csv,1e-08
+Case I Pearson_r,True,5.551115123125783e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/I_measured_cell_line_points.csv,1e-08
+Case I P_value,True,6.776263578034403e-21,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/I_measured_cell_line_points.csv,1e-08
+Case I Lineage_adjusted_r,True,8.326672684688674e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/I_measured_cell_line_points.csv,1e-08
+Case I Spearman_rho,True,8.326672684688674e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/I_measured_cell_line_points.csv,1e-08
+Case I Fisher CI,True,8.326672684688674e-17,2,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/I_measured_cell_line_points.csv,1e-08
+Case I adjusted df,True,0.0,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/I_measured_cell_line_points.csv,1e-08
+Case I adjusted P,True,4.469623456071492e-17,1,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig5/source_data/I_measured_cell_line_points.csv,1e-08

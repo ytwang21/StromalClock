@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "layout": [
+    {
+      "panel": "A",
+      "cohort": "TISCH",
+      "n_datasets": 24,
+      "datasets": [
+        "BCC_GSE123813_aPD1",
+        "BCC_GSE141526",
+        "BLCA_GSE130001",
+        "BRCA_EMTAB8107",
+        "BRCA_GSE114727_inDrop",
+        "CHOL_GSE142784",
+        "CRC_EMTAB8107",
+        "CRC_GSE166555",
+        "ESCA_GSE173950",
+        "HNSC_GSE103322",
+        "LSCC_GSE150321",
+        "MF_GSE165623",
+        "MF_GSE173820",
+        "NSCLC_GSE149655",
+        "NSCLC_GSE153935",
+        "OV_EMTAB8107",
+        "OV_GSE118828",
+        "OV_GSE147082",
+        "OV_GSE151214",
+        "OV_GSE154600",
+        "PAAD_GSE162708",
+        "PCFCL_GSE173820",
+        "PRAD_GSE137829",
+        "SKCM_GSE134388_aPD1"
+      ]
+    },
+    {
+      "panel": "B",
+      "cohort": "HUSCH",
+      "n_datasets": 32,
+      "datasets": [
+        "HU_0106_Bladder_GSE129845",
+        "HU_0107_Bladder_GSE134355",
+        "HU_0108_Bladder_GSE134355",
+        "HU_0132_Cervix_GSE134355",
+        "HU_0150_Esophagus_GSE134355",
+        "HU_0165_Heart_GSE134355",
+        "HU_0175_Small-Intestine_GSE134355",
+        "HU_0176_Small-Intestine_GSE134355",
+        "HU_0180_Large-Intestine_GSE134355",
+        "HU_0202_Kidney_GSE134355",
+        "HU_0218_Lung_GSE134355",
+        "HU_0222_Muscle_GSE143704",
+        "HU_0223_Muscle_GSE134355",
+        "HU_0227_Ovary_GSE118127",
+        "HU_0239_Placenta_GSE134355",
+        "HU_0242_Prostate_GSE145843",
+        "HU_0243_Prostate_GSE134355",
+        "HU_0244_Prostate_GSE117403",
+        "HU_0247_Stomach_GSE134355",
+        "HU_0259_Thyroid_GSE134355",
+        "HU_0260_Thyroid_GSE134355",
+        "HU_0268_Uterus_GSE111976",
+        "HU_0269_Uterus_GSE134355",
+        "HU_0280_Skin_GSE138669",
+        "HU_0303_Adipose_GSE153643",
+        "HU_0321_Bladder_GSE159929",
+        "HU_0326_Heart_GSE159929",
+        "HU_0330_Muscle_GSE159929",
+        "HU_0331_Large-Intestine_GSE159929",
+        "HU_0332_Skin_GSE159929",
+        "HU_0335_Airway_GSE159929",
+        "HU_0377_Prostate_GSE172316"
+      ]
+    }
+  ],
+  "canvas_inches": [
+    33.5,
+    48.4
+  ],
+  "dpi": 300,
+  "text_clipping_count": 0,
+  "text_font_scale": 2.0,
+  "removed_setting_annotations": true,
+  "png_pixels": [
+    10050,
+    14520
+  ],
+  "png_dpi": [
+    299.9994,
+    299.9994
+  ],
+  "pdf_pages": 1,
+  "pdf_fonts_embedded": true,
+  "pdf_font_names": [
+    "/EVICAO+DejaVuSans-Bold",
+    "/BMQQDV+DejaVuSans"
+  ],
+  "pdf_image_xobjects": 0,
+  "source_datasets": 56,
+  "source_lineages": 2,
+  "methods": [
+    "Marker",
+    "DEG(only)",
+    "DEG(like)"
+  ],
+  "comparisons": 336,
+  "ground_truth_fractions": 112,
+  "source_files_unchanged": true,
+  "full_cell_labels_recounted": true,
+  "confusion_matrix_counts_match": true,
+  "no_datasets_excluded": true,
+  "no_threshold_or_score_recalculation": true,
+  "files": {
+    "supp_fig2_filtering strategy validation.pdf": {
+      "bytes": 59414,
+      "sha256": "83999b3a186f8df6e8ead727e8588c3a5f36152e49f08f5eecfd04c3f82706a9"
+    },
+    "supp_fig2_filtering strategy validation.png": {
+      "bytes": 4907802,
+      "sha256": "d23298769286445fac10c21508fca45ef7ff842a51e8af7dcb9b4ad0592409d4"
+    }
+  },
+  "all_font_sizes_exactly_doubled": true,
+  "new_font_sizes_points": [
+    28.0,
+    30.0,
+    34.0,
+    36.0,
+    46.0,
+    48.0,
+    54.0,
+    62.0
+  ],
+  "removed_text_verified": true,
+  "summary_delta_header_overlap": 0
+}

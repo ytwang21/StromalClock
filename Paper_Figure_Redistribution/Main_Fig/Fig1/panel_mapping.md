@@ -1,28 +1,21 @@
-# Panel mapping — 2026-12-14
+# Current Fig1 panels
 
-| Figure      | Previous_panel           | Current_panel   | Content                                                       |
-|:------------|:-------------------------|:----------------|:--------------------------------------------------------------|
-| Fig1        | new                      | A               | Atlas workflow                                                |
-| Fig1        | A                        | B               | Fibroblast general-state UMAP                                 |
-| Fig1        | B                        | C               | Endothelial general-state UMAP                                |
-| Fig1        | C                        | D               | Fibroblast tissue UMAP                                        |
-| Fig1        | D                        | E               | Endothelial tissue UMAP                                       |
-| Fig1        | E                        | F               | Tissue coverage                                               |
-| Fig1        | F                        | G               | Original age-category coverage                                |
-| Fig1        | G                        | H               | Fibroblast markers                                            |
-| Fig1        | H                        | I               | Endothelial markers                                           |
-| Fig1        | new                      | J               | Fibroblast Atlas / External proportions                       |
-| Fig1        | new                      | K               | Endothelial Atlas / External proportions                      |
-| Fig1        | historical I/J           | Supplementary   | Descriptive signatures; removed from main before this task    |
-| Fig2        | A                        | A               | Four-step workflow and exact 14-model zoo                     |
-| Fig2        | B/C                      | B/C             | Fixed-K R² / MAE                                              |
-| Fig2        | D                        | retired         | Old MAD heatmap deleted                                       |
-| Fig2        | E/F                      | D/E             | Final frozen source-clock training fits                       |
-| Fig3 → Fig2 | A                        | Fig2F           | Original external model comparison                            |
-| Fig3        | B                        | A/B             | Stable-feature counts split by lineage                        |
-| Fig3        | C                        | Supplementary   | Curated AgingSets intersections retained                      |
-| Fig3        | F (task also mentions G) | C               | Fresh overall canonical ORA; source figure had six panels A–F |
-| Fig3        | E                        | D               | TF candidates optimized and literature-annotated              |
-| Fig3        | D                        | E               | TF / target context network optimized                         |
+- Fig1A: Fig1A_Atlas_workflow
+- Fig1B: Fig1B_Fibroblast_Celltype_general
+- Fig1C: Fig1C_Endothelial_Celltype_general
+- Fig1D: Fig1D_tissue_summary
+- Fig1E: Fig1E_age_summary
+- Fig1F: Fig1F_Fibroblast_markers
+- Fig1G: Fig1G_Endothelial_markers
+- Fig1H: Fig1H_Fibroblast_Myfibro_age_proportion
+- Fig1I: Fig1I_Fibroblast_eFibro_age_proportion
+- Fig1J: Fig1J_Fibroblast_iFibro_age_proportion
+- Fig1K: Fig1K_Fibroblast_qFibro_age_proportion
+- Fig1L: Fig1L_Endothelial_ArtEC_age_proportion
+- Fig1M: Fig1M_Endothelial_CapEC_age_proportion
+- Fig1N: Fig1N_Endothelial_VenEC_age_proportion
+- Fig1O: Fig1O_Endothelial_EndoMT_age_proportion
+- Fig1P: Fig1P_Endothelial_MCs_age_proportion
+- Fig1Q: Fig1Q_Endothelial_LEC_age_proportion
 
-Current panel paths and physical dimensions are listed in `panel_index.csv`. Historical snapshots are in `archive_20261214/`; archived code and result bundles retain their historical labels.
+Original D/E tissue UMAPs: ../../ExtendedFig/ (unchanged). Legacy standalone full / 30–90 sheets remain separate and are not included in the main-panel index.

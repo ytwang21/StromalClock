@@ -1,0 +1,79 @@
+{
+  "Fibroblast": {
+    "Marker": [
+      "COL1A1",
+      "COL1A2",
+      "COL3A1",
+      "COL6A1",
+      "IL6",
+      "MCAM",
+      "MMP2",
+      "MYL9",
+      "MYLK",
+      "PDGFA"
+    ],
+    "DEG(only)": [
+      "DCN",
+      "COL1A2",
+      "LUM",
+      "MGP",
+      "COL1A1",
+      "COL3A1",
+      "CALD1",
+      "IGFBP7",
+      "COL6A2",
+      "SPARC"
+    ],
+    "DEG(like)": [
+      "DCN",
+      "COL1A2",
+      "LUM",
+      "IGFBP7",
+      "MGP",
+      "CALD1",
+      "COL3A1",
+      "COL1A1",
+      "SPARC",
+      "TAGLN"
+    ]
+  },
+  "Endothelial": {
+    "Marker": [
+      "PECAM1",
+      "VWF",
+      "CHGB",
+      "CD144",
+      "CDH5",
+      "KDR",
+      "FLK1",
+      "CD54",
+      "CD105",
+      "CD62E",
+      "SELE"
+    ],
+    "DEG(only)": [
+      "GNG11",
+      "IFI27",
+      "TM4SF1",
+      "RAMP2",
+      "IGFBP7",
+      "SPARCL1",
+      "IFITM3",
+      "VWF",
+      "PECAM1",
+      "B2M"
+    ],
+    "DEG(like)": [
+      "GNG11",
+      "IGFBP7",
+      "IFI27",
+      "RAMP2",
+      "SPARCL1",
+      "TM4SF1",
+      "IFITM3",
+      "PECAM1",
+      "VWF",
+      "B2M"
+    ]
+  }
+}

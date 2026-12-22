@@ -9,9 +9,11 @@ project and its separately governed inputs; this is a publication/export helper.
 from pathlib import Path
 import argparse,csv,gzip,hashlib,json,re,shutil
 import pandas as pd
+from urllib.parse import quote
+import pymupdf
 
 ROOT=Path(__file__).resolve().parents[1]
-DATE='2026-12-17'
+DATE='2026-12-22'
 EXCLUSIONS=['VenEC_CLU_eye_audit','F3_features/Age10_20_audit_20261117']
 NAMES={1:'Fig1_StromalAtlas_main',2:'Fig2_StromalClock_ModelPerformance',3:'Fig3',4:'Fig4',5:'Fig5'}
 TITLES={1:'Human stromal atlas and exploratory age composition',2:'StromalClock overview and chronological-age performance',3:'Stable features and functional/regulatory context',4:'Genetic trait context',5:'Measured cancer-cell drug-response associations'}
@@ -27,7 +29,7 @@ def relative(p,project):
   except ValueError:return re.sub(r'/(?:fs|data)/home/[^/]+/','<external-project>/',str(p))
 def clean(text,project):
  for base,label in [(str(project.resolve()),'<PROJECT_ROOT>'),(str(project.parent.resolve()),'<PROJECT_PARENT>')]:text=text.replace(base,label)
- return re.sub(r'/(?:fs|data)/home/[^/]+/','<external-project>/',text)
+ return re.sub(r'/(?:fs|data|mnt/Mercury)/home/[^/]+/','<external-project>/',text)
 def exported(src,dst,project,kind=None):
  src=Path(src);dst=ROOT/dst;assert src.is_file(),src
  assert not any(x in str(src) for x in EXCLUSIONS)
@@ -53,7 +55,9 @@ def main():
  # Preserve prior asset receipts so historical artifacts remain checksum-verifiable.
  old=pd.read_csv(ROOT/'audit/released_assets.csv').fillna('')
  previous=json.loads((ROOT/'audit/current_release.json').read_text())
- if previous.get('date')!=DATE:write(Path('audit/historical_release_20261125.json'),json.dumps(previous,indent=2))
+ if previous.get('date')!=DATE:
+  history=ROOT/('audit/historical_release_'+previous['date'].replace('-','')+'.json')
+  if not history.exists():write(history.relative_to(ROOT),json.dumps(previous,indent=2))
  for n in range(1,6):
   folder=r/'Main_Fig'/f'Fig{n}'
   for src in sorted(folder.rglob('*')):
@@ -75,9 +79,7 @@ The source PNG/PDF bytes are copied unchanged. Independent panels and available 
 
 {clean(caption,p)}
 ''')
- # Figure 3 uses a source caption filename different from the other composites.
- src=r/'Main_Fig/Fig3/Fig3_legend_and_methods.md'
- exported(src,Path('Paper_Figure_Redistribution/Main_Fig/Fig3/figure_caption.md'),p)
+ # Keep the current Figure 3 caption; the similarly named older caption is historical.
  for src in sorted((r/'code').rglob('*.py')):
   if '__pycache__' not in str(src):exported(src,Path('Paper_Figure_Redistribution/code')/src.relative_to(r/'code'),p)
  for src in sorted((r/'data').iterdir()):
@@ -85,6 +87,9 @@ The source PNG/PDF bytes are copied unchanged. Independent panels and available 
    exported(src,Path('Paper_Figure_Redistribution/data')/src.name,p)
  for name in ['color_map_lineage.json','color_map_celltype_general.json','color_map_celltype.json']:
   exported(r/name,Path('Paper_Figure_Redistribution')/name,p)
+ # Retain the tissue UMAPs moved out of the current Figure 1 panel sequence.
+ for src in sorted((r/'ExtendedFig').glob('*')):
+  if src.suffix in ['.png','.pdf']:exported(src,Path('Paper_Figure_Redistribution/ExtendedFig')/src.name,p)
  # Exact aggregate support for Figures 1 and 2; no sample/cell predictions.
  atlas=p/'F1_StromalAtlas/results/fig1_20261103_v2'
  for lin in ['fibro','endo']:
@@ -100,8 +105,70 @@ The source PNG/PDF bytes are copied unchanged. Independent panels and available 
    exported(folder/name,Path(f'StromalClock_Rebenchmark_2026/tables/{short}/current_performance_first')/name,p)
   exported(b/sub/'enrichment/provided_gene_sets_cleaned.json',Path(f'Paper_Figure_Redistribution/Main_Fig/Fig3/source_data/{short}_aging_sets_cleaned.json'),p)
  # Complete aggregate correction families make public statistical checks reproducible.
- for rel in ['GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz','GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz','Drug/drug_response/tables/all_drug_signature_tests.csv']:
+ for rel in ['GWAS/tables/gwas_enrichment/all_results.csv.gz','Drug/drug_response/tables/all_drug_signature_tests.csv'] + [f'GWAS/tables/expanded_traits/GWASCatalog/by_gene_set/{lin}__all/hypergeom_all.csv.gz' for lin in ['Fibroblast','Endothelial']]:
   exported(p/'F5_durg_gwas'/rel,Path('F5_durg_gwas')/rel,p)
+ # Current supporting figures: preserve original masters; allow only aggregate inputs.
+ supplementary=[]
+ sf=r/'SuppFig'
+ folders=[sf/'1.data_filtering',sf/'2.batch correction_celltype annotation/batch correction',sf/'2.batch correction_celltype annotation/celltype annotation']
+ for folder in folders:
+  for src in sorted(folder.glob('supp_fig*')):
+   if src.suffix not in ['.png','.pdf']:continue
+   rel=Path('Paper_Figure_Redistribution/SuppFig')/src.relative_to(sf)
+   exported(src,rel,p)
+   n=int(re.search(r'supp_fig(\d+)',src.name)[1])
+   supplementary.append(dict(figure='S'+str(n),figure_file=str(rel),sha256=digest(src),source_project_file=relative(src,p),edition=DATE))
+   if src.suffix=='.pdf':
+    # A bounded overview is derived from the vector PDF; never replace the masters.
+    dst=ROOT/f'Paper_Figure_Redistribution/SuppFig/previews/S{n}.png';dst.parent.mkdir(parents=True,exist_ok=True)
+    with pymupdf.open(src) as doc:
+     page=doc[0];scale=min(1800/page.rect.width,6000/page.rect.height)
+     page.get_pixmap(matrix=pymupdf.Matrix(scale,scale),alpha=False).save(dst)
+  for src in folder.glob('*.md'):
+   if src.name!='README.md':exported(src,Path('Paper_Figure_Redistribution/SuppFig')/src.relative_to(sf),p)
+  for src in sorted((folder/'code').glob('*.py')):exported(src,Path('Paper_Figure_Redistribution/SuppFig')/src.relative_to(sf),p)
+  data=folder/('data' if folder==folders[0] else 'source_data')
+  for src in sorted(data.rglob('*')):
+   if not src.is_file() or src.suffix not in ['.csv','.json']:continue
+   if any(x in src.name for x in ['matched_sample','plot_data_metadata','cleanup','palette']):continue
+   exported(src,Path('Paper_Figure_Redistribution/SuppFig')/src.relative_to(sf),p)
+ pd.DataFrame(supplementary).to_csv(ROOT/'audit/supplementary_figure_manifest.csv',index=False)
+ lines=['# Supporting figures — 22 December 2026','', 'Original PNG/PDF bytes are preserved. Previews are bounded PDF-derived overviews; use the PDF to inspect small labels. S1 is a long figure (original PNG approximately 85 MB).', '']
+ for n in range(1,5):
+  items=[x for x in supplementary if x['figure']=='S'+str(n)]
+  lines += [f'## Figure S{n}',f'![Figure S{n} overview](previews/S{n}.png)',' · '.join('['+Path(x['figure_file']).suffix[1:].upper()+']('+quote(str(Path(x['figure_file']).relative_to('Paper_Figure_Redistribution/SuppFig')),safe='/')+')' for x in items),'']
+ lines+=['[Methods and interpretation](../../docs/results/Supporting_Figures_and_Methods.md) · [Hash manifest](../../audit/supplementary_figure_manifest.csv) · [Main figures](../Main_Fig/README.md)', '', 'Per-cell caches, matrices, matched cell-ID lists and individual clinical sample metadata are not bundled.']
+ write(Path('Paper_Figure_Redistribution/SuppFig/README.md'),'\n'.join(lines))
+ # Metadata completeness is public aggregate evidence; the sample-level workbook stays local.
+ exported(r/'SuppTable/supp_table1_validation.json',Path('Paper_Figure_Redistribution/SuppTable/supp_table1_validation.json'),p)
+ meta=json.loads((r/'SuppTable/supp_table1_validation.json').read_text());rows=[]
+ for lin,values in meta['summary'].items():
+  for field,value in values['NR_by_field'].items():rows.append(dict(lineage=lin,field=field,missing_rows=value,recorded_sample_rows=values['atlas_samples']))
+ (ROOT/'Paper_Figure_Redistribution/SuppTable').mkdir(exist_ok=True)
+ pd.DataFrame(rows).to_csv(ROOT/'Paper_Figure_Redistribution/SuppTable/metadata_completeness.csv',index=False)
+ write(Path('Paper_Figure_Redistribution/SuppTable/README.md'),'# Table S1 — public aggregate companion\n\n[Coverage and validation receipt](supp_table1_validation.json) · [Metadata completeness](metadata_completeness.csv). The source sample-level XLSX/TSVs remain local; their hashes are in the validation receipt. The public companion reports coverage and missingness, not individual sample metadata. There are 941 distinct GSE studies, with 655 shared between lineage collections. Recorded sample labels are not verified unique people.')
+ support=(m/'10_Supplementary_Methods_and_Notes.md').read_text()
+ support=re.sub(r'Authors and affiliations:.*\n','',support)
+ support=support.replace('## Table S1. Accession-Level Atlas Metadata','## Table S1. Aggregate Atlas Metadata Companion')
+ a=support.index('The accompanying source workbook');z=support.index('## Prediction-Protocol Notes',a)
+ support=support[:a]+'The source sample-level workbook remains local. The [public aggregate companion](../../Paper_Figure_Redistribution/SuppTable/README.md) reports recorded sample counts, study coverage and metadata completeness; its validation receipt preserves source workbook hashes. The 848/748 study lists overlap in 655 GSEs and have a union of 941. Recorded samples are not verified unique donors.\n\n'+support[z:]
+ support=support.replace('GSM6797217','one source library')
+ for n in range(1,5):support=support.replace('{{SUPPFIG_'+str(n)+'}}',f'[Figure S{n}: full-resolution originals and preview](../../Paper_Figure_Redistribution/SuppFig/README.md)')
+ write(Path('docs/results/Supporting_Figures_and_Methods.md'),clean(support,p))
+ # Prune obsolete files only within managed current main-figure directories.
+ allowed=set(ASSETS)
+ for n in range(1,6):
+  folder=ROOT/f'Paper_Figure_Redistribution/Main_Fig/Fig{n}'
+  for oldfile in folder.rglob('*'):
+   if oldfile.is_file() and str(oldfile.relative_to(ROOT)) not in allowed and oldfile.name not in ['README.md','evidence_registry.csv']:
+    oldfile.unlink()
+ # Old aggregate GWAS files are replaced by the newly defined families above.
+ for rel in ['F5_durg_gwas/GWAS/tables/expanded_traits/GWASCatalog/all_results.csv.gz','F5_durg_gwas/GWAS/tables/gwas_enrichment/sc2GWAS_all_results.csv.gz']:
+  target=ROOT/rel
+  if target.is_file():target.unlink()
+ # Archive executed analysis algorithms as reviewed source snapshots.
+ for rel in ['F5_durg_gwas/GWAS/run_gwas.py','F5_durg_gwas/GWAS/fetch_expanded_traits.py','F5_durg_gwas/GWAS/validate_outputs.py','F5_durg_gwas/Drug/drug_response/run_drug_response.py','F5_durg_gwas/Drug/drug_response/plot_integrated_drug_response.py','F3_ds_analysis/F3_analysis/Top5_SourceNonzero_Fig4_cg/run_top5_source_fig4.py','F3_ds_analysis/F3_analysis/Top5_SourceNonzero_Fig4_cg/lisa_worker.py']:
+  exported(p/rel,Path('source_snapshots')/rel,p)
  # Compatibility URLs now point to current artwork, not the obsolete November overview.
  for src,dests in [(r/'Main_Fig/Fig2/panels/Fig2A_workflow.png',['docs/assets/StromalClock_Workflow_V6.png','F2_ModelPerformance/figures/StromalClock_Workflow_V6.png']), (r/'Main_Fig/Fig1/Fig1_StromalAtlas_main.png',['F1_StromalAtlas/figures/Fig1_StromalAtlas_main.png']), (r/'Main_Fig/Fig1/Fig1_StromalAtlas_main.pdf',['F1_StromalAtlas/figures/Fig1_StromalAtlas_main.pdf']), (r/'Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.png',['F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.png']), (r/'Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.pdf',['F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.pdf'])]:
   for dst in dests:exported(src,Path(dst),p)
@@ -120,15 +187,15 @@ The source PNG/PDF bytes are copied unchanged. Independent panels and available 
   original=row['source'];pub=MAPPING.get(str(Path(original).resolve()),'');kind='exact exported aggregate table'
   if not pub and 'predictions.csv' in original:
    pub='Paper_Figure_Redistribution/Main_Fig/Fig2/source_data/'+('ElasticNet_final_fit_metrics.csv' if 'final_fit_predictions' in original else 'external_metrics_long.csv');kind='public aggregate; pair-level recalculation recorded locally, clinical sample predictions not exported'
-  registry.append(dict(claim_id=row['evidence_id'],figure=f"Figure {row['figure']}",claim=row['claim'],value=row['value'],source_project_file=relative(original,p),public_evidence_file=pub,selector=row['selector'],scope=row['interpretation'],support_type=kind if pub else 'local-source receipt only',source_sha256=log.loc[original,'sha256'] if original in log.index else ''))
+  registry.append(dict(claim_id=row['evidence_id'],figure=f"Figure {row['figure']}",claim=row['claim'],value=clean(str(row['value']),p),source_project_file=relative(original,p),public_evidence_file=pub,selector=row['selector'],scope=row['interpretation'],support_type=kind if pub else 'local-source receipt only',source_sha256=log.loc[original,'sha256'] if original in log.index else ''))
  reg=pd.DataFrame(registry);reg.to_csv(ROOT/'evidence/evidence_registry.csv',index=False);reg.to_csv(ROOT/'audit/claim_to_evidence_report.csv',index=False)
  for name in ['numeric_and_statistical_checks.csv','manuscript_numeric_consistency.csv','references_verified.csv','content_read_log.csv','file_inventory.csv','figure_inventory.csv']:
   exported(m/name,Path('audit')/name,p)
  receipt=json.loads((m/'audited_results.json').read_text());receipt.pop('table_summaries',None);write(Path('audit/local_scientific_audit.json'),clean(json.dumps(receipt,indent=2),p))
- # Recheck all registered source inputs; only Figure-2 text should differ from the 16 December audit.
+ # Recheck every registered source input against the current local scientific audit.
  recheck=[]
  for path,row in log.iterrows():
-  src=Path(path);h=digest(src);recheck.append(dict(source_project_file=relative(src,p),previous_sha256=row.sha256,current_sha256=h,changed=h!=row.sha256))
+  src=Path(path);h=digest(src);recheck.append(dict(source_project_file=relative(src,p),previous_sha256=row.sha256,current_sha256=h,changed=h!=row.sha256,role='background runtime status' if '/full_atlas/' in path and src.name.endswith('status.json') else 'scientific evidence or documentation'))
  pd.DataFrame(recheck).to_csv(ROOT/'audit/source_recheck.csv',index=False)
  # Results text follows the reviewed manuscript; figure links are added for GitHub navigation.
  for n,name in [(1,'StromalAtlas'),(2,'ClockPerformance_CellAge'),(3,'StableFeatures_Mechanisms')]:
@@ -156,7 +223,7 @@ The source PNG/PDF bytes are copied unchanged. Independent panels and available 
  for n in range(1,6):
   subset=reg[reg.figure.eq(f'Figure {n}')];target=ROOT/f'Paper_Figure_Redistribution/Main_Fig/Fig{n}/evidence_registry.csv';subset.to_csv(target,index=False)
  # Merge current asset receipts into historical receipts. Every overwritten path gets a new hash.
- merged={x['repository_file']:x for x in old.to_dict('records')};merged.update(ASSETS)
+ merged={x['repository_file']:x for x in old.to_dict('records') if (ROOT/x['repository_file']).is_file()};merged.update(ASSETS)
  # Newly generated public documents/tables are registered after Word/PDF building by finalize_release.py.
  pd.DataFrame(merged.values()).fillna('').to_csv(ROOT/'audit/released_assets.csv',index=False)
  for module,num in [('F1_StromalAtlas',1),('F2_ModelPerformance',2),('F3_ds_analysis',3)]:
@@ -179,7 +246,11 @@ Other files retained in this module, including older tables, extended figures an
 
 ![Figure 4](../../Paper_Figure_Redistribution/Main_Fig/Fig4/Fig4.png)
 
-[Panels, caption and selected source tables](../../Paper_Figure_Redistribution/Main_Fig/Fig4/README.md). Complete aggregate Catalog and scored-GWAS testing families are under tables/. The Catalog release is 8 December 2026. Reported labels are dependent; FADS2 occurs in 1,622/1,629 significant iFibro labels. No explicit aging-related comparison meets all-testable q<0.05. Positional annotation does not establish causal genes or a stromal site of action.
+[Panels, caption and measured source tables](../../Paper_Figure_Redistribution/Main_Fig/Fig4/README.md). The current reference-mode display uses q ≤ 0.25 across 16 gene sets and 830 precomputed scored-GWAS datasets (784 sc2GWAS and 46 public MAGMA tables); no new MAGMA calculation was performed. Complete scored-GWAS families and the two global Catalog families supporting panel G are exported under tables/.
+
+Reference hypergeometric tests use the full input query and omit zero-overlap tests from BH. FDR_all_testable additionally restricts queries to the measured background and includes all eligible tests. These definitions change both query construction and multiplicity, so their q values are not interchangeable. Direct aging-related Catalog results shown in G are exploratory; none meets all-testable q < 0.05. Positional mapping does not identify causal genes or a stromal site of action.
+
+Panel C retains saved aggregate results for SC_G_706 and SC_G_680; the original raw score tables were unavailable at the current audit. See C_selected_GWAS_coverage.csv for this reproducibility limitation. Older iFibro/FADS2 display files are historical and are not the current Figure 4 claim.
 ''')
  write(Path('F5_durg_gwas/Drug/README.md'),'''# Current Figure 5 — external cancer-cell drug response
 
@@ -187,7 +258,7 @@ Other files retained in this module, including older tables, extended figures an
 
 [Panels, caption and selected source tables](../../Paper_Figure_Redistribution/Main_Fig/Fig5/README.md). Complete aggregate correlations are in drug_response/tables/. Twelve unsigned signatures are evaluated against 1,501 eligible profiles: 18,012 tests and 56 robust profile–signature pairs. Fifty-four drug names are displayed using a fixed representative batch per drug. Export rows with fewer than 30 cell lines have missing P values and are not tests. CCLE/PRISM cancer-cell associations do not validate efficacy or rejuvenation in normal stromal cells. Public ModelID rows refer to cancer cell lines, not human cohort participants.
 ''')
- release=dict(date=DATE,edition='current five-figure paper redistribution',figure_count=5,modules=['F1_StromalAtlas','F2_ModelPerformance','F3_ds_analysis','F5_durg_gwas/GWAS','F5_durg_gwas/Drug','StromalClock_Rebenchmark_2026','CellAge_Exploration'],evidence_records=len(reg),source_reads_reverified=len(log),local_statistical_checks=receipt['checks'],exclusions=EXCLUSIONS,raw_clinical_predictions_exported=False,full_unsubmitted_manuscript_exported=False,source_figure_bytes_preserved=True,current_feature_counts=[724,375],unique_gene_counts=[662,360],model_families=14,previous_release_commit='c09c390479d2340a3438c4ccf2f1c9f5c591a900')
+ release=dict(date=DATE,edition='current five-figure paper redistribution',figure_count=5,modules=['F1_StromalAtlas','F2_ModelPerformance','F3_ds_analysis','F5_durg_gwas/GWAS','F5_durg_gwas/Drug','StromalClock_Rebenchmark_2026','CellAge_Exploration'],evidence_records=len(reg),source_reads_reverified=len(log),local_statistical_checks=receipt['checks'],exclusions=EXCLUSIONS,raw_clinical_predictions_exported=False,full_unsubmitted_manuscript_exported=False,source_figure_bytes_preserved=True,current_feature_counts=[724,375],unique_gene_counts=[662,360],model_families=14,previous_release_commit='be5a85d21f7bdb0c527ebdcd1cf93cf5cec1e917',supplementary_figure_count=4,table_s1_scope='aggregate coverage and metadata completeness only')
  write(Path('audit/current_release.json'),json.dumps(release,indent=2))
  print(json.dumps(dict(current_export_assets=len(ASSETS),evidence_records=len(reg),masters=len(fig),scope='five figures; aggregate-only evidence'),indent=2))
 

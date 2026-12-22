@@ -1,0 +1,83 @@
+text,before_pt,after_pt
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+*,21.0,36.0
+Fibroblast,18.0,36.0
+Fibroblast,18.0,36.0
+eFibro,18.0,36.0
+eFibro,18.0,36.0
+Myfibro,18.0,36.0
+Myfibro,18.0,36.0
+Endothelial,18.0,36.0
+Endothelial,18.0,36.0
+ArtEC,18.0,36.0
+ArtEC,18.0,36.0
+CapEC,18.0,36.0
+CapEC,18.0,36.0
+VenEC,18.0,36.0
+VenEC,18.0,36.0
+EndoMT,18.0,36.0
+EndoMT,18.0,36.0
+Schizophrenia¹,18.0,36.0
+Schizophrenia¹,18.0,36.0
+Hematocrit¹,18.0,36.0
+Hematocrit¹,18.0,36.0
+Hemoglobin¹,18.0,36.0
+Hemoglobin¹,18.0,36.0
+Reticulocyte count¹,18.0,36.0
+Reticulocyte count¹,18.0,36.0
+HLR count¹,18.0,36.0
+HLR count¹,18.0,36.0
+HLR percentage¹,18.0,36.0
+HLR percentage¹,18.0,36.0
+Eosinophil count¹,18.0,36.0
+Eosinophil count¹,18.0,36.0
+MCV¹,18.0,36.0
+MCV¹,18.0,36.0
+Red blood cell count¹,18.0,36.0
+Red blood cell count¹,18.0,36.0
+Height¹,18.0,36.0
+Height¹,18.0,36.0
+Risk taking,18.0,36.0
+Risk taking,18.0,36.0
+Baldness,18.0,36.0
+Baldness,18.0,36.0
+High blood pressure,18.0,36.0
+High blood pressure,18.0,36.0
+Years of schooling¹,18.0,36.0
+Years of schooling¹,18.0,36.0
+Fluid intelligence test,18.0,36.0
+Fluid intelligence test,18.0,36.0
+C,31.0,62.0
+Fibroblast,20.0,40.0
+Endothelial,20.0,40.0
+"¹ Public
+MAGMA",18.0,36.0
+Gene overlap q ≤ 0.25,18.0,36.0
+Gene scores q ≤ 0.25,18.0,36.0

@@ -1,0 +1,23 @@
+{
+  "recorded": "2026-12-19T19:46:06.962083+08:00",
+  "user_confirmed": {
+    "formal_benchmark_methods": [
+      "Scanorama",
+      "BBKNN"
+    ],
+    "attempted_but_not_formally_benchmarked": [
+      "scPoli",
+      "SCALEX"
+    ],
+    "historical_objects_available": false,
+    "historical_figure_may_be_provided": true,
+    "selected_atlas_batch_key": "tissue",
+    "other_keys_historical_benchmark_details": "not recoverable from supplied final objects"
+  },
+  "current_analysis": {
+    "reference": "PCA before-BBKNN graph",
+    "bbknn": "existing matched-subset tissue rerun plus stored full-atlas graph audit",
+    "scanorama": "new tissue integration on the exact same matched cells",
+    "historical_figure_transcription_used": false
+  }
+}

@@ -19,7 +19,7 @@ from scipy.stats import pearsonr
 from scipy.cluster.hierarchy import linkage,leaves_list
 from matplotlib.colors import ListedColormap
 from unified_palette import LINEAGE,GENERAL,FINE,query_color
-import fitz
+import pymupdf as fitz
 HOME=Path(__file__).resolve().parents[1];ROOT=HOME.parent/'F5_durg_gwas/Drug/drug_response'
 OUT=HOME/'Main_Fig/Fig5';DPI=600
 FIB='#B84C55';ENDO='#337CB5';NEUTRAL='#848D96';PALETTE={'Fibroblast':FIB,'Endothelial':ENDO}
@@ -268,4 +268,9 @@ Robust_negative requires query q<0.10, raw-global q<0.10, adjusted-global q<0.10
     print(json.dumps(dict(status='passed',PNG_DPI=DPI,panels=8,selected_drugs=findings['selected_drugs'],shared_global_candidates=findings['global_shared_robust_drugs'],checks=CHECKS),indent=2),flush=True)
     return findings
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    from render_fig4_updated_gwas import add_analysis_workflow
+    if '--workflow-only' in sys.argv:add_analysis_workflow(OUT)
+    else:
+        main()
+        add_analysis_workflow(OUT)

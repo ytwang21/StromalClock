@@ -1,0 +1,17 @@
+gene_set,n_genes,HG_q25,MW_q25,displayed_in_A
+Fibroblast__all,662,255,112,True
+Fibroblast__qFibro,82,0,0,False
+Fibroblast__eFibro,244,199,166,True
+Fibroblast__iFibro,58,0,0,False
+Fibroblast__Myfibro,321,52,7,True
+Fibroblast__Myfibro_FMN1_eye,55,19,1,True
+Fibroblast__Myfibro_ARAP2_brain,34,0,0,False
+Endothelial__all,360,65,0,True
+Endothelial__ArtEC,89,27,2,True
+Endothelial__CapEC,38,1,1,True
+Endothelial__VenEC,101,21,1,True
+Endothelial__LEC,4,0,0,False
+Endothelial__EndoMT,141,3,0,True
+Endothelial__MCs,0,0,0,False
+Endothelial__VenEC_DKK3_eye,64,4,1,True
+Endothelial__ArtEC_ABCB1_brain,32,0,0,False

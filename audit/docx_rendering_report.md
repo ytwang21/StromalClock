@@ -6,11 +6,11 @@ Renderer: **LibreOffice 26.2.7.3 08dfbf04dcac895fc3a8d30dbf5a00de1b9dda5e**. PDF
 
 | Document | Pages | Text blocks | Links | Page bounds | Visual review |
 | --- | ---: | ---: | ---: | --- | --- |
-| [Figure_Legends.docx](../docs/results/Figure_Legends.docx) | 2 | 11/11 | 0/0 | passed | all pages inspected; no clipping or table overflow observed |
-| [Results_Part1_StromalAtlas.docx](../docs/results/Results_Part1_StromalAtlas.docx) | 2 | 11/11 | 5/5 | passed | all pages inspected; no clipping or table overflow observed |
-| [Results_Part2_ClockPerformance_CellAge.docx](../docs/results/Results_Part2_ClockPerformance_CellAge.docx) | 2 | 11/11 | 5/5 | passed | all pages inspected; no clipping or table overflow observed |
-| [Results_Part3_StableFeatures_Mechanisms.docx](../docs/results/Results_Part3_StableFeatures_Mechanisms.docx) | 6 | 27/27 | 9/9 | passed | all pages inspected; no clipping or table overflow observed |
-| [StromalClock_Results_Combined.docx](../docs/results/StromalClock_Results_Combined.docx) | 10 | 49/49 | 13/13 | passed | all pages inspected; no clipping or table overflow observed |
+| [Figure_Legends.docx](../docs/results/Figure_Legends.docx) | 3 | 11/11 | 0/0 | passed | all pages inspected; no clipping or table overflow observed |
+| [Results_Part1_StromalAtlas.docx](../docs/results/Results_Part1_StromalAtlas.docx) | 3 | 14/14 | 5/5 | passed | all pages inspected; no clipping or table overflow observed |
+| [Results_Part2_ClockPerformance_CellAge.docx](../docs/results/Results_Part2_ClockPerformance_CellAge.docx) | 3 | 11/11 | 5/5 | passed | all pages inspected; no clipping or table overflow observed |
+| [Results_Part3_StableFeatures_Mechanisms.docx](../docs/results/Results_Part3_StableFeatures_Mechanisms.docx) | 7 | 27/27 | 9/9 | passed | all pages inspected; no clipping or table overflow observed |
+| [StromalClock_Results_Combined.docx](../docs/results/StromalClock_Results_Combined.docx) | 13 | 52/52 | 13/13 | passed | all pages inspected; no clipping or table overflow observed |
 
 Every nonempty source paragraph and table cell was found in extracted body text after Unicode/whitespace normalization, using native and geometric PDF reading order. Every external hyperlink target survived PDF export. Pages were checked for blank bodies, expected dimensions and text outside the page.
 

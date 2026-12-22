@@ -1,0 +1,43 @@
+text,before_pt,after_pt
+0.035,14.0,36.0
+0.035,14.0,36.0
+0.044,14.0,36.0
+0.067,14.0,36.0
+0.102,14.0,36.0
+0.102,14.0,36.0
+0.121,14.0,36.0
+0.127,14.0,36.0
+0.212,14.0,36.0
+BH-adjusted q,17.0,36.0
+0,15.0,36.0
+0,15.0,36.0
+.10,15.0,36.0
+.10,15.0,36.0
+.20,15.0,36.0
+.20,15.0,36.0
+.25,15.0,36.0
+.25,15.0,36.0
+Biological age (BioAge),18.0,36.0
+Biological age (BioAge),18.0,36.0
+Hospital frailty risk score,18.0,36.0
+Hospital frailty risk score,18.0,36.0
+Frailty · multimorbidity,18.0,36.0
+Frailty · multimorbidity,18.0,36.0
+Telomere length · PC1,18.0,36.0
+Telomere length · PC1,18.0,36.0
+Longevity · >90th percentile,18.0,36.0
+Longevity · >90th percentile,18.0,36.0
+Longevity · >99th percentile,18.0,36.0
+Longevity · >99th percentile,18.0,36.0
+Parental lifespan,18.0,36.0
+Parental lifespan,18.0,36.0
+"Epigenetic age acceleration in
+alcohol use disorder",18.0,36.0
+"Epigenetic age acceleration in
+alcohol use disorder",18.0,36.0
+Longevity (100 years and older),18.0,36.0
+Longevity (100 years and older),18.0,36.0
+G,31.0,62.0
+Direct aging phenotypes · GWAS Catalog,19.0,40.0
+Fibroblast,18.0,36.0
+Endothelial,18.0,36.0

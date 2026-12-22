@@ -1,0 +1,3 @@
+# Executed source analysis snapshots
+
+These source snapshots accompany the 22 December figure edition: GWAS tests and download support, measured cancer-cell drug response, and source-nonzero Top5 prior-target analysis. Personal server paths are generalized; algorithms and scientific thresholds are retained. They are source provenance, not turnkey workflows. Replace generalized paths with authorized local inputs and review resource versions and dependencies before execution. The public aggregate validator can run without these private inputs. Optional LISA is not the default Figure 3 method, and no new MAGMA scores are computed by the GWAS script.

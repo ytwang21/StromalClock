@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "scanpy_score_genes_max_abs_error": 0.0,
+  "parameters": {
+    "ctrl_size": 50,
+    "n_bins": 25,
+    "random_state": 0,
+    "use_raw": false
+  }
+}

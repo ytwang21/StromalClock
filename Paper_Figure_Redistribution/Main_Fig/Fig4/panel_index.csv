@@ -1,7 +1,8 @@
-panel,path,width_inches,height_inches
-Fig4A,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4A_evidence_burden,8.0,6.0
-Fig4B,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4B_trait_specificity,12.0,6.0
-Fig4C,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4C_iFibro_gene_concentration,8.0,5.1999999152289496
-Fig4D,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4D_eye_gene_context,12.0,5.1999999152289496
-Fig4E,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4E_aging_evidence_scope,8.0,5.1999999152289496
-Fig4F,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4F_scored_GWAS_distributions,12.0,5.1999999152289496
+panel,path,width_inches,height_inches,png_dpi
+Fig4A,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4A_workflow,30.0,7.0,300
+Fig4B,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4B_evidence_burden,12.0,12.0,300
+Fig4C,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4C_trait_landscape,18.0,13.5,300
+Fig4D,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4D_shared_blood_gene_signals,15.0,15.0,300
+Fig4E,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4E_lineage_score_effects,15.0,15.0,300
+Fig4F,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4F_subtype_specific_score_distributions,15.0,11.0,300
+Fig4G,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig4/panels/Fig4G_direct_aging_evidence,15.0,13.5,300

@@ -33,7 +33,7 @@ def main():
                      kind='document' if path.suffix in {'.docx', '.pdf', '.md'} else 'public_support',
                      transformation='generated public documentation, code or aggregate evidence; reviewed release')
         r.update(bytes=path.stat().st_size, sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                 edition='2026-12-18')
+                 edition='2026-12-22')
         records[name] = r
     with receipt.open('w') as handle:
         writer = csv.DictWriter(handle, fieldnames=fields, lineterminator='\n')

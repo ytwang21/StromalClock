@@ -1,0 +1,81 @@
+{
+  "reference_pipeline": "<PROJECT_PARENT>/wutongdao_StromalClock/code/Fib_Endo_batch_removal_eval_scvi.py",
+  "sources": {
+    "fibro": {
+      "path": "<PROJECT_PARENT>/data/scalex/fibro/human/Fibro_human_FibDEG_count_notAge_0.2_10X_tissueB_bbknn_onlyFib.h5ad",
+      "bytes": 262351510232,
+      "mtime_ns": 1795260479446176836
+    },
+    "endo": {
+      "path": "<PROJECT_PARENT>/data/scalex/endo/human/Endo_human_EndoDEG_count_notAge_0.2_10X_tissueB_bbknn_onlyEndo.h5ad",
+      "bytes": 93452494407,
+      "mtime_ns": 1795260615146070913
+    }
+  },
+  "prior_inputs": {
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/tables/fibro_full_graph_summary.csv": "fb5229941ee2897dab8cf353a0f288c71d8b11b97b2edf43cb73db142363bf30",
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/tables/fibro_calibration_summary.csv": "a44037c037c1edd9dde4ed5f5199077dd4b9ae1c250770766c418c5c23b82da0",
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/tables/fibro_paired_effects.csv": "d6e40684cdbc005d4afda5b5defac965f5194f6b2e0c8adbd1e1643c88cc73fd",
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/tables/fibro_scib_matched_sample.csv": "ed17e2ea88e79fd61f6167b8b1e868322eb0c048cbc3bf1d6d73891cdea3642e",
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/cache/fibro_PCA_sample.h5ad": {
+      "bytes": 145439544,
+      "mtime_ns": 1795508556959003320
+    },
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/cache/fibro_BBKNN_tissue_sample_rerun.h5ad": {
+      "bytes": 145062339,
+      "mtime_ns": 1795508956036484725
+    },
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/tables/endo_full_graph_summary.csv": "e4d9fa99fd14fdff2bf17feda2db11b4c0c32012ab17236f82a0e8d7a9768673",
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/tables/endo_calibration_summary.csv": "b6e654a07160505c4f8840ce7ca40df0af199c82c6683cb0714b3b062ad74d2c",
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/tables/endo_paired_effects.csv": "91c834a79158a9aedf8f628e22551204e7750730175d95df1565a17b7f087245",
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/tables/endo_scib_matched_sample.csv": "14bcb89bb3f91afba3d25c36f9b523285e6a25f90d22c2af81098b9c58753bc4",
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/cache/endo_PCA_sample.h5ad": {
+      "bytes": 154224031,
+      "mtime_ns": 1795508672145585430
+    },
+    "<PROJECT_ROOT>/F1_StromalAtlas/batchRemove/cache/endo_BBKNN_tissue_sample_rerun.h5ad": {
+      "bytes": 149463328,
+      "mtime_ns": 1795509022460397070
+    }
+  },
+  "new_runs": {
+    "fibro": {
+      "method": "Scanorama",
+      "batch_key": "tissue",
+      "n_cells": 32863,
+      "seconds": 444.9773247241974,
+      "random_seed": 42
+    },
+    "endo": {
+      "method": "Scanorama",
+      "batch_key": "tissue",
+      "n_cells": 33984,
+      "seconds": 364.0042896270752,
+      "random_seed": 42
+    }
+  },
+  "methods": {
+    "PCA": "cached before-BBKNN graph baseline",
+    "BBKNN": "cached matched-subset rerun of tissue BBKNN, 10 neighbors/tissue, 30 PCs, trim=0",
+    "Scanorama": "NEW matched-cell tissue integration via Scanpy scanorama_integrate on saved PCA; not historical recovered results"
+  },
+  "metrics": "Official scIB graph iLISI/cLISI/connectivity; no UMAP-coordinate metrics",
+  "UMAP": {
+    "seed": 42,
+    "min_dist": 0.4,
+    "epochs": 150,
+    "independent_layouts": true,
+    "visualization_edges": "strongest 30 connectivities per cell, then symmetric maximum; metrics use the complete unpruned graphs",
+    "initialization": "common first two saved PCA coordinates, independently optimized"
+  },
+  "versions": {
+    "scanpy": "1.10.1",
+    "anndata": "0.12.19",
+    "scib": "1.1.5",
+    "bbknn": "1.6.0",
+    "scanorama": "1.7.4",
+    "umap-learn": "0.5.4"
+  },
+  "scope": "Final annotated lineage atlases. Cannot reconstruct pre-annotation candidate population from these final objects.",
+  "user_clarification": "Formal benchmark included Scanorama and BBKNN; scPoli/SCALEX were exploratory attempts. The selected atlas batch key is tissue. Historical objects are unavailable; the exact historical method-by-key comparisons cannot be recovered. Current matched comparison uses tissue for both methods."
+}

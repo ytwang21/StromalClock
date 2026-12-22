@@ -1,16 +1,7 @@
-> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+# StromalClock documentation — 22 December 2026
 
-# Documentation
+[Current workflow](workflow.md) · [Five main figures](../Paper_Figure_Redistribution/Main_Fig/README.md) · [Supporting figures S1–S4](../Paper_Figure_Redistribution/SuppFig/README.md) · [Current English Results and Word/PDF](results/README.md)
 
-- [Three Results sections and Word downloads](results/)
-- [Updated workflow and supporting metrics](workflow.md)
-- [Data contract](data.md)
-- [Reproduction](reproducing.md)
-- [Scientific scope](results.md)
-- [Testing](testing.md)
-- [Original project map](project_map.md)
-- [Portability](portability.md)
+[Reproduction and source snapshots](reproducing.md) · [Data contracts](data.md) · [Testing](testing.md) · [Evidence and audit](../audit/README.md)
 
-![Updated model overview](../F2_ModelPerformance/figures/StromalClock_Workflow_V6.png)
-
-The original 6144 × 4096 workflow now includes current development-set fits and adapted ALL100 results. Their evaluation scopes, exact supporting tables and remaining illustrative elements are explained in the [workflow documentation](workflow.md).
+The current figure manifests and Results define the public scientific edition. Historical November branch results retain separate protocols and are not substituted for the compact 724/375-feature clocks. Model adaptation access, source-model fitting and selection reuse must be considered before interpreting external performance. Supporting integration diagnostics are matched-subset estimates and do not establish universal method superiority.

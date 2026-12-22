@@ -1,35 +1,6 @@
-check,value,passed,printed_text,source,method
-Abstract <=200 words,183.0,True,,,
-ToC 50–60 words,53.0,True,,,
-Keywords 3–7,6.0,True,,,
-Five main figures,5.0,True,,,
-References in first-citation order,25.0,True,,,
-Fibroblast source R2,0.9532601527784704,True,0.953,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/final_model/ElasticNet_final_fit_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast source MAE,4.896234571688309,True,4.90,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/final_model/ElasticNet_final_fit_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast source MAD,3.678694331381665,True,3.68,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/final_model/ElasticNet_final_fit_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast source PCC,0.9773647370100882,True,0.977,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/final_model/ElasticNet_final_fit_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial source R2,0.904588120963544,True,0.905,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/final_model/ElasticNet_final_fit_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial source MAE,6.707319795160558,True,6.71,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/final_model/ElasticNet_final_fit_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial source MAD,4.59632232406495,True,4.60,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/final_model/ElasticNet_final_fit_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial source PCC,0.952101350168226,True,0.952,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/final_model/ElasticNet_final_fit_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast ALL100 R2,0.2487865606445897,True,0.249,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/external_metrics_long.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast ALL100 MAE,9.923924976711357,True,9.92,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/external_metrics_long.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast ALL100 MAD,6.245969546024874,True,6.25,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/external_metrics_long.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast ALL100 PCC,0.4999329896811044,True,0.500,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/external_metrics_long.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial ALL100 R2,0.3179388256911505,True,0.318,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/external_metrics_long.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial ALL100 MAE,11.125728733300985,True,11.13,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/external_metrics_long.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial ALL100 MAD,10.5636380756184,True,10.56,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/external_metrics_long.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial ALL100 PCC,0.5654476380763728,True,0.565,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/data/external_metrics_long.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial source unadapted R2,-2.709775170705235,True,−2.710,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/models/ElasticNet/source_noadapt_external_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Endothelial source unadapted MAE,23.99022115189265,True,23.99,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/models/ElasticNet/source_noadapt_external_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast source unadapted R2,-2.415713668110285,True,−2.416,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/models/ElasticNet/source_noadapt_external_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast source unadapted MAE,26.18761932907457,True,26.19,<PROJECT_ROOT>/F2_ModelPerformance/benchmark/models/ElasticNet/source_noadapt_external_metrics.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-fibro Atlas rho,-0.2330418685198365,True,−0.233,<PROJECT_ROOT>/Paper_Figure_Redistribution/data/fibro_all_trend_tests.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-fibro External rho,-0.0655056138221467,True,−0.066,<PROJECT_ROOT>/Paper_Figure_Redistribution/data/fibro_all_trend_tests.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-endo Atlas rho,0.2100398638932213,True,0.210,<PROJECT_ROOT>/Paper_Figure_Redistribution/data/endo_all_trend_tests.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-endo External rho,0.3391364929141924,True,0.339,<PROJECT_ROOT>/Paper_Figure_Redistribution/data/endo_all_trend_tests.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Atlas fibroblast cells,5916760.0,True,"5,916,760",<PROJECT_ROOT>/Manuscript/evidence_registry.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Atlas endothelial cells,2239277.0,True,"2,239,277",<PROJECT_ROOT>/Manuscript/evidence_registry.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Drug testable pairs,18012.0,True,"18,012",<PROJECT_ROOT>/Manuscript/evidence_registry.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-Fibroblast significant Catalog labels,1175.0,True,"1,175",<PROJECT_ROOT>/Manuscript/evidence_registry.csv,source value with explicitly reviewed rounding; token present in canonical English main text
-iFibro significant labels,1629.0,True,"1,629",<PROJECT_ROOT>/Manuscript/evidence_registry.csv,source value with explicitly reviewed rounding; token present in canonical English main text
+check,value,passed
+Abstract <=200 words,173,True
+ToC 50–60 words,50,True
+Keywords 3–7,6,True
+Five main figures,5,True
+References in first-citation order,29,True

@@ -1,0 +1,174 @@
+lineage,Node,Label,Node_Type,category,color,owner_celltype,sharing_basis
+Fibroblast,Cell::eFibro_COL6A3_pan,eFibro_COL6A3_pan,Celltype,Celltype-specific,#87467e,eFibro_COL6A3_pan,Celltype retains identity; shared-module participation is outlined
+Fibroblast,Cell::Myfibro_TAGLN_pan,Myfibro_TAGLN_pan,Celltype,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Celltype retains identity; shared-module participation is outlined
+Fibroblast,Cell::Myfibro_CALD1_pan,Myfibro_CALD1_pan,Celltype,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Celltype retains identity; shared-module participation is outlined
+Fibroblast,Cell::qFibro_CLU_pan,qFibro_CLU_pan,Celltype,Celltype-specific,#487b7e,qFibro_CLU_pan,Celltype retains identity; shared-module participation is outlined
+Fibroblast,Cell::Myfibro_FMN1_eye,Myfibro_FMN1_eye,Celltype,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Celltype retains identity; shared-module participation is outlined
+Fibroblast,TF::BMAL1,BMAL1,TF,Celltype-shared,#8B1E2D,Myfibro_FMN1_eye,Top5 candidate membership
+Fibroblast,Gene::PER2,PER2,Gene,Celltype-shared,#8B1E2D,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::MAOA,MAOA,Gene,Celltype-shared,#8B1E2D,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::PER3,PER3,Gene,Celltype-shared,#8B1E2D,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::BHLHE40,BHLHE40,Gene,Celltype-shared,#8B1E2D,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::CLOCK,CLOCK,TF,Celltype-shared,#8B1E2D,Myfibro_FMN1_eye,Top5 candidate membership
+Fibroblast,Gene::FKBP5,FKBP5,Gene,Celltype-shared,#8B1E2D,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::KLF11,KLF11,TF,Celltype-specific,#87467e,eFibro_COL6A3_pan,Top5 candidate membership
+Fibroblast,Gene::PLA2G4A,PLA2G4A,Gene,Celltype-specific,#87467e,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::NFKB,NFKB,TF,Celltype-specific,#87467e,eFibro_COL6A3_pan,Top5 candidate membership
+Fibroblast,Gene::CD40,CD40,Gene,Celltype-specific,#87467e,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::SOD2,SOD2,Gene,Celltype-specific,#87467e,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::IL15,IL15,Gene,Celltype-specific,#87467e,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::PTGDS,PTGDS,Gene,Celltype-specific,#87467e,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::TNFSF13B,TNFSF13B,Gene,Celltype-specific,#87467e,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::PDGFRA,PDGFRA,Gene,Celltype-specific,#87467e,eFibro_COL6A3_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::PID1,PID1,Gene,Celltype-shared,#8B1E2D,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::NPAS2,NPAS2,TF,Celltype-specific,#87467e,eFibro_COL6A3_pan,Top5 candidate membership
+Fibroblast,TF::TP53,TP53,TF,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Top5 candidate membership
+Fibroblast,Gene::STMN1,STMN1,Gene,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::SGIP1,SGIP1,Gene,Celltype-shared,#8B1E2D,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::CHEK1,CHEK1,Gene,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::TRAF4,TRAF4,Gene,Celltype-shared,#8B1E2D,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::EZH2,EZH2,Gene,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::MAP4K4,MAP4K4,Gene,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::CKS2,CKS2,Gene,Celltype-shared,#8B1E2D,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::SERPINH1,SERPINH1,Gene,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::SRGN,SRGN,Gene,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::E2F4,E2F4,TF,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Top5 candidate membership
+Fibroblast,Gene::CDCA7,CDCA7,Gene,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::TP63,TP63,TF,Celltype-shared,#8B1E2D,Myfibro_CALD1_pan,Top5 candidate membership
+Fibroblast,Gene::IGFBP2,IGFBP2,Gene,Celltype-shared,#8B1E2D,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::NR4A2,NR4A2,TF,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Top5 candidate membership
+Fibroblast,TF::ERG,ERG,TF,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Top5 candidate membership
+Fibroblast,Gene::LEF1,LEF1,Gene,Celltype-specific,#37506b,Myfibro_TAGLN_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::INSR,INSR,Gene,Celltype-shared,#8B1E2D,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::STXBP1,STXBP1,Gene,Celltype-shared,#8B1E2D,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::KLF12,KLF12,Gene,Celltype-shared,#8B1E2D,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::FBXO32,FBXO32,Gene,Celltype-shared,#8B1E2D,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::NR3C1,NR3C1,TF,Celltype-shared,#8B1E2D,Myfibro_CALD1_pan,Top5 candidate membership
+Fibroblast,Gene::ABCG2,ABCG2,Gene,Celltype-shared,#8B1E2D,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::TFAP2A,TFAP2A,TF,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Top5 candidate membership
+Fibroblast,Gene::SLC19A1,SLC19A1,Gene,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::SLC1A3,SLC1A3,Gene,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::NR3C2,NR3C2,TF,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Top5 candidate membership
+Fibroblast,TF::CEBPA,CEBPA,TF,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Top5 candidate membership
+Fibroblast,Gene::SOX4,SOX4,Gene,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::CTNNA1,CTNNA1,Gene,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::BMAL2,BMAL2,TF,Celltype-specific,#487b7e,qFibro_CLU_pan,Top5 candidate membership
+Fibroblast,Gene::BHLHE41,BHLHE41,Gene,Celltype-specific,#487b7e,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::EPAS1,EPAS1,TF,Celltype-specific,#487b7e,qFibro_CLU_pan,Top5 candidate membership
+Fibroblast,Gene::ADM,ADM,Gene,Celltype-shared,#8B1E2D,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::EFNA1,EFNA1,Gene,Celltype-specific,#487b7e,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::BHLHE41,BHLHE41,TF,Celltype-specific,#487b7e,qFibro_CLU_pan,Top5 candidate membership
+Fibroblast,Gene::CRYAB,CRYAB,Gene,Celltype-shared,#8B1E2D,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::RASD1,RASD1,Gene,Celltype-shared,#8B1E2D,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::MT1F,MT1F,Gene,Celltype-shared,#8B1E2D,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::BHLHE40,BHLHE40,TF,Celltype-specific,#487b7e,qFibro_CLU_pan,Top5 candidate membership
+Fibroblast,Gene::DBP,DBP,Gene,Celltype-shared,#8B1E2D,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::CRY2,CRY2,Gene,Celltype-shared,#8B1E2D,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::GATA3,GATA3,TF,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Top5 candidate membership
+Fibroblast,Gene::ATP2B1,ATP2B1,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::PDE3A,PDE3A,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::NR1I2,NR1I2,TF,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Top5 candidate membership
+Fibroblast,Gene::ARAP3,ARAP3,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,TF::STAT3,STAT3,TF,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Top5 candidate membership
+Fibroblast,Gene::DEPP1,DEPP1,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::CCDC88A,CCDC88A,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::MYH9,MYH9,Gene,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::VPS39,VPS39,Gene,Celltype-specific,#3c425f,Myfibro_CALD1_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::CCDC180,CCDC180,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::CTSF,CTSF,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::GSTO2,GSTO2,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::KCNJ2,KCNJ2,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::MATR3,MATR3,Gene,Celltype-specific,#7e6c48,Myfibro_FMN1_eye,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::DAPL1,DAPL1,Gene,Celltype-specific,#487b7e,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::FRZB,FRZB,Gene,Celltype-specific,#487b7e,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::GATB,GATB,Gene,Celltype-specific,#487b7e,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::GSN,GSN,Gene,Celltype-specific,#487b7e,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Fibroblast,Gene::RPH3AL,RPH3AL,Gene,Celltype-specific,#487b7e,qFibro_CLU_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Cell::VenEC_DKK3_eye,VenEC_DKK3_eye,Celltype,Celltype-specific,#356654,VenEC_DKK3_eye,Celltype retains identity; shared-module participation is outlined
+Endothelial,Cell::EndoMT_CFD_pan,EndoMT_CFD_pan,Celltype,Celltype-specific,#4a7454,EndoMT_CFD_pan,Celltype retains identity; shared-module participation is outlined
+Endothelial,Cell::CapEC_ESAM_pan,CapEC_ESAM_pan,Celltype,Celltype-specific,#664235,CapEC_ESAM_pan,Celltype retains identity; shared-module participation is outlined
+Endothelial,Cell::ArtEC_ABCB1_brain,ArtEC_ABCB1_brain,Celltype,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Celltype retains identity; shared-module participation is outlined
+Endothelial,Cell::ArtEC_LDB2_pan,ArtEC_LDB2_pan,Celltype,Celltype-specific,#466379,ArtEC_LDB2_pan,Celltype retains identity; shared-module participation is outlined
+Endothelial,TF::BMAL1,BMAL1,TF,Celltype-specific,#356654,VenEC_DKK3_eye,Top5 candidate membership
+Endothelial,Gene::CRY2,CRY2,Gene,Celltype-specific,#356654,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::BHLHE41,BHLHE41,Gene,Celltype-shared,#8B1E2D,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CIART,CIART,Gene,Celltype-specific,#356654,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::HLF,HLF,Gene,Celltype-specific,#356654,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::CLOCK,CLOCK,TF,Celltype-specific,#356654,VenEC_DKK3_eye,Top5 candidate membership
+Endothelial,TF::NKX2-1,NKX2-1,TF,Celltype-specific,#356654,VenEC_DKK3_eye,Top5 candidate membership
+Endothelial,Gene::TGFB2,TGFB2,Gene,Celltype-specific,#356654,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::FLT1,FLT1,Gene,Celltype-specific,#356654,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::PRDM1,PRDM1,TF,Celltype-specific,#356654,VenEC_DKK3_eye,Top5 candidate membership
+Endothelial,Gene::DUSP16,DUSP16,Gene,Celltype-shared,#8B1E2D,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CD4,CD4,Gene,Celltype-shared,#8B1E2D,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::GATA3,GATA3,TF,Celltype-shared,#8B1E2D,CapEC_ESAM_pan,Top5 candidate membership
+Endothelial,TF::SP3,SP3,TF,Celltype-specific,#4a7454,EndoMT_CFD_pan,Top5 candidate membership
+Endothelial,Gene::FKBP1B,FKBP1B,Gene,Celltype-specific,#4a7454,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CADM1,CADM1,Gene,Celltype-shared,#8B1E2D,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::TESC,TESC,Gene,Celltype-shared,#8B1E2D,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::KCNJ2,KCNJ2,Gene,Celltype-shared,#8B1E2D,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CCL2,CCL2,Gene,Celltype-shared,#8B1E2D,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CXCL1,CXCL1,Gene,Celltype-shared,#8B1E2D,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::SMAD3,SMAD3,TF,Celltype-specific,#4a7454,EndoMT_CFD_pan,Top5 candidate membership
+Endothelial,Gene::LAMC1,LAMC1,Gene,Celltype-shared,#8B1E2D,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::SP1,SP1,TF,Celltype-shared,#8B1E2D,ArtEC_LDB2_pan,Top5 candidate membership
+Endothelial,Gene::DHCR7,DHCR7,Gene,Celltype-shared,#8B1E2D,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CYP1B1,CYP1B1,Gene,Celltype-shared,#8B1E2D,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::ESR2,ESR2,TF,Celltype-specific,#4a7454,EndoMT_CFD_pan,Top5 candidate membership
+Endothelial,Gene::NINJ1,NINJ1,Gene,Celltype-specific,#4a7454,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::BRCA1,BRCA1,TF,Celltype-specific,#4a7454,EndoMT_CFD_pan,Top5 candidate membership
+Endothelial,TF::NKX2-5,NKX2-5,TF,Celltype-specific,#664235,CapEC_ESAM_pan,Top5 candidate membership
+Endothelial,Gene::CALR,CALR,Gene,Celltype-shared,#8B1E2D,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::LYL1,LYL1,Gene,Celltype-shared,#8B1E2D,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::FOS,FOS,TF,Celltype-specific,#664235,CapEC_ESAM_pan,Top5 candidate membership
+Endothelial,Gene::CALM1,CALM1,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::FHIT,FHIT,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CYBA,CYBA,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::CTNNB1,CTNNB1,TF,Celltype-specific,#664235,CapEC_ESAM_pan,Top5 candidate membership
+Endothelial,Gene::FSCN1,FSCN1,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::ID3,ID3,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::PLK2,PLK2,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::SMAD4,SMAD4,TF,Celltype-specific,#664235,CapEC_ESAM_pan,Top5 candidate membership
+Endothelial,TF::IRF3,IRF3,TF,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Top5 candidate membership
+Endothelial,Gene::PRKCA,PRKCA,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::PMAIP1,PMAIP1,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::NR0B2,NR0B2,TF,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Top5 candidate membership
+Endothelial,Gene::PTPN6,PTPN6,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::GBA2,GBA2,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::EGR1,EGR1,TF,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Top5 candidate membership
+Endothelial,Gene::TMPO,TMPO,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::SLC31A1,SLC31A1,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::WT1,WT1,TF,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Top5 candidate membership
+Endothelial,TF::TP53,TP53,TF,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Top5 candidate membership
+Endothelial,Gene::CHMP4C,CHMP4C,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::HNF4A,HNF4A,TF,Celltype-specific,#466379,ArtEC_LDB2_pan,Top5 candidate membership
+Endothelial,Gene::CYP3A5,CYP3A5,Gene,Celltype-shared,#8B1E2D,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CEACAM1,CEACAM1,Gene,Celltype-shared,#8B1E2D,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::AR,AR,TF,Celltype-specific,#466379,ArtEC_LDB2_pan,Top5 candidate membership
+Endothelial,Gene::TRPS1,TRPS1,Gene,Celltype-specific,#466379,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::NR1I2,NR1I2,TF,Celltype-specific,#466379,ArtEC_LDB2_pan,Top5 candidate membership
+Endothelial,Gene::NCOA6,NCOA6,Gene,Celltype-specific,#466379,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,TF::ESR1,ESR1,TF,Celltype-specific,#466379,ArtEC_LDB2_pan,Top5 candidate membership
+Endothelial,Gene::PTPRG,PTPRG,Gene,Celltype-specific,#466379,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::MGST1,MGST1,Gene,Celltype-shared,#8B1E2D,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::ARHGEF10,ARHGEF10,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::NOMO3,NOMO3,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::ST20,ST20,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::TSKU,TSKU,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::ZC3H10,ZC3H10,Gene,Celltype-specific,#5a4d3a,ArtEC_ABCB1_brain,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::AUTS2,AUTS2,Gene,Celltype-specific,#466379,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::BICDL1,BICDL1,Gene,Celltype-specific,#466379,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::LNX1,LNX1,Gene,Celltype-specific,#466379,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::MEIS2,MEIS2,Gene,Celltype-shared,#8B1E2D,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::MTARC1,MTARC1,Gene,Celltype-shared,#8B1E2D,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::TTC26,TTC26,Gene,Celltype-specific,#466379,ArtEC_LDB2_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::AKAP12,AKAP12,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CHST7,CHST7,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::RND3,RND3,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::TBCCD1,TBCCD1,Gene,Celltype-specific,#664235,CapEC_ESAM_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::CLEC11A,CLEC11A,Gene,Celltype-specific,#4a7454,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::ZNF827,ZNF827,Gene,Celltype-specific,#4a7454,EndoMT_CFD_pan,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::FAM110B,FAM110B,Gene,Celltype-specific,#356654,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::KIZ,KIZ,Gene,Celltype-specific,#356654,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::MTUS1,MTUS1,Gene,Celltype-specific,#356654,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF
+Endothelial,Gene::ZNF736,ZNF736,Gene,Celltype-specific,#356654,VenEC_DKK3_eye,Multiple celltype supports or a target of shared candidate TF

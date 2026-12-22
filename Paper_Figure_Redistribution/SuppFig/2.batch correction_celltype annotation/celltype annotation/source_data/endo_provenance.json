@@ -1,0 +1,256 @@
+{
+  "lineage": "endo",
+  "source": {
+    "path": "<PROJECT_PARENT>/data/scalex/endo/human/Endo_human_EndoDEG_count_notAge_0.2_10X_tissueB_bbknn_onlyEndo.h5ad",
+    "bytes": 93452494407,
+    "mtime_ns": 1795260615146070913
+  },
+  "n_atlas_cells": 2239277,
+  "n_plotted_cells": 300000,
+  "sampling": {
+    "grid": [
+      48,
+      48
+    ],
+    "min": [
+      -8.534241676330566,
+      -11.381427764892578
+    ],
+    "span": [
+      29.61862564086914,
+      30.20075798034668
+    ],
+    "seed": 20261219
+  },
+  "umap_limits": {
+    "min": [
+      -8.534241676330566,
+      -11.381427764892578
+    ],
+    "max": [
+      21.08438491821289,
+      18.8193302154541
+    ]
+  },
+  "marker_dictionary": {
+    "T": [
+      "CD3D",
+      "CD3E",
+      "CD3G",
+      "CD4",
+      "CD8A",
+      "CD8B",
+      "FOXP3",
+      "IL2RA",
+      "TRAC",
+      "TRBC1",
+      "TRBC2"
+    ],
+    "B": [
+      "CD19",
+      "CD79A",
+      "CD79B",
+      "MS4A1",
+      "IGHD",
+      "IGHM",
+      "CD27",
+      "CD38"
+    ],
+    "Fibro": [
+      "COL1A1",
+      "COL1A2",
+      "COL3A1",
+      "COL6A1",
+      "DCN",
+      "LUM",
+      "FAP",
+      "PDPN",
+      "ACTA2"
+    ],
+    "Endo": [
+      "PECAM1",
+      "CDH5",
+      "VWF",
+      "CLDN5",
+      "SELE",
+      "ICAM1",
+      "FLT1",
+      "KDR"
+    ],
+    "MoMac": [
+      "CD14",
+      "CD68",
+      "FCGR3A",
+      "CD16",
+      "LYZ",
+      "CST3",
+      "S100A8",
+      "S100A9",
+      "ITGAM"
+    ],
+    "Epi": [
+      "EPCAM",
+      "CDH1",
+      "KRT8",
+      "KRT18",
+      "MUC1",
+      "TFF3",
+      "SFN",
+      "CLDN3"
+    ],
+    "NK": [
+      "CD160",
+      "CD244",
+      "CHST12",
+      "CST7",
+      "GNLY",
+      "IL18RAP",
+      "IL2RB",
+      "KLRC1",
+      "KLRC3",
+      "KLRD1",
+      "KLRF1",
+      "PRF1",
+      "XCL2"
+    ]
+  },
+  "present": {
+    "T": [
+      "CD3D",
+      "CD3E",
+      "CD4",
+      "TRAC",
+      "TRBC2"
+    ],
+    "B": [
+      "CD79B",
+      "CD38"
+    ],
+    "Fibro": [
+      "COL1A1",
+      "COL1A2",
+      "COL6A1",
+      "DCN",
+      "PDPN",
+      "ACTA2"
+    ],
+    "Endo": [
+      "PECAM1",
+      "ICAM1",
+      "FLT1"
+    ],
+    "MoMac": [
+      "CD14",
+      "CD68",
+      "LYZ",
+      "CST3",
+      "S100A8",
+      "S100A9",
+      "ITGAM"
+    ],
+    "Epi": [
+      "EPCAM",
+      "CDH1",
+      "KRT8",
+      "KRT18",
+      "MUC1"
+    ],
+    "NK": [
+      "CHST12",
+      "CST7",
+      "KLRD1"
+    ]
+  },
+  "missing": {
+    "T": [
+      "CD3G",
+      "CD8A",
+      "CD8B",
+      "FOXP3",
+      "IL2RA",
+      "TRBC1"
+    ],
+    "B": [
+      "CD19",
+      "CD79A",
+      "MS4A1",
+      "IGHD",
+      "IGHM",
+      "CD27"
+    ],
+    "Fibro": [
+      "COL3A1",
+      "LUM",
+      "FAP"
+    ],
+    "Endo": [
+      "CDH5",
+      "VWF",
+      "CLDN5",
+      "SELE",
+      "KDR"
+    ],
+    "MoMac": [
+      "FCGR3A",
+      "CD16"
+    ],
+    "Epi": [
+      "TFF3",
+      "SFN",
+      "CLDN3"
+    ],
+    "NK": [
+      "CD160",
+      "CD244",
+      "GNLY",
+      "IL18RAP",
+      "IL2RB",
+      "KLRC1",
+      "KLRC3",
+      "KLRF1",
+      "PRF1",
+      "XCL2"
+    ]
+  },
+  "classical_markers": [
+    "PECAM1",
+    "FLT1",
+    "RAMP2",
+    "GNG11",
+    "TM4SF1",
+    "ESAM",
+    "EGFL7",
+    "ENG"
+  ],
+  "notebooks": [
+    {
+      "path": "<PROJECT_PARENT>/wutongdao_StromalClock/LLM_Fib_annotation.ipynb",
+      "sha256": "9000a975086e1a5fb6be7b71610eb778e70944aa4e3b484d29342695c514ad48",
+      "lineage_dictionary_cells": [
+        1
+      ],
+      "n_cells_reviewed": 125
+    },
+    {
+      "path": "<PROJECT_PARENT>/wutongdao_StromalClock/LLM_Endo_annotation.ipynb",
+      "sha256": "5d6498226927818c6978bbad5697a11a8ed14bc79556389a87415b5b13880d71",
+      "lineage_dictionary_cells": [
+        5
+      ],
+      "n_cells_reviewed": 153
+    },
+    {
+      "path": "<PROJECT_PARENT>/wutongdao_StromalClock/Fibro_Endo_analysis.ipynb",
+      "sha256": "fc247f3677cdf12e3336eaef2c7431f0ee7598bbcd33ec6e357c83c794f94b8c",
+      "lineage_dictionary_cells": [],
+      "n_cells_reviewed": 51
+    }
+  ],
+  "NK_reference": "https://www.nature.com/articles/s41590-024-01883-0",
+  "score_method": "Per-cell arithmetic mean of available marker genes in saved nonnegative X; no control-gene subtraction, no new normalization. Original obs scores are not reused.",
+  "composition_uses_full_atlas": true,
+  "suffix_threshold": "> 0.7 (strict)",
+  "n_leiden": 44,
+  "all_stored_suffixes_match": true,
+  "saved_log1p_parameters": "{}"
+}

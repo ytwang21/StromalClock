@@ -1,0 +1,17 @@
+lineage,field,missing_rows,recorded_sample_rows
+Fibroblast,GSE id,0,4818
+Fibroblast,GSM,130,4818
+Fibroblast,sample,0,4818
+Fibroblast,tissue,0,4818
+Fibroblast,disease,3013,4818
+Fibroblast,age,3258,4818
+Fibroblast,treatment,3853,4818
+Fibroblast,gender,3811,4818
+Endothelial,GSE id,0,3553
+Endothelial,GSM,97,3553
+Endothelial,sample,0,3553
+Endothelial,tissue,0,3553
+Endothelial,disease,2145,3553
+Endothelial,age,2496,3553
+Endothelial,treatment,2819,3553
+Endothelial,gender,2861,3553

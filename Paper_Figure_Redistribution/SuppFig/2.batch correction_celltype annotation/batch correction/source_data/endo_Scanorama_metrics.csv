@@ -1,0 +1,7 @@
+metric,value,lineage,method,batch_key,origin
+graph_connectivity_Celltype_general,0.9964091752171722,endo,Scanorama,tissue,new_matched_graph_benchmark
+cLISI_Celltype_general,0.7320659535999263,endo,Scanorama,tissue,new_matched_graph_benchmark
+graph_connectivity_Celltype,0.9881163867773787,endo,Scanorama,tissue,new_matched_graph_benchmark
+cLISI_Celltype,0.9055746640446798,endo,Scanorama,tissue,new_matched_graph_benchmark
+iLISI_GSE,0.013652093968861422,endo,Scanorama,tissue,new_matched_graph_benchmark
+iLISI_tissue,0.11301940005458544,endo,Scanorama,tissue,new_matched_graph_benchmark

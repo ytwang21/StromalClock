@@ -1,15 +1,15 @@
 {
-  "status": "passed_automated_render_checks_and_visual_review",
+  "status": "passed_automated_and_visual_render_checks",
   "renderer": "LibreOffice 26.2.7.3 08dfbf04dcac895fc3a8d30dbf5a00de1b9dda5e",
   "pdf_inspector": "1.26.7",
   "original_scientific_figures_modified": false,
   "documents": [
     {
       "docx": "docs/results/Figure_Legends.docx",
-      "docx_sha256": "a87fa96052cc39683fea743eaec53892e4fb7b02e24cfb0587231bd3802fad51",
+      "docx_sha256": "8558e1f9e2402ad8b22fc922e75c696119da24e7347db337d791913b28fe05de",
       "pdf": "docs/results/Figure_Legends.pdf",
-      "pdf_sha256": "aac8ce54b1f7ab375a9988d65f4b0dbf0f3fbe467f6f20ddbb201a01082f8058",
-      "page_count": 2,
+      "pdf_sha256": "ae00ca358fe80868ee44502c83a1b65f8ee99c8132d5eb9183bb68126c7f4ee5",
+      "page_count": 3,
       "source_text_blocks_checked": 11,
       "source_text_blocks_found": 11,
       "hyperlink_targets_checked": 0,
@@ -17,21 +17,29 @@
       "out_of_page_text_spans": 0,
       "embedded_pdf_fonts": [
         "BAAAAA+LiberationSerif",
-        "CAAAAA+LiberationSerif-Bold"
+        "CAAAAA+LiberationSerif-Bold",
+        "DAAAAA+DejaVuSerif"
       ],
       "all_pdf_fonts_embedded": true,
       "pages": [
         {
           "page": 1,
-          "body_spans": 48,
+          "body_spans": 47,
           "preview": "page_01.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 2,
-          "body_spans": 39,
+          "body_spans": 52,
           "preview": "page_02.png",
+          "width_pt": 595.303955078125,
+          "height_pt": 841.8897705078125
+        },
+        {
+          "page": 3,
+          "body_spans": 9,
+          "preview": "page_03.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         }
@@ -40,12 +48,12 @@
     },
     {
       "docx": "docs/results/Results_Part1_StromalAtlas.docx",
-      "docx_sha256": "105fbeefd3a0ba2ac9ab8ffafc8ca7e92e9d9710d12b5a9c728f3a2c9cfa6dbd",
+      "docx_sha256": "ab2a20bc1aa45e254e162b1960289d303a6c731883abbf778393c5fa3f571f19",
       "pdf": "docs/results/Results_Part1_StromalAtlas.pdf",
-      "pdf_sha256": "1f11db78180c179655c2b9f38a919f2ad0182f404ac7bbd28ea6e4188da08ac2",
-      "page_count": 2,
-      "source_text_blocks_checked": 11,
-      "source_text_blocks_found": 11,
+      "pdf_sha256": "99ff955e92e6fcf3fe42efb705e47670ad6b3e17ed4d022ad32644a42d3fe96c",
+      "page_count": 3,
+      "source_text_blocks_checked": 14,
+      "source_text_blocks_found": 14,
       "hyperlink_targets_checked": 5,
       "hyperlink_targets_found": 5,
       "out_of_page_text_spans": 0,
@@ -57,15 +65,22 @@
       "pages": [
         {
           "page": 1,
-          "body_spans": 44,
+          "body_spans": 45,
           "preview": "page_01.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 2,
-          "body_spans": 21,
+          "body_spans": 13,
           "preview": "page_02.png",
+          "width_pt": 595.303955078125,
+          "height_pt": 841.8897705078125
+        },
+        {
+          "page": 3,
+          "body_spans": 23,
+          "preview": "page_03.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         }
@@ -74,10 +89,10 @@
     },
     {
       "docx": "docs/results/Results_Part2_ClockPerformance_CellAge.docx",
-      "docx_sha256": "cb75273685d3cc637bca35bfdd33a7ca5f358ba3d8b767a945e3cf26acafa84c",
+      "docx_sha256": "09dd84db9683d74723cec35de1308b2b30728e370b4a85994d6682bcbbb2a84b",
       "pdf": "docs/results/Results_Part2_ClockPerformance_CellAge.pdf",
-      "pdf_sha256": "db057faff986c0c88b02b0df8495b2d221ee36f1187aa038d81a74be6189085d",
-      "page_count": 2,
+      "pdf_sha256": "bc9152b0c3115e4383203751f5a3548e6b7b7f8d52780ef58d6561640459f1ff",
+      "page_count": 3,
       "source_text_blocks_checked": 11,
       "source_text_blocks_found": 11,
       "hyperlink_targets_checked": 5,
@@ -91,15 +106,22 @@
       "pages": [
         {
           "page": 1,
-          "body_spans": 48,
+          "body_spans": 49,
           "preview": "page_01.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 2,
-          "body_spans": 21,
+          "body_spans": 2,
           "preview": "page_02.png",
+          "width_pt": 595.303955078125,
+          "height_pt": 841.8897705078125
+        },
+        {
+          "page": 3,
+          "body_spans": 24,
+          "preview": "page_03.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         }
@@ -108,10 +130,10 @@
     },
     {
       "docx": "docs/results/Results_Part3_StableFeatures_Mechanisms.docx",
-      "docx_sha256": "8e5c72dc0c85d114d8c57f9fa8cd9fe3def7016825daa4d8bd33eab7da6f12d2",
+      "docx_sha256": "835d239ac1f06121f728bc20804911cf028e65e1df37085ba5a60b0a7bb949b7",
       "pdf": "docs/results/Results_Part3_StableFeatures_Mechanisms.pdf",
-      "pdf_sha256": "e0e297fddc3cc34414f501f9a51aa7b45d3685329d5785d79661bbcab1eacb98",
-      "page_count": 6,
+      "pdf_sha256": "f55ad4f389f2516301b99272cad370aadc3bc2880bbe1e53c71735531f4acfee",
+      "page_count": 7,
       "source_text_blocks_checked": 27,
       "source_text_blocks_found": 27,
       "hyperlink_targets_checked": 9,
@@ -126,43 +148,50 @@
       "pages": [
         {
           "page": 1,
-          "body_spans": 48,
+          "body_spans": 49,
           "preview": "page_01.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 2,
-          "body_spans": 17,
+          "body_spans": 2,
           "preview": "page_02.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 3,
-          "body_spans": 36,
+          "body_spans": 19,
           "preview": "page_03.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 4,
-          "body_spans": 16,
+          "body_spans": 40,
           "preview": "page_04.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 5,
-          "body_spans": 44,
+          "body_spans": 23,
           "preview": "page_05.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 6,
-          "body_spans": 23,
+          "body_spans": 39,
           "preview": "page_06.png",
+          "width_pt": 595.303955078125,
+          "height_pt": 841.8897705078125
+        },
+        {
+          "page": 7,
+          "body_spans": 24,
+          "preview": "page_07.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         }
@@ -171,12 +200,12 @@
     },
     {
       "docx": "docs/results/StromalClock_Results_Combined.docx",
-      "docx_sha256": "0683703674f38fffa2595ed06e2624b30f190fde85d1f70d4fdeeae276feeda8",
+      "docx_sha256": "7dfd60d1c272b7133e07f3bc2413a0296a96ef065d5d763f5b2f9c0e942490fe",
       "pdf": "docs/results/StromalClock_Results_Combined.pdf",
-      "pdf_sha256": "be05f0ae282eb2e2f9c5027fce881ba3e0a3439a90127a9513140a95d15a0baa",
-      "page_count": 10,
-      "source_text_blocks_checked": 49,
-      "source_text_blocks_found": 49,
+      "pdf_sha256": "cef0fb5a3e62201ba8834b4984fa0bbee413554ba37c3be0218ea916b7791267",
+      "page_count": 13,
+      "source_text_blocks_checked": 52,
+      "source_text_blocks_found": 52,
       "hyperlink_targets_checked": 13,
       "hyperlink_targets_found": 13,
       "out_of_page_text_spans": 0,
@@ -189,71 +218,92 @@
       "pages": [
         {
           "page": 1,
-          "body_spans": 44,
+          "body_spans": 45,
           "preview": "page_01.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 2,
-          "body_spans": 21,
+          "body_spans": 13,
           "preview": "page_02.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 3,
-          "body_spans": 48,
+          "body_spans": 23,
           "preview": "page_03.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 4,
-          "body_spans": 21,
+          "body_spans": 49,
           "preview": "page_04.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 5,
-          "body_spans": 48,
+          "body_spans": 2,
           "preview": "page_05.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 6,
-          "body_spans": 17,
+          "body_spans": 24,
           "preview": "page_06.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 7,
-          "body_spans": 36,
+          "body_spans": 49,
           "preview": "page_07.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 8,
-          "body_spans": 16,
+          "body_spans": 2,
           "preview": "page_08.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 9,
-          "body_spans": 44,
+          "body_spans": 19,
           "preview": "page_09.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         },
         {
           "page": 10,
-          "body_spans": 23,
+          "body_spans": 40,
           "preview": "page_10.png",
+          "width_pt": 595.303955078125,
+          "height_pt": 841.8897705078125
+        },
+        {
+          "page": 11,
+          "body_spans": 23,
+          "preview": "page_11.png",
+          "width_pt": 595.303955078125,
+          "height_pt": 841.8897705078125
+        },
+        {
+          "page": 12,
+          "body_spans": 39,
+          "preview": "page_12.png",
+          "width_pt": 595.303955078125,
+          "height_pt": 841.8897705078125
+        },
+        {
+          "page": 13,
+          "body_spans": 24,
+          "preview": "page_13.png",
           "width_pt": 595.303955078125,
           "height_pt": 841.8897705078125
         }

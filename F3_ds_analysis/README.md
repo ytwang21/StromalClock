@@ -6,7 +6,7 @@
 
 [Vector PDF](../Paper_Figure_Redistribution/Main_Fig/Fig3/Fig3.pdf) · [Current panels and source data](../Paper_Figure_Redistribution/Main_Fig/Fig3/README.md) · [Current evidence](../evidence/evidence_registry.csv)
 
-The current edition is dated 2026-12-17. The current Figure 3 supersedes older panel numbering. Current Figure 3 uses CollecTRI prior-target ORA, not LISA2; genetic context and drug-response associations are now Figures 4 and 5. Read [the three updated English Results sections](../docs/results/README.md).
+The current edition is dated 2026-12-22. The current Figure 3 supersedes older panel numbering. Current Figure 3 uses CollecTRI prior-target ORA, not LISA2; genetic context and drug-response associations are now Figures 4 and 5. Read [the three updated English Results sections](../docs/results/README.md).
 
 ## Historical assets
 

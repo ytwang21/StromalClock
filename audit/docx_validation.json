@@ -3,7 +3,7 @@
   "documents": [
     {
       "file": "docs/results/Results_Part1_StromalAtlas.docx",
-      "text_paragraphs": 11,
+      "text_paragraphs": 14,
       "tables": 0,
       "zip_and_xml": "passed",
       "source_text_and_tables": "identical",
@@ -33,7 +33,7 @@
     },
     {
       "file": "docs/results/StromalClock_Results_Combined.docx",
-      "text_paragraphs": 49,
+      "text_paragraphs": 52,
       "tables": 0,
       "zip_and_xml": "passed",
       "source_text_and_tables": "identical",

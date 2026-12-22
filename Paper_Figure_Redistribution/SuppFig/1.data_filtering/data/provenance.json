@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "TISCH": {
+      "path": "<external-project>/project/LLM/LLM_Aging/small_file/tisch_24dataset_marker_deg_aveExp.pkl",
+      "bytes": 54155028309,
+      "mtime_ns": 1764258878833361198
+    },
+    "HUSCH": {
+      "path": "<external-project>/project/LLM/LLM_Aging/small_file/husch_32dataset_marker_deg_aveExp.pkl",
+      "bytes": 46307362117,
+      "mtime_ns": 1764291992083854663
+    }
+  },
+  "gene_files": {
+    "<PROJECT_PARENT>/data/scalex/fibro/human/TISCH_HUSCH_Endo_degs_rank_EndoOnly.tsv": "d2885bf488c31c81a39b56d0cabc9c16ff3f1c0bffe650f174985f0764a5b1a8",
+    "<PROJECT_PARENT>/data/scalex/fibro/human/TISCH_HUSCH_Endo_degs_rank_EndoLike.tsv": "c58daab6885224faf4f888be6af7057c3143a3cf3c0306a7dd140f2ca2d596b4",
+    "<PROJECT_PARENT>/data/scalex/fibro/human/TISCH_HUSCH_Fib_degs_rank_FibroLike.tsv": "bbf88a9e1aa6aa4cb7f1bc7c492cf160e52341c7e421e557c653daca25fcf223",
+    "<PROJECT_PARENT>/data/scalex/fibro/human/TISCH_HUSCH_Fib_degs_rank_FibroOnly.tsv": "118a40d41bca2c7fa6d30bdf3671a89c69a2c5113ec9e3dc6c29bee87bffb3f7"
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scanpy": "1.10.1",
+    "anndata": "0.12.19",
+    "matplotlib": "3.6.3",
+    "Pillow": "10.0.1"
+  },
+  "scoring": "Scanpy score_genes; scaled X; use_raw=False; ctrl_size=50; n_bins=25; random_state=0",
+  "selection": "Saved Leiden cluster mean score > threshold; UMAP threshold=0.2",
+  "ground_truth": {
+    "TISCH": "Celltype_curated: Fibroblasts / Endothelial",
+    "HUSCH": "Celltype_level3: Fibroblast / Endothelial"
+  },
+  "display": "Same cell IDs and UMAP coordinates as original figure; all metrics and counts use all cells"
+}

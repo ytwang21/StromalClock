@@ -1,0 +1,108 @@
+{
+  "original_sources": {
+    "TISCH": {
+      "path": "<external-project>/project/LLM/LLM_Aging/small_file/tisch_24dataset_marker_deg_aveExp.pkl",
+      "bytes": 54155028309,
+      "mtime_ns": 1764258878833361198
+    },
+    "HUSCH": {
+      "path": "<external-project>/project/LLM/LLM_Aging/small_file/husch_32dataset_marker_deg_aveExp.pkl",
+      "bytes": 46307362117,
+      "mtime_ns": 1764291992083854663
+    }
+  },
+  "input_hashes": {
+    "<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/data_filtering/data/selection_counts.csv": "84500f6623845d9d37c927c4cff21af124d53fade73935ed4c6f077a4fd6f334",
+    "<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/data_filtering/data/benchmark_metrics.csv": "622ab645934fe866911389ca1a078cf6cf1d0b471a1d26c6a34ede6ad8e343c5",
+    "<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/data_filtering/data/gene_lists.json": "d0ea3fb6d27ac5e1844ae0f754894ca61b1659a6e7ffadd69f2cb64dc44fc047",
+    "<PROJECT_ROOT>/Paper_Figure_Redistribution/SuppFig/data_filtering/data/provenance.json": "23bd1f0a700621ef46146f3adefe5ebabbb341ca4f26e70e71236c8f3059d804"
+  },
+  "raw_cell_labels_recounted": false,
+  "validation_basis": "Retained full-dataset counts and confusion matrices; prior full-cell audit in data/cleanup_validation_history.json",
+  "denominator": "All QC-passing source cells in each original benchmark pickle, shared by predictions and reference",
+  "setting": "Same as SuppFig1: saved Leiden cluster mean of Scanpy score_genes (use_raw=False, ctrl_size=50, n_bins=25, random_state=0) > 0.2",
+  "reference_annotations": {
+    "TISCH": "Celltype_curated: Fibroblasts / Endothelial",
+    "HUSCH": "Celltype_level3: Fibroblast / Endothelial"
+  },
+  "genes": {
+    "Fibroblast": {
+      "Marker": [
+        "COL1A1",
+        "COL1A2",
+        "COL3A1",
+        "COL6A1",
+        "IL6",
+        "MCAM",
+        "MMP2",
+        "MYL9",
+        "MYLK",
+        "PDGFA"
+      ],
+      "DEG(only)": [
+        "DCN",
+        "COL1A2",
+        "LUM",
+        "MGP",
+        "COL1A1",
+        "COL3A1",
+        "CALD1",
+        "IGFBP7",
+        "COL6A2",
+        "SPARC"
+      ],
+      "DEG(like)": [
+        "DCN",
+        "COL1A2",
+        "LUM",
+        "IGFBP7",
+        "MGP",
+        "CALD1",
+        "COL3A1",
+        "COL1A1",
+        "SPARC",
+        "TAGLN"
+      ]
+    },
+    "Endothelial": {
+      "Marker": [
+        "PECAM1",
+        "VWF",
+        "CHGB",
+        "CD144",
+        "CDH5",
+        "KDR",
+        "FLK1",
+        "CD54",
+        "CD105",
+        "CD62E",
+        "SELE"
+      ],
+      "DEG(only)": [
+        "GNG11",
+        "IFI27",
+        "TM4SF1",
+        "RAMP2",
+        "IGFBP7",
+        "SPARCL1",
+        "IFITM3",
+        "VWF",
+        "PECAM1",
+        "B2M"
+      ],
+      "DEG(like)": [
+        "GNG11",
+        "IGFBP7",
+        "IFI27",
+        "RAMP2",
+        "SPARCL1",
+        "TM4SF1",
+        "IFITM3",
+        "PECAM1",
+        "VWF",
+        "B2M"
+      ]
+    }
+  },
+  "no_logfc_recomputation": true
+}

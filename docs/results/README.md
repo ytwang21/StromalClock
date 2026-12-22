@@ -8,4 +8,4 @@
 
 [Combined Results Word](StromalClock_Results_Combined.docx) · [Combined PDF](StromalClock_Results_Combined.pdf) · [Figure legends](Figure_Legends.md) · [References](References.md) · [Rendering report](../../audit/docx_rendering_report.md)
 
-These Results follow the reviewed 16 December manuscript text and current five figures, including the 17 December Figure 2 naming update. The Part 2 filename retains CellAge for compatibility. Literature numbering follows the manuscript's complete reference list. This is not the complete unsubmitted manuscript or a claim of paper publication.
+These Results follow the reviewed 22 December 2026 source audit and the current main and supporting figures. [Supporting methods and legends](Supporting_Figures_and_Methods.md) · [Supporting figures S1–S4](../../Paper_Figure_Redistribution/SuppFig/README.md). The Part 2 filename retains CellAge for URL compatibility; CellAge in the current figure set is gene-resource membership. Literature numbering follows the manuscript's complete verified reference list. This is the Results export, not the complete unsubmitted manuscript.

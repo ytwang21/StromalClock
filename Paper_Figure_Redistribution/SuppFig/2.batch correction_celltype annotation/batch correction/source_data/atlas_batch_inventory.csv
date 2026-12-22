@@ -1,0 +1,9 @@
+lineage,batch_key,n_batches,n_cells,n_genes
+Fibroblast,tissue,39,5916760,11700
+Fibroblast,GSE,848,5916760,11700
+Fibroblast,GSM,4757,5916760,11700
+Fibroblast,sample,4818,5916760,11700
+Endothelial,tissue,39,2239277,11521
+Endothelial,GSE,748,2239277,11521
+Endothelial,GSM,3504,2239277,11521
+Endothelial,sample,3553,2239277,11521
