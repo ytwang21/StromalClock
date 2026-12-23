@@ -341,7 +341,7 @@ def main(argv=None):
   res=fetch(out,args.offline,args.download_workers);hgnc=args.hgnc.resolve()
   if not (res/hgnc.name).exists():shutil.copy2(hgnc,res/hgnc.name)
   symbols=Symbols(res/hgnc.name)
-  sets,info=gene_sets(out,symbols);dump(validate_ssgsea(),out/'audit/ssGSEA_validation.json');LOG.info('12 signatures verified against source models')
+  sets,info=gene_sets(out,symbols);dump(validate_ssgsea(),out/'audit/ssGSEA_validation.json');LOG.info('12 signatures constructed from reviewed feature tables; optional model-object checks are recorded separately')
   auc,median,recommended,annot=responses(res,out);X,meta=expression(res,set(auc.index),symbols,out);ids=X.index.intersection(auc.index,sort=False);assert len(ids)>=args.min_lines
   X=X.loc[ids];meta=meta.loc[ids];auc=auc.reindex(ids);median=median.reindex(ids);recommended=recommended.reindex(ids);LOG.info('Matched %d cancer lines, %d expression genes, %d drugs',len(ids),X.shape[1],auc.shape[1])
   sc,coverage=scores(X,sets,info,out,args);d=correlations(sc,auc,median,recommended,meta,annot,coverage,args,out);summary=[]
