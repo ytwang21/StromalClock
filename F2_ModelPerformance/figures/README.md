@@ -1,29 +1,16 @@
-> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.
+# Figure 2 — StromalClock overview and chronological-age performance
 
-# figures
+Current edition: 2026-12-22. [All five figures](../../docs/figures.md) · [English Results](../../docs/results/README.md)
 
-Current snapshot: **25 November 2026**. Counts refer to sample/proxy units unless stated otherwise. Selected expression features are not explicit cell-type proportions; predictive weights and regulatory annotations are not causal evidence.
+![Figure 2](Fig2_StromalClock_ModelPerformance.png)
 
-[Module overview](../README.md) · [Results and legends](../../docs/results)
+[Original vector PDF](Fig2_StromalClock_ModelPerformance.pdf) · [Original PNG](Fig2_StromalClock_ModelPerformance.png) · [Source caption](figure_caption.md) · [Panel/source manifest](../../audit/figure_manifest.csv)
 
-The workflow PNG is the updated 6144 × 4096 source image. Its development and outcome-selected external plots have different evaluation scopes from the B–D benchmark panels. See [workflow interpretation](../../docs/workflow.md) and [source refresh record](../../audit/workflow_refresh.json).
+The source PNG/PDF bytes are copied unchanged. Independent panels and available source tables are retained in this directory. See the source caption for panel lettering and inference units. The project, clock workflow and associated database/webserver resources are uniformly named StromalClock; scientific values are unchanged.
 
-![StromalClock_Workflow_V6](StromalClock_Workflow_V6.png)
+Figure 2. Development and evaluation of lineage-specific StromalClock models. (A) Separate Fibroblast and Endothelial feature construction, a 14-model benchmark, internal/external validation, and downstream analyses. Enrichment dots use saved pathway gene ratios and gene counts; the GRN, sc2GWAS gene-set-overlap and CCLE/ssGSEA–drug-sensitivity diagrams summarize analytical operations. Workflow validation scatters display fixed subsets, with full-cohort metrics. (B,C) Original R² and MAE across all 14 models and Train/Valid/External datasets in each lineage. (D,E) Development-set fits of the final Fibroblast and Endothelial clocks, with 645 and 338 nonzero features from the 724- and 375-feature sets, respectively. These are in-sample fits. (F) Complete external benchmark, including the original values, rankings and evaluation metrics. StromalClock is the display name of the ElasticNet-based clock; raw model keys are unchanged. Internal Valid results participated in tuning. B/C and F retain their original, differing external-adaptation protocols; the StromalClock ALL100 evaluation includes the 30% externally fitted samples. Thus the external rankings are descriptive and do not constitute a uniformly held-out comparison.
 
-![Fig2_StromalClock_ModelPerformance](Fig2_StromalClock_ModelPerformance.png)
+Current rendering: body/axis/numeric text 28 pt; main titles 36.4 pt; bold panel letters 44 pt; statistical markers 20 pt. Data, statistics and plotted relationships are unchanged. Detailed prior analysis/method statements are preserved in figure_methods.md; earlier size/layout statements there are superseded by uniform_typography_validation.json.
 
-![Fig2B_R2_heatmap](panels/Fig2B_R2_heatmap.png)
 
-![Fig2C_MAE_heatmap](panels/Fig2C_MAE_heatmap.png)
-
-![Fig2D_MAD_heatmap](panels/Fig2D_MAD_heatmap.png)
-
-![Fig2E_Fibro_squareplot](panels/Fig2E_Fibro_squareplot.png)
-
-![Fig2F_Endo_squareplot](panels/Fig2F_Endo_squareplot.png)
-
-Subdirectories: [panels](panels/).
-
-- [Fig2_StromalClock_ModelPerformance.pdf](Fig2_StromalClock_ModelPerformance.pdf)
-- [Fig2_StromalClock_ModelPerformance.png](Fig2_StromalClock_ModelPerformance.png)
-- [StromalClock_Workflow_V6.png](StromalClock_Workflow_V6.png)
+[Detailed source methods](figure_methods.md) · [Upstream typography validation](uniform_typography_validation.json)

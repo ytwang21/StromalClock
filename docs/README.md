@@ -1,6 +1,6 @@
 # StromalClock documentation — 22 December 2026
 
-[Current workflow](workflow.md) · [Five main figures](../Paper_Figure_Redistribution/Main_Fig/README.md) · [Supporting figures S1–S4](../Paper_Figure_Redistribution/SuppFig/README.md) · [Current English Results and Word/PDF](results/README.md)
+[Current workflow](workflow.md) · [Five main figures](main_figures.md) · [Supporting figures S1–S4](../F1_StromalAtlas/supplementary_figures/README.md) · [Current English Results and Word/PDF](results/README.md)
 
 [Reproduction and source snapshots](reproducing.md) · [Data contracts](data.md) · [Testing](testing.md) · [Evidence and audit](../audit/README.md)
 

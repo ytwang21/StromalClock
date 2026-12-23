@@ -20,9 +20,9 @@ Composition analysis includes 1,141 fibroblast atlas specimen proxies from 137 s
 
 None of the atlas broad-state age effects meets the within-lineage adjusted false-discovery threshold after accounting for study and tissue. For example, eFibro has an adjusted slope of −1.72 percentage points per decade (q = 0.393), while ArtEC has a near-zero adjusted slope (+0.039 percentage points per decade; q = 0.936). In the external collections, Myfibro and ArtEC show positive adjusted slopes of 1.50 and 1.29 percentage points per decade, with q = 0.0333 and 0.0281, respectively (Figure 1H,L). The corresponding atlas associations are not significant. The external MCs age effect is not estimable. These cohort-dependent results motivate expression-based age modeling while cautioning against treating the displayed curves as replicated, universal changes in stromal abundance.
 
-![Figure 1: Human stromal atlas and exploratory age composition](../../Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1_StromalAtlas_main.png)
+![Figure 1: Human stromal atlas and exploratory age composition](../../F1_StromalAtlas/figures/Fig1_StromalAtlas_main.png)
 
-[Vector PDF](../../Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1_StromalAtlas_main.pdf) · [Figure 1 source tables](../../Paper_Figure_Redistribution/Main_Fig/Fig1/README.md)
+[Vector PDF](../../F1_StromalAtlas/figures/Fig1_StromalAtlas_main.pdf) · [Figure 1 source tables](../../F1_StromalAtlas/figures/README.md)
 
 
 [Current evidence register](../../evidence/evidence_registry.csv) · [Figure legends](Figure_Legends.md) · [References](References.md)

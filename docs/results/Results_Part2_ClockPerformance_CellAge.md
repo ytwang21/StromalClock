@@ -14,9 +14,9 @@ The distinction materially affects interpretation. The saved unadapted compact s
 
 The thirteen other models in Figure 2F use original K = 20,000, fold-4 source weights and frozen preprocessing without external adaptation. All have negative external R² values in that comparison. ElasticNet has the highest displayed overall rank, but it also has access to external adaptation and selection outcomes that the comparators do not use. The rank therefore describes the recorded pipelines under unequal protocols, rather than establishing the intrinsic superiority of ElasticNet. Figure 2B,C additionally retain an earlier adapted fold-4 external snapshot, in which ElasticNet R² is 0.059 and 0.184 and MAE is 10.38 and 9.67 years. These snapshot values differ from the compact-model estimates in Figure 2F. External transfer remains a central validation requirement.
 
-![Figure 2: StromalClock overview and chronological-age performance](../../Paper_Figure_Redistribution/Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.png)
+![Figure 2: StromalClock overview and chronological-age performance](../../F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.png)
 
-[Vector PDF](../../Paper_Figure_Redistribution/Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.pdf) · [Figure 2 source tables](../../Paper_Figure_Redistribution/Main_Fig/Fig2/README.md)
+[Vector PDF](../../F2_ModelPerformance/figures/Fig2_StromalClock_ModelPerformance.pdf) · [Figure 2 source tables](../../F2_ModelPerformance/figures/README.md)
 
 
 [Current evidence register](../../evidence/evidence_registry.csv) · [Figure legends](Figure_Legends.md) · [References](References.md)

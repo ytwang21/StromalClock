@@ -1,4 +1,4 @@
-> **Current edition: 22 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+> **Current edition: 22 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/docs/main_figures.md) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
 
 # Reproducing analyses
 
@@ -82,20 +82,8 @@ Current saved real-data benchmark tables and Figure 2 heatmaps contain fourteen 
 
 Source: https://github.com/saschajung/Clock and https://doi.org/10.1038/s43587-026-01234-8 . Generic synthetic CI does not claim to rerun the native-H2O real-data study. The full fourteen-family saved metrics are independently recomputed in the manuscript evidence audit.
 
-## Current publication export
+## Current five-module publication layout
 
-The current source project must contain Paper_Figure_Redistribution/Main_Fig, SuppFig, SuppTable and the reviewed Manuscript audit tables. The helper preserves original figures, copies explicitly eligible aggregates, and removes obsolete files only within managed current main-figure directories. Other historical workflow assets remain dated snapshots.
+[Publication scripts](../scripts/README.md) document verified-image synchronization, Results Word generation and rendering. The current main figures are distributed across F1–F5; supporting figures and metadata aggregates are under F1. Source-project folder names preserved in receipts are provenance, not public destinations. The source-image sync checks or restores only the exact reviewed hashes.
 
-```bash
-python -m pip install -r requirements/manuscript.txt
-python scripts/sync_paper_figures.py --source-root /path/to/StromalClock
-python scripts/build_results_documents.py
-python scripts/render_results_documents.py --soffice /path/to/soffice
-# Inspect every rendered page and record the exact hash-bound review.
-python scripts/finalize_release_assets.py
-python scripts/validate_results_release.py
-python scripts/validate_repository.py --write-checksums
-python scripts/validate_repository.py --verify-checksums
-```
-
-Current genetic context uses complete precomputed scored-GWAS results and the two global Catalog correction families. The original raw SC_G_706/SC_G_680 score tables were unavailable at audit; their retained aggregate rows do not imply raw recomputation. Current supporting graphs use executed matched-subset diagnostics, not a universal integration-method ranking. Full scientific regeneration needs the original governed inputs; a public aggregate check does not establish raw-data reproducibility.
+[GWAS analysis](../F4_GWAS%20analysis/README.md) and [drug response](../F5_Drug%20response/README.md) provide full configurable pipelines and their input contracts. Complete raw regeneration requires the separately obtained original resource snapshots; two historical GWAS raw tables remain unavailable at the current audit. Public aggregate checks are independently runnable.

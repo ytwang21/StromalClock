@@ -1,3 +1,3 @@
-# Executed source analysis snapshots
+# Source plotting snapshots
 
-These source snapshots accompany the 22 December figure edition: GWAS tests and download support, measured cancer-cell drug response, and source-nonzero Top5 prior-target analysis. Personal server paths are generalized; algorithms and scientific thresholds are retained. They are source provenance, not turnkey workflows. Replace generalized paths with authorized local inputs and review resource versions and dependencies before execution. The public aggregate validator can run without these private inputs. Optional LISA is not the default Figure 3 method, and no new MAGMA scores are computed by the GWAS script.
+figure_rendering/ retains the complete original figure-rendering source tree with personal server paths generalized. These snapshots document historical layout and may require the original governed source project. Executable configurable GWAS and drug-response analysis pipelines are now in [F4](../F4_GWAS%20analysis/README.md) and [F5](../F5_Drug%20response/README.md); source-nonzero Top5 analysis snapshots are in F3.

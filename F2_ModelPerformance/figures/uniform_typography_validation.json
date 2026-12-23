@@ -1,0 +1,126 @@
+{
+  "status": "passed",
+  "policy": {
+    "body": 28.0,
+    "title": 36.4,
+    "panel_letter": 44.0,
+    "statistical_marker": 20.0,
+    "font": "DejaVu Sans",
+    "lineage_colors": {
+      "Fibroblast": "#B84C55",
+      "Endothelial": "#337CB5"
+    }
+  },
+  "panels": {
+    "A": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2A_workflow.pdf",
+      "uniform_scale": 1.5555555555555556,
+      "original_size_pt": [
+        2255.0400390625,
+        1819.9439697265625
+      ],
+      "size_pt": [
+        3507.840060763889,
+        2831.0239529079863
+      ],
+      "text_spans": 114,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 114
+    },
+    "D": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2D_Fibro_squareplot.pdf",
+      "uniform_scale": 1.558743153900696,
+      "original_size_pt": [
+        850.4429321289062,
+        903.4920043945312
+      ],
+      "size_pt": [
+        1325.6220982391667,
+        1408.311976453993
+      ],
+      "text_spans": 29,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 40
+    },
+    "E": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2E_Endo_squareplot.pdf",
+      "uniform_scale": 1.558743153900696,
+      "original_size_pt": [
+        850.4429321289062,
+        903.4920043945312
+      ],
+      "size_pt": [
+        1325.6220982391667,
+        1408.311976453993
+      ],
+      "text_spans": 29,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 40
+    },
+    "B": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2B_R2_heatmap.pdf",
+      "uniform_scale": 1.5582946814055865,
+      "original_size_pt": [
+        806.4000244140625,
+        1382.4000244140625
+      ],
+      "size_pt": [
+        1256.6089166851484,
+        2154.1866531747664
+      ],
+      "text_spans": 113,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 113
+    },
+    "C": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2C_MAE_heatmap.pdf",
+      "uniform_scale": 1.5582946814055865,
+      "original_size_pt": [
+        806.4000244140625,
+        1382.4000244140625
+      ],
+      "size_pt": [
+        1256.6089166851484,
+        2154.1866531747664
+      ],
+      "text_spans": 113,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 113
+    },
+    "F": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2F_external_benchmark.pdf",
+      "uniform_scale": 1.5582946814055865,
+      "original_size_pt": [
+        1479.722900390625,
+        1382.4000244140625
+      ],
+      "size_pt": [
+        2305.8443256327596,
+        2154.1866531747664
+      ],
+      "text_spans": 187,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 187
+    }
+  },
+  "all_numeric_text_preserved": true,
+  "source_data_unchanged": true,
+  "vector_graphics_retained": true,
+  "bottom_row_revision": {
+    "graphics_scale": 1.16872101105419,
+    "previous_gap_pt": [
+      362.24911335569504,
+      362.24911335569504
+    ],
+    "current_gap_pt": 14.4,
+    "font_sizes_unchanged": true,
+    "panel_letters_unchanged": true,
+    "BCF_right_aligned_with_DE": true
+  }
+}

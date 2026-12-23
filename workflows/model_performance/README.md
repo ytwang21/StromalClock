@@ -2,9 +2,9 @@
 
 Historical Figure 2 builder. External source-fold results use FT30 ALL100, including fitted samples.
 
-[Original result figures and tables](../../F2_ModelPerformance/) · [Reproduction instructions](../../docs/reproducing.md)
+[Original result figures and tables](../../F2_ModelPerformance) · [Reproduction instructions](../../docs/reproducing.md)
 
-![Related results](../../F2_ModelPerformance/figures/StromalClock_Workflow_V6.png)
+![Related results](../../F2_ModelPerformance/archive/figures/StromalClock_Workflow_V6.png)
 
 # Historical Figure 2
 

@@ -14,9 +14,9 @@ Curated CollecTRI transcription-factor priors are then tested against the source
 
 The accompanying networks organize source-active state–gene membership, curated factor–target priors, and candidate factor–state overlaps (Figure 3I,J). A shared network module denotes a factor ranked among the original top-five candidates in at least two displayed cell states, irrespective of statistical significance; it does not denote replicated, significant regulation. Gene and factor colors identify these candidate modules. The graphs include nonsignificant ranked factors and do not demonstrate binding or age-dependent causal regulation.
 
-![Figure 3: Stable features and functional/regulatory context](../../Paper_Figure_Redistribution/Main_Fig/Fig3/Fig3.png)
+![Figure 3: Stable features and functional/regulatory context](../../F3_Model%20features/figures/Fig3.png)
 
-[Vector PDF](../../Paper_Figure_Redistribution/Main_Fig/Fig3/Fig3.pdf) · [Figure 3 source tables](../../Paper_Figure_Redistribution/Main_Fig/Fig3/README.md)
+[Vector PDF](../../F3_Model%20features/figures/Fig3.pdf) · [Figure 3 source tables](../../F3_Model%20features/figures/README.md)
 
 
 ## 2.8. Stable Signatures Have Distinct Genetic Trait Associations Across Stromal States
@@ -31,9 +31,9 @@ The lineage-wide fibroblast score comparisons show small shifts in gene associat
 
 Direct aging-related Catalog labels provide a complementary but correction-sensitive view (Figure 4G). The fibroblast set overlaps biological age through APOE and ATP2B1, and hospital frailty risk through APOE and FOXP2 (reference q = 0.0350 for each). Frailty–multimorbidity has reference q = 0.0437. Under the background-restricted, all-testable definition, their q values are 0.172, 0.172, and 0.166, respectively. The endothelial set overlaps epigenetic age acceleration in alcohol use disorder through APOL2 (reference q = 0.127) and longevity at 100 years or older through MYO5B (reference q = 0.212); both have all-testable q = 1. These results prioritize trait-linked hypotheses under the displayed exploratory definition. They do not establish causal aging genes, a general epigenetic-aging mechanism, or genetic validation of biological-age prediction.
 
-![Figure 4: Genetic trait context](../../Paper_Figure_Redistribution/Main_Fig/Fig4/Fig4.png)
+![Figure 4: Genetic trait context](../../F4_GWAS%20analysis/figures/Fig4.png)
 
-[Vector PDF](../../Paper_Figure_Redistribution/Main_Fig/Fig4/Fig4.pdf) · [Figure 4 source tables](../../Paper_Figure_Redistribution/Main_Fig/Fig4/README.md)
+[Vector PDF](../../F4_GWAS%20analysis/figures/Fig4.pdf) · [Figure 4 source tables](../../F4_GWAS%20analysis/figures/README.md)
 
 ## 2.9. Stromal-Derived Signatures Stratify Measured Drug Responses in External Cancer Cell Lines
 
@@ -47,9 +47,9 @@ State-associated examples include talazoparib with Myfibro_TAGLN_pan across 476 
 
 The convergence of these sensitivity analyses strengthens the resource-level associations, but their overlapping observations are not independent replication. The results nominate state-associated pharmacogenomic hypotheses for testing in normal stromal and experimentally senescent cells. They do not demonstrate stromal drug efficacy, selective senolysis, clock reversal, or an antiaging treatment.
 
-![Figure 5: Measured cancer-cell drug-response associations](../../Paper_Figure_Redistribution/Main_Fig/Fig5/Fig5.png)
+![Figure 5: Measured cancer-cell drug-response associations](../../F5_Drug%20response/figures/Fig5.png)
 
-[Vector PDF](../../Paper_Figure_Redistribution/Main_Fig/Fig5/Fig5.pdf) · [Figure 5 source tables](../../Paper_Figure_Redistribution/Main_Fig/Fig5/README.md)
+[Vector PDF](../../F5_Drug%20response/figures/Fig5.pdf) · [Figure 5 source tables](../../F5_Drug%20response/figures/README.md)
 
 
 [Current evidence register](../../evidence/evidence_registry.csv) · [Figure legends](Figure_Legends.md) · [References](References.md)

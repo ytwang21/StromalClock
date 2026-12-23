@@ -61,7 +61,7 @@ def main(argv=None):
         if path.stat().st_size > 2_000_000:
             approved=released.get(rel)
             limit=64_000_000 if path.suffix=='.pptx' else 32_000_000 if path.suffix in {'.png','.pdf'} else 48_000_000 if path.name=='evidence_registry.csv' or path.name.endswith('.csv.gz') else 24_000_000
-            if rel.startswith('Paper_Figure_Redistribution/SuppFig/1.data_filtering/supp_fig1_') and path.suffix in {'.png','.pdf'}:
+            if rel.startswith('F1_StromalAtlas/supplementary_figures/1.data_filtering/supp_fig1_') and path.suffix in {'.png','.pdf'}:
                 limit=99_999_999  # Exact source masters, still below GitHub's native-file limit.
             if not (approved and (path.suffix in {'.png','.pdf','.csv','.pptx','.docx'} or path.name.endswith('.csv.gz')) and
                     path.stat().st_size <= limit and int(approved['bytes'])==path.stat().st_size and

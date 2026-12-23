@@ -1,0 +1,291 @@
+{
+  "status": "passed",
+  "policy": {
+    "body": 28.0,
+    "title": 36.4,
+    "panel_letter": 44.0,
+    "statistical_marker": 20.0,
+    "font": "DejaVu Sans",
+    "lineage_colors": {
+      "Fibroblast": "#B84C55",
+      "Endothelial": "#337CB5"
+    }
+  },
+  "panels": {
+    "A": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1A_Atlas_workflow.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        2592.0,
+        792.0
+      ],
+      "size_pt": [
+        2592.0,
+        792.0
+      ],
+      "text_spans": 37,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 37
+    },
+    "B": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1B_Fibroblast_Celltype_general.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        1008.0
+      ],
+      "size_pt": [
+        1296.0,
+        1008.0
+      ],
+      "text_spans": 10,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 10
+    },
+    "C": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1C_Endothelial_Celltype_general.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        1008.0
+      ],
+      "size_pt": [
+        1296.0,
+        1008.0
+      ],
+      "text_spans": 12,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 12
+    },
+    "D": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1D_tissue_summary.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        1152.0
+      ],
+      "size_pt": [
+        1296.0,
+        1152.0
+      ],
+      "text_spans": 78,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 78
+    },
+    "E": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1E_age_summary.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        1152.0
+      ],
+      "size_pt": [
+        1296.0,
+        1152.0
+      ],
+      "text_spans": 61,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 61
+    },
+    "F": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1F_Fibroblast_markers.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        1054.0799560546875
+      ],
+      "size_pt": [
+        1296.0,
+        1054.0799560546875
+      ],
+      "text_spans": 35,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 35
+    },
+    "G": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1G_Endothelial_markers.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        1054.0799560546875
+      ],
+      "size_pt": [
+        1296.0,
+        1054.0799560546875
+      ],
+      "text_spans": 40,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 40
+    },
+    "H": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1H_Fibroblast_Myfibro_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    },
+    "I": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1I_Fibroblast_eFibro_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    },
+    "J": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1J_Fibroblast_iFibro_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    },
+    "K": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1K_Fibroblast_qFibro_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    },
+    "L": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1L_Endothelial_ArtEC_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    },
+    "M": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1M_Endothelial_CapEC_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    },
+    "N": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1N_Endothelial_VenEC_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    },
+    "O": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1O_Endothelial_EndoMT_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    },
+    "P": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1P_Endothelial_MCs_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    },
+    "Q": {
+      "panel": "<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig1/Fig1Q_Endothelial_LEC_age_proportion.pdf",
+      "uniform_scale": 1.0,
+      "original_size_pt": [
+        1296.0,
+        396.0
+      ],
+      "size_pt": [
+        1296.0,
+        396.0
+      ],
+      "text_spans": 19,
+      "text_characters_preserved": true,
+      "text_bounds_passed": true,
+      "cleared_show_operators": 19
+    }
+  },
+  "all_numeric_text_preserved": true,
+  "source_data_unchanged": true,
+  "vector_graphics_retained": true
+}

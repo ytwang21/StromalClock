@@ -1,52 +1,16 @@
-> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.
+# Figure 1 — Human stromal atlas and exploratory age composition
 
-# figures
+Current edition: 2026-12-22. [All five figures](../../docs/figures.md) · [English Results](../../docs/results/README.md)
 
-Current snapshot: **25 November 2026**. Counts refer to sample/proxy units unless stated otherwise. Selected expression features are not explicit cell-type proportions; predictive weights and regulatory annotations are not causal evidence.
+![Figure 1](Fig1_StromalAtlas_main.png)
 
-[Module overview](../README.md) · [Results and legends](../../docs/results)
+[Original vector PDF](Fig1_StromalAtlas_main.pdf) · [Original PNG](Fig1_StromalAtlas_main.png) · [Source caption](figure_caption.md) · [Panel/source manifest](../../audit/figure_manifest.csv)
 
-![Fig1A_Fibroblast_Celltype_general](Fig1A_Fibroblast_Celltype_general.png)
+The source PNG/PDF bytes are copied unchanged. Independent panels and available source tables are retained in this directory. See the source caption for panel lettering and inference units. The project, clock workflow and associated database/webserver resources are uniformly named StromalClock; scientific values are unchanged.
 
-![Fig1B_Endothelial_Celltype_general](Fig1B_Endothelial_Celltype_general.png)
+Figure 1. Construction and composition of the stromal atlas. (A) Automated GEO retrieval, metadata/sample/dataset quality control, lineage filtering [aveExp(top10 DEGs) ≥0.2], BBKNN batch correction, and subtype/celltype annotation. The Fibroblast and Endothelial atlases comprise 848/748 studies and 32/38 fine celltypes, respectively. (B,C) Subtype-colored UMAPs of the two atlases; cell, sample and tissue counts describe the complete atlas, whereas embeddings show fixed representative subsets. (D,E) Tissue and age-group distributions of cells and samples. Tissue labels derive from celltype annotation suffixes; sample counts across tissue categories can overlap. (F,G) Subtype-marker expression: color represents per-gene scaled mean expression and dot area represents the expressing-cell fraction. (H–K) Atlas/External age-associated proportions of Myfibro, eFibro, iFibro and qFibro. (L–Q) Corresponding proportions of ArtEC, CapEC, VenEC, EndoMT, MCs and LEC. Curves show sample/specimen-level age-bin means among lineage cells, with study-bootstrap 95% confidence intervals where estimable. Legends report the original adjusted age-effect P values and BH q values; unavailable statistics are n/a. These exploratory comparisons do not establish replicated or causal age effects.
 
-![Fig1C_Fibroblast_Tissue_from_Celltype](Fig1C_Fibroblast_Tissue_from_Celltype.png)
+Current rendering: body/axis/numeric text 28 pt; main titles 36.4 pt; bold panel letters 44 pt; statistical markers 20 pt. Data, statistics and plotted relationships are unchanged. Detailed prior analysis/method statements are preserved in figure_methods.md; earlier size/layout statements there are superseded by uniform_typography_validation.json.
 
-![Fig1D_Endothelial_Tissue_from_Celltype](Fig1D_Endothelial_Tissue_from_Celltype.png)
 
-![Fig1E_tissue_summary](Fig1E_tissue_summary.png)
-
-![Fig1F_age_summary](Fig1F_age_summary.png)
-
-![Fig1G_Fibroblast_markers](Fig1G_Fibroblast_markers.png)
-
-![Fig1H_Endothelial_markers](Fig1H_Endothelial_markers.png)
-
-- [BatchRemoval_Endothelial_Diagnostics.pdf](BatchRemoval_Endothelial_Diagnostics.pdf)
-- [BatchRemoval_Endothelial_Diagnostics.png](BatchRemoval_Endothelial_Diagnostics.png)
-- [BatchRemoval_Fibroblast_Diagnostics.pdf](BatchRemoval_Fibroblast_Diagnostics.pdf)
-- [BatchRemoval_Fibroblast_Diagnostics.png](BatchRemoval_Fibroblast_Diagnostics.png)
-- [BatchRemoval_scIB_MatchedSample.pdf](BatchRemoval_scIB_MatchedSample.pdf)
-- [BatchRemoval_scIB_MatchedSample.png](BatchRemoval_scIB_MatchedSample.png)
-- [ExtFig1_SignatureScore_Fibro_Endo.pdf](ExtFig1_SignatureScore_Fibro_Endo.pdf)
-- [ExtFig1_SignatureScore_Fibro_Endo.png](ExtFig1_SignatureScore_Fibro_Endo.png)
-- [ExtFig1_SignatureScore_preview.png](ExtFig1_SignatureScore_preview.png)
-- [ExtendFig1_subtype_umap_composition.pdf](ExtendFig1_subtype_umap_composition.pdf)
-- [ExtendFig1_subtype_umap_composition.png](ExtendFig1_subtype_umap_composition.png)
-- [ExtendFig1_subtype_umap_composition_preview.png](ExtendFig1_subtype_umap_composition_preview.png)
-- [Extended_Figure1_HUSCH.pdf](Extended_Figure1_HUSCH.pdf)
-- [Extended_Figure1_HUSCH.png](Extended_Figure1_HUSCH.png)
-- [Extended_Figure1_TISCH.pdf](Extended_Figure1_TISCH.pdf)
-- [Extended_Figure1_TISCH.png](Extended_Figure1_TISCH.png)
-- [Fig1A_Fibroblast_Celltype_general.png](Fig1A_Fibroblast_Celltype_general.png)
-- [Fig1B_Endothelial_Celltype_general.png](Fig1B_Endothelial_Celltype_general.png)
-- [Fig1C_Fibroblast_Tissue_from_Celltype.png](Fig1C_Fibroblast_Tissue_from_Celltype.png)
-- [Fig1D_Endothelial_Tissue_from_Celltype.png](Fig1D_Endothelial_Tissue_from_Celltype.png)
-- [Fig1E_tissue_summary.png](Fig1E_tissue_summary.png)
-- [Fig1F_age_summary.png](Fig1F_age_summary.png)
-- [Fig1G_Fibroblast_markers.png](Fig1G_Fibroblast_markers.png)
-- [Fig1H_Endothelial_markers.png](Fig1H_Endothelial_markers.png)
-- [Fig1I_Fibroblast_signatures.png](Fig1I_Fibroblast_signatures.png)
-- [Fig1J_Endothelial_signatures.png](Fig1J_Endothelial_signatures.png)
-- [Fig1_StromalAtlas_main.pdf](Fig1_StromalAtlas_main.pdf)
-- [Fig1_StromalAtlas_main.png](Fig1_StromalAtlas_main.png)
+[Detailed source methods](figure_methods.md) · [Upstream typography validation](uniform_typography_validation.json)

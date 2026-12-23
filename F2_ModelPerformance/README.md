@@ -1,13 +1,27 @@
 # F2_ModelPerformance
 
-## Current Figure 2: StromalClock overview and chronological-age performance
+Current scientific results: 22 December 2026. Repository layout: 23 December 2026.
 
-![Current Figure 2](../Paper_Figure_Redistribution/Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.png)
+![Figure 2: Model performance](figures/Fig2_StromalClock_ModelPerformance.png)
 
-[Vector PDF](../Paper_Figure_Redistribution/Main_Fig/Fig2/Fig2_StromalClock_ModelPerformance.pdf) · [Current panels and source data](../Paper_Figure_Redistribution/Main_Fig/Fig2/README.md) · [Current evidence](../evidence/evidence_registry.csv)
+[Vector PDF](figures/Fig2_StromalClock_ModelPerformance.pdf) · [PNG](figures/Fig2_StromalClock_ModelPerformance.png) · [Panels, caption and source data](figures/README.md) · [Evidence register](../evidence/evidence_registry.csv) · [English Results](../docs/results/README.md)
 
-The current edition is dated 2026-12-22. The current Figure 2 supersedes older panel numbering. Current Figure 3 uses CollecTRI prior-target ORA, not LISA2; genetic context and drug-response associations are now Figures 4 and 5. Read [the three updated English Results sections](../docs/results/README.md).
+## Model Overview
 
-## Historical assets
+![Figure 2A](figures/panels/Fig2A_workflow.png)
 
-Other files retained in this module, including older tables, extended figures and presentations, preserve the 25 November snapshot. They have their own definitions and do not describe the current compact 724/375-feature clocks. Refer to their source/date before comparing values. Raw expression inputs and fitted weights are not bundled.
+## Model Performance
+
+![Figure 2F](figures/panels/Fig2F_external_benchmark.png)
+
+[Vector Figure 2F](figures/panels/Fig2F_external_benchmark.pdf)
+
+| Compact clock | Fibroblast | Endothelial |
+|---|---:|---:|
+| Stable Celltype_Gene features | 724 | 375 |
+| Stable aging genes | 662 | 360 |
+| Stable aging celltypes | 28 | 24 |
+
+These labels describe membership in model-selected stable features. Development fits are in-sample; adapted ALL100 and REUSED70 include historical selection reuse. Thirteen comparator pipelines are unadapted, so the ranking is not a matched-protocol superiority claim.
+
+[Model workflow and inference](../workflows/benchmark/) · [Protocol interpretation](../docs/workflow.md) · [Exact current external metrics](figures/source_data/external_metrics_long.csv) · [Historical rebenchmark archive](archive/rebenchmark/README.md)

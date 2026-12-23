@@ -1,4 +1,4 @@
-> **Current edition: 22 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+> **Current edition: 22 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/docs/main_figures.md) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
 
 # Verification
 
@@ -72,3 +72,7 @@ Source: https://github.com/saschajung/Clock and https://doi.org/10.1038/s43587-0
 ## 22 December scientific release check
 
 The current release passed the atlas packaging test (1), benchmark/inference suite (18), and CellAge suite (18): **37 tests**. Real-data aggregate checks and source-preserving image hashes are recorded separately in [results_release_validation.json](../audit/results_release_validation.json). The five public Word/PDF documents contain 29 rendered pages, all inspected. Public aggregate checks do not imply an independent cohort evaluation or raw-data regeneration.
+
+## 23 December repository restructuring
+
+The five-module structure is checked by the release validator, including the absence of retired root directories and the Fig2A/Fig2F homepage image targets. Seven downstream tests cover exact 16-set/12-signature construction, zero source-coefficient retention, reference versus all-testable overlap handling, measured-row eligibility, ssGSEA integration, pairwise missingness, and configurable CLI/notebook entry points. Together with atlas (1), benchmark (18) and CellAge (18), 44 local tests pass. Full-resource downstream regeneration is not claimed; original GWAS raw-input limitations and required resource snapshots are documented in F4 and F5.

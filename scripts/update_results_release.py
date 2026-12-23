@@ -5,6 +5,9 @@ Only reviewed figures, presentations, aggregate tables and evidence are exported
 The complete filesystem inventory remains in ignored outputs/. Scientific images
 are copied without alteration; presentation text paths are made portable.
 """
+if __name__ == '__main__':
+    raise SystemExit('Historical publication helper. The public repository now uses five figure modules. Use scripts/sync_paper_figures.py and see scripts/README.md.')
+
 import argparse
 from collections import Counter, defaultdict
 import csv

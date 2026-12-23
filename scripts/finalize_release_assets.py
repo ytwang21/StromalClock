@@ -20,10 +20,11 @@ def main():
     with receipt.open() as handle:
         reader = csv.DictReader(handle)
         fields = reader.fieldnames
-        records = {r['repository_file']: r for r in reader}
+        records = {r['repository_file']: r for r in reader if (ROOT/r['repository_file']).is_file()}
     changed = subprocess.check_output(['git', 'diff', 'HEAD', '--name-only', '-z'], cwd=ROOT).split(b'\0')
     new = subprocess.check_output(['git', 'ls-files', '--others', '--exclude-standard', '-z'], cwd=ROOT).split(b'\0')
-    for name in sorted({n.decode() for n in changed + new if n}):
+    current = {name for name,r in records.items() if r.get('edition') == '2026-12-23'}
+    for name in sorted({n.decode() for n in changed + new if n} | current):
         path = ROOT / name
         if name in EXCLUDED or not path.is_file():
             continue
@@ -33,7 +34,7 @@ def main():
                      kind='document' if path.suffix in {'.docx', '.pdf', '.md'} else 'public_support',
                      transformation='generated public documentation, code or aggregate evidence; reviewed release')
         r.update(bytes=path.stat().st_size, sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                 edition='2026-12-22')
+                 edition='2026-12-23')
         records[name] = r
     with receipt.open('w') as handle:
         writer = csv.DictWriter(handle, fieldnames=fields, lineterminator='\n')

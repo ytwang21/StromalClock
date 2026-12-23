@@ -1,0 +1,5 @@
+# Current compact clock features and historical benchmark workflows
+
+The current five-figure edition contains 724/375 selected features, 662/360 unique genes and 28/24 states. Exact lists and selected protocols are in tables/Fibro/current_performance_first and tables/Endo/current_performance_first. Global and celltype-balanced bootstrap eligibility, source coefficients, source-zero membership and ALL100 selection reuse are retained. Current summaries: [CSV](../../../results/current_clock_summary.csv), [Figure 2](../../figures/README.md), [Figure 3](../../../F3_Model%20features/figures/README.md).
+
+Older files elsewhere in this module retain the November source branch and its original protocols. The reusable workflow implementation is retained under workflows/benchmark. Neither those historical configurations nor synthetic tests are claims of reproducing the current compact model without its external inputs and fitted weights. The published lists do not include model binaries or clinical sample predictions.

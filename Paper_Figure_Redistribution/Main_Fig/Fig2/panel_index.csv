@@ -1,7 +1,0 @@
-panel,path,width_inches,height_inches,description
-Fig2A,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2A_workflow,31.32,25.277,"Two independent clocks, doubled text and actual downstream examples; original B–F numeric results retained"
-Fig2B,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2B_R2_heatmap,11.2,19.2,"Two independent clocks, doubled text and actual downstream examples; original B–F numeric results retained"
-Fig2C,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2C_MAE_heatmap,11.2,19.2,"Two independent clocks, doubled text and actual downstream examples; original B–F numeric results retained"
-Fig2D,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2D_Fibro_squareplot,11.811707339449535,12.5485,"Two independent clocks, doubled text and actual downstream examples; original B–F numeric results retained"
-Fig2E,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2E_Endo_squareplot,11.811707339449535,12.5485,"Two independent clocks, doubled text and actual downstream examples; original B–F numeric results retained"
-Fig2F,<PROJECT_ROOT>/Paper_Figure_Redistribution/Main_Fig/Fig2/panels/Fig2F_external_benchmark,20.551707339449543,19.2,"Two independent clocks, doubled text and actual downstream examples; original B–F numeric results retained"

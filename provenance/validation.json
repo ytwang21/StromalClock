@@ -1,20 +1,20 @@
 {
   "status": "passed",
-  "files": 1450,
-  "payload_bytes": 760213676,
+  "files": 1462,
+  "payload_bytes": 754678233,
   "checks": {
-    "python": 191,
+    "python": 193,
     "notebooks": 16,
-    "structured": 86,
-    "markdown_links": 1566,
+    "structured": 88,
+    "markdown_links": 1621,
     "aggregate_metric_comparisons": 2496
   },
   "errors": [],
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "scientific_results_edition": "2026-12-22",
   "branding_only": false,
   "unit_tests": {
-    "atlas": 1,
+    "atlas_and_downstream": 8,
     "benchmark": 18,
     "cellage": 18
   },
@@ -22,5 +22,9 @@
   "word_pdf_documents": 5,
   "word_pdf_pages": 29,
   "word_visual_review": "all pages inspected",
-  "public_results_checks": 1687
+  "public_results_checks": 3270,
+  "packaging_date": "2026-12-23",
+  "rendering_date": "2026-12-23",
+  "core_downstream_algorithms_compared_to_source": 15,
+  "full_resource_downstream_reanalysis_performed": false
 }

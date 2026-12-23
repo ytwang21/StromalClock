@@ -1,4 +1,4 @@
-> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) is the current scientific entry point.
+> **Historical snapshot (25 November 2026).** Panel numbers and results below belong to that snapshot. [Current five-figure edition](https://github.com/ytwang21/StromalClock/tree/main/docs/main_figures.md) is the current scientific entry point.
 
 # figures
 
@@ -24,7 +24,7 @@ This folder belongs to the historical score snapshot. The current selected-state
 
 ![G_fibro_sid](panels/G_fibro_sid.png)
 
-Subdirectories: [panels](panels/).
+Subdirectories: [panels](panels).
 
 - [Fig_CellAge_Stromal_Integration.pdf](Fig_CellAge_Stromal_Integration.pdf)
 - [Fig_CellAge_Stromal_Integration.png](Fig_CellAge_Stromal_Integration.png)

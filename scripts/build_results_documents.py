@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import re
 import posixpath
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, urlsplit, unquote
 from zipfile import ZipFile
 from xml.etree import ElementTree as ET
 
@@ -30,7 +30,7 @@ def rich_text(paragraph, text, source):
         if target is not None:
             parsed = urlsplit(target)
             if not parsed.scheme:
-                relative = posixpath.normpath(str(source.parent.relative_to(ROOT)) + '/' + parsed.path)
+                relative = posixpath.normpath(str(source.parent.relative_to(ROOT)) + '/' + unquote(parsed.path))
                 if relative.startswith('../') or relative.startswith('/'):
                     raise ValueError('Link escapes repository: ' + target)
                 if not (ROOT / relative).is_file():
@@ -113,7 +113,7 @@ def append_markdown(doc, text, source):
             i += 1; continue
         image=re.fullmatch(r'!\[([^]]*)\]\(([^)]+)\)',line)
         if image:
-            target=(source.parent/image.group(2)).resolve()
+            target=(source.parent/unquote(image.group(2))).resolve()
             import io, fitz
             # Embed a bounded display render; original PNG/PDF masters stay unchanged.
             with fitz.open(target.with_suffix(".pdf")) as figure_pdf:

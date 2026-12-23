@@ -1,23 +1,25 @@
-> **Current edition: 17 December 2026.** Start with the [five current figures](https://github.com/ytwang21/StromalClock/tree/main/Paper_Figure_Redistribution/Main_Fig) and [updated Results](https://github.com/ytwang21/StromalClock/tree/main/docs/results). The original workflow descriptions below retain their branch-specific data contracts and historical results. The current compact clocks are not the earlier original-EN branch.
+# Project scripts — five-figure layout
 
-# Project scripts
+The current public modules are F1_StromalAtlas, F2_ModelPerformance, F3_Model features, F4_GWAS analysis and F5_Drug response. Source-project paths in audit records remain separate provenance. Historical publication helpers cannot overwrite this layout.
 
-The primary analysis entry points remain `run_workflow.py` and `predict_age.py`; see the project homepage and data contract. The original-EN continuation requires a validated archive.
-
-## Current result publication
-
-Run from the repository root with a completed, source-verified manuscript audit in the local project:
+## Current verification and document build
 
 ```bash
-python scripts/update_results_release.py --project-root /path/to/LLM_Aging
-python scripts/write_current_result_galleries.py
+python scripts/sync_paper_figures.py --source-root /path/to/StromalClock
 python scripts/build_results_documents.py
 python scripts/render_results_documents.py --soffice /path/to/soffice
+# Inspect every page and record the current hash-bound visual review.
+python scripts/finalize_release_assets.py
 python scripts/validate_results_release.py
 python scripts/validate_repository.py --write-checksums
 python scripts/validate_repository.py --verify-checksums
+python -m unittest discover -s tests -v
 ```
 
-The updater rechecks all audited source hashes, rejects the two excluded F3 trees, exports reviewed aggregate figures/tables, generalizes presentation XML paths while preserving embedded images, and keeps the complete path inventory in ignored outputs. Individual rows and model/matrix files are not exported. The five result documents require actual PDF rendering and manual page review before the release validator accepts their receipts.
+The figure sync verifies reviewed source-image hashes at current public destinations. Its optional --apply restores those exact reviewed bytes; it does not introduce unreviewed new results or recreate retired root directories. A new scientific edition requires a new evidence audit. Build Word from the public Markdown after a path or text change, then render and inspect it again.
 
-The November 9 audit/export/Results-writing helpers are preserved as historical source and their direct CLI entry points are disabled to prevent overwriting the current five-module release with stale protocols. The current updater and gallery writer replace those publication operations. `publish_github.py` is the original empty-repository creator; updates to this existing repository use a reviewed fast-forward Git push.
+## Analysis entry points
+
+[Atlas workflow](../workflows/atlas/) · [Model workflow](../workflows/benchmark/) · [CellAge workflow](../workflows/cellage/) · [Complete GWAS pipeline](../F4_GWAS%20analysis/README.md) · [Complete drug-response pipeline](../F5_Drug%20response/README.md).
+
+The downstream pipelines take explicit resource/input paths, default to ignored outputs/ and preserve the published statistical definitions. Their input requirements and raw-source limitations are documented in the corresponding module. Use original resource snapshots to reproduce the dated results; downloads of later releases are new analyses.
